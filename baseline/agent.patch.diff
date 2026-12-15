@@ -1,0 +1,63 @@
+--- /private/tmp/claude-501/s/114668553103/scratchpad/baseline-repo/agents/01-web-research-agent/agent.py	2026-12-15 16:15:12
++++ _baseline/web-research-agent/agent.py	2026-12-15 17:34:41
+@@ -15,12 +15,13 @@
+ 
+ from dotenv import load_dotenv
+ from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
+-from langchain_openai import ChatOpenAI
++from langchain_anthropic import ChatAnthropic  # PATCH 1: was langchain_openai.ChatOpenAI
+ from langchain_tavily import TavilySearch
+ from langgraph.graph import END, StateGraph
+ from langgraph.graph.message import add_messages
+ 
+-load_dotenv()
++# PATCH 2: read keys from the Day 1 project's .env (keeps keys in one place)
++load_dotenv(os.path.join(os.path.dirname(__file__), "..", "..", "day-01-deep-research-agent", ".env"))
+ 
+ 
+ class ResearchState(TypedDict):
+@@ -43,7 +44,9 @@
+ 
+ 
+ def synthesize_report(state: ResearchState) -> ResearchState:
+-    llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
++    # PATCH 1: was ChatOpenAI(model="gpt-4o-mini", temperature=0); same prompt.
++    # temperature dropped: the Claude model rejects it ("deprecated for this model").
++    llm = ChatAnthropic(model=os.environ.get("FAST_MODEL", "claude-haiku-5-5"), max_tokens=8000)  # was 2000: hidden thinking shares this budget and truncated one answer
+ 
+     results_text = "\n\n".join(
+         f"Source: {r.get('url', 'N/A')}\nTitle: {r.get('title', 'N/A')}\nContent: {r.get('content', '')[:500]}"
+@@ -56,7 +59,11 @@
+     ]
+ 
+     response = llm.invoke(messages)
+-    return {"report": response.content, "messages": [response]}
++    # PATCH 4: Claude returns a list of content blocks (incl. 'thinking'); keep only the text, as a str
++    content = response.content
++    if isinstance(content, list):
++        content = "".join(b.get("text", "") for b in content if isinstance(b, dict) and b.get("type") == "text")
++    return {"report": content, "messages": [response]}
+ 
+ 
+ def build_graph() -> StateGraph:
+@@ -72,6 +79,7 @@
+ def main():
+     parser = argparse.ArgumentParser(description="Web Research Agent")
+     parser.add_argument("--query", default="latest advances in AI agents 2024", help="Research query")
++    parser.add_argument("--out", default=None, help="PATCH 3: save query/report/search_results as JSON")
+     args = parser.parse_args()
+ 
+     print(f"\n🔍 Researching: {args.query}\n")
+@@ -84,6 +92,12 @@
+     print("=" * 60)
+     print(result["report"])
+ 
++    if args.out:  # PATCH 3: does not change agent behavior, only saves what it already had
++        import json
++        with open(args.out, "w") as f:
++            json.dump({"query": args.query, "report": result["report"],
++                       "search_results": result["search_results"]}, f, indent=2)
+ 
++
+ if __name__ == "__main__":
+     main()
