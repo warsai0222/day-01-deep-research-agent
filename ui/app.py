@@ -7,6 +7,7 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
+from deep_research.cost import cost_line, new_tracker  # noqa: E402
 from deep_research.run import build_graph, new_checkpointer, new_thread_id, run_config, stream_research  # noqa: E402
 
 
@@ -26,15 +27,17 @@ with st.form("ask"):
 
 if asked and question.strip():
     st.session_state.pop("result", None)
+    tracker = new_tracker()
     graph, thread_id = build_graph(new_checkpointer()), new_thread_id()
     try:
         with st.status("Planning…", expanded=True) as status:
-            for message in stream_research(graph, question.strip(), thread_id):
+            for message in stream_research(graph, question.strip(), thread_id, tracker):
                 st.markdown(safe_markdown(message))
                 status.update(label=message.split("\n")[0].rstrip(":"))
             status.update(label="Done", state="complete", expanded=False)
         # Kept in the session: clicking Download reruns the script.
         st.session_state.result = graph.get_state(run_config(thread_id)).values
+        st.session_state.cost = cost_line(tracker.usage_metadata, st.session_state.result.get("searches", 0))
     except Exception as e:
         st.error(f"The run failed: {type(e).__name__}: {str(e)[:300]}")
 
@@ -45,6 +48,7 @@ if result := st.session_state.get("result"):
         st.success(f"Verification passed. {metrics['sampled']} cited sentences were spot-checked.")
     elif result.get("verdict") == "fail":
         st.warning("Verification still found problems. They are listed at the end of the report.")
+    st.caption(safe_markdown(st.session_state.cost))
     st.markdown(safe_markdown(body))
     if sources:
         with st.expander("Sources"):

@@ -14,7 +14,9 @@ Status
 - [x] Step 9 streaming + InMemorySaver (main.py). Saved runs are lost when the process exits
 - [x] Step 10 Streamlit UI (`uv run streamlit run ui/app.py`)
 - [ ] Step 10 demo video (user records)
-- [ ] Blocks E-G: 15-question eval vs baseline, README, LinkedIn post
+- [x] Block E prep: evals/questions.json (15; q01/q06/q11 seen in development), cost tracking (src/deep_research/cost.py)
+- [ ] Block E: measure 1 question on both agents, then 15; user does 20 judge labels, blind ratings, manual timing (q03/q08/q12)
+- [ ] Blocks F-G: README, LinkedIn post
 
 Checks: `uv run pytest`; `uv run python evals/{planner,research,report}_check.py` (real API calls, saved to evals/results/).
 Baseline venv: ../_baseline/web-research-agent/.venv (needed again in Block E).

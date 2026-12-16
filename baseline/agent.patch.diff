@@ -1,5 +1,5 @@
 --- /private/tmp/claude-501/s/114668553103/scratchpad/baseline-repo/agents/01-web-research-agent/agent.py	2026-12-15 16:15:12
-+++ _baseline/web-research-agent/agent.py	2026-12-15 17:34:41
++++ ../_baseline/web-research-agent/agent.py	2026-12-16 16:41:44
 @@ -15,12 +15,13 @@
  
  from dotenv import load_dotenv
@@ -48,14 +48,16 @@
      args = parser.parse_args()
  
      print(f"\n🔍 Researching: {args.query}\n")
-@@ -84,6 +92,12 @@
+@@ -84,6 +92,14 @@
      print("=" * 60)
      print(result["report"])
  
 +    if args.out:  # PATCH 3: does not change agent behavior, only saves what it already had
 +        import json
++        last = result["messages"][-1]  # PATCH 5: record token use for the cost comparison
++        usage = {last.response_metadata.get("model_name", "unknown"): last.usage_metadata}
 +        with open(args.out, "w") as f:
-+            json.dump({"query": args.query, "report": result["report"],
++            json.dump({"query": args.query, "report": result["report"], "usage": usage,
 +                       "search_results": result["search_results"]}, f, indent=2)
  
 +

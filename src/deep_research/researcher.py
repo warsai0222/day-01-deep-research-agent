@@ -106,12 +106,15 @@ def extract_claims(sub_question: str, results: list[dict], llm=None) -> list[Fin
 
 def research(task: ResearchTask) -> dict:
     sub_question = task["sub_question"]
+    searches = 0
     try:
-        results = filter_results(web_search(sub_question))
+        raw = web_search(sub_question)
+        searches = 1
+        results = filter_results(raw)
         findings = extract_claims(sub_question, results) if results else []
     except Exception as e:  # one failed branch must not sink the whole run
         print(f"research failed for {sub_question!r}: {type(e).__name__}: {str(e)[:200]}")
-        return {"findings": [], "sources": {}}
+        return {"findings": [], "sources": {}, "searches": searches}
     cited = {f.url for f in findings}
-    return {"findings": findings,
+    return {"findings": findings, "searches": searches,
             "sources": {r["url"]: r.get("title") or r["url"] for r in results if r["url"] in cited}}

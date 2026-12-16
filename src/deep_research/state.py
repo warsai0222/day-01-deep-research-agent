@@ -30,3 +30,4 @@ class State(TypedDict, total=False):
     errors: list[str]  # what the verifier found in the latest draft
     rewrites: int
     metrics: dict
+    searches: Annotated[int, operator.add]  # successful search calls, for cost

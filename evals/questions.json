@@ -1,0 +1,107 @@
+[
+  {
+    "id": "q01",
+    "domain": "finance",
+    "question": "How are mid-size banks using AI agents in fraud operations, and what are the main risks and limitations?",
+    "seen_in_development": true,
+    "manual_timing": false
+  },
+  {
+    "id": "q02",
+    "domain": "finance",
+    "question": "How accurate and fair are AI credit-scoring models compared with traditional scoring?",
+    "seen_in_development": false,
+    "manual_timing": false
+  },
+  {
+    "id": "q03",
+    "domain": "finance",
+    "question": "What is the evidence that robo-advisors improve outcomes for retail investors?",
+    "seen_in_development": false,
+    "manual_timing": true
+  },
+  {
+    "id": "q04",
+    "domain": "finance",
+    "question": "How have real-time payment systems affected fraud, and how are institutions responding?",
+    "seen_in_development": false,
+    "manual_timing": false
+  },
+  {
+    "id": "q05",
+    "domain": "finance",
+    "question": "Are stablecoins being used for cross-border business payments, and what holds adoption back?",
+    "seen_in_development": false,
+    "manual_timing": false
+  },
+  {
+    "id": "q06",
+    "domain": "healthcare",
+    "question": "What does current evidence show about AI scribes reducing clinician documentation time, and what concerns have been raised?",
+    "seen_in_development": true,
+    "manual_timing": false
+  },
+  {
+    "id": "q07",
+    "domain": "healthcare",
+    "question": "How well do AI tools for reading medical images perform in real clinical use, compared with trial results?",
+    "seen_in_development": false,
+    "manual_timing": false
+  },
+  {
+    "id": "q08",
+    "domain": "healthcare",
+    "question": "Do telehealth visits produce outcomes comparable to in-person care?",
+    "seen_in_development": false,
+    "manual_timing": true
+  },
+  {
+    "id": "q09",
+    "domain": "healthcare",
+    "question": "What is known about the long-term effects and limitations of GLP-1 drugs for weight loss?",
+    "seen_in_development": false,
+    "manual_timing": false
+  },
+  {
+    "id": "q10",
+    "domain": "healthcare",
+    "question": "Do wearable devices lead to measurable health improvements?",
+    "seen_in_development": false,
+    "manual_timing": false
+  },
+  {
+    "id": "q11",
+    "domain": "technology",
+    "question": "What are the most significant AI security risks that have emerged recently, such as prompt injection, agent hijacking and data leaks, and how are organizations responding?",
+    "seen_in_development": true,
+    "manual_timing": false
+  },
+  {
+    "id": "q12",
+    "domain": "technology",
+    "question": "Do AI coding assistants make software developers more productive?",
+    "seen_in_development": false,
+    "manual_timing": true
+  },
+  {
+    "id": "q13",
+    "domain": "technology",
+    "question": "What are companies learning from moving workloads from the cloud back to their own servers?",
+    "seen_in_development": false,
+    "manual_timing": false
+  },
+  {
+    "id": "q14",
+    "domain": "technology",
+    "question": "How ready are organizations for the move to post-quantum cryptography?",
+    "seen_in_development": false,
+    "manual_timing": false
+  },
+  {
+    "id": "q15",
+    "domain": "technology",
+    "question": "How much energy and water do AI data centers use, and how reliable are the estimates?",
+    "seen_in_development": false,
+    "manual_timing": false
+  }
+]

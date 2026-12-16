@@ -19,8 +19,11 @@ def new_thread_id() -> str:
     return uuid.uuid4().hex[:8]
 
 
-def run_config(thread_id: str) -> dict:
-    return {"configurable": {"thread_id": thread_id}, "max_concurrency": 4, "recursion_limit": 15}
+def run_config(thread_id: str, tracker=None) -> dict:
+    config = {"configurable": {"thread_id": thread_id}, "max_concurrency": 4, "recursion_limit": 15}
+    if tracker:  # sees every model call made inside the nodes
+        config["callbacks"] = [tracker]
+    return config
 
 
 def describe(node: str, update: dict) -> str:
@@ -43,10 +46,10 @@ def describe(node: str, update: dict) -> str:
     return node
 
 
-def stream_research(graph, question: str | None, thread_id: str) -> Iterator[str]:
+def stream_research(graph, question: str | None, thread_id: str, tracker=None) -> Iterator[str]:
     """Yield progress as each node finishes. question=None resumes the thread where it stopped."""
     inputs = None if question is None else {"question": question}
-    for chunk in graph.stream(inputs, run_config(thread_id), stream_mode="updates"):
+    for chunk in graph.stream(inputs, run_config(thread_id, tracker), stream_mode="updates"):
         for node, update in chunk.items():
             yield describe(node, update)
 
