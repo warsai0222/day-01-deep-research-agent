@@ -26,7 +26,7 @@ def after_verify(state: State):
     return "write" if retry else END
 
 
-def build_graph():
+def build_graph(checkpointer=None):
     g = StateGraph(State)
     g.add_node("planner", planner)
     g.add_node("research", research)
@@ -39,4 +39,4 @@ def build_graph():
     g.add_node("verify", verifier)
     g.add_edge("write", "verify")
     g.add_conditional_edges("verify", after_verify, ["write", END])
-    return g.compile()
+    return g.compile(checkpointer=checkpointer)
