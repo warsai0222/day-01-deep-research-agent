@@ -1,5 +1,5 @@
 --- /private/tmp/claude-501/s/114668553103/scratchpad/baseline-repo/agents/01-web-research-agent/agent.py	2026-12-15 16:15:12
-+++ ../_baseline/web-research-agent/agent.py	2026-12-16 16:41:44
++++ ../_baseline/web-research-agent/agent.py	2026-12-16 16:43:53
 @@ -15,12 +15,13 @@
  
  from dotenv import load_dotenv
@@ -40,7 +40,7 @@
  
  
  def build_graph() -> StateGraph:
-@@ -72,6 +79,7 @@
+@@ -72,18 +79,30 @@
  def main():
      parser = argparse.ArgumentParser(description="Web Research Agent")
      parser.add_argument("--query", default="latest advances in AI agents 2024", help="Research query")
@@ -48,7 +48,15 @@
      args = parser.parse_args()
  
      print(f"\n🔍 Researching: {args.query}\n")
-@@ -84,6 +92,14 @@
+ 
+     agent = build_graph()
++    import time  # PATCH 7: time the agent's own work, not Python start-up
++    started = time.time()
+     result = agent.invoke({"query": args.query, "messages": [], "search_results": [], "report": ""})
++    seconds = round(time.time() - started, 1)
+ 
+     print("=" * 60)
+     print("📄 RESEARCH REPORT")
      print("=" * 60)
      print(result["report"])
  
@@ -57,7 +65,7 @@
 +        last = result["messages"][-1]  # PATCH 5: record token use for the cost comparison
 +        usage = {last.response_metadata.get("model_name", "unknown"): last.usage_metadata}
 +        with open(args.out, "w") as f:
-+            json.dump({"query": args.query, "report": result["report"], "usage": usage,
++            json.dump({"query": args.query, "report": result["report"], "usage": usage, "seconds": seconds,
 +                       "search_results": result["search_results"]}, f, indent=2)
  
 +

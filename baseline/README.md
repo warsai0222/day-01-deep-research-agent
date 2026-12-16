@@ -31,9 +31,10 @@ Whether each claim is supported by those sources has not been measured yet (Bloc
 4. **`max_tokens=8000`:** an earlier cap of 2000 truncated one answer (hidden thinking shares that budget).
 5. **Keys** are loaded from the Day 1 `.env`.
 6. **Token use** is saved with each answer (added 2026-12-16, after the 3 runs above, so they do not have it).
+7. **Its own run time** is saved (added 2026-12-16), so timings leave out Python start-up.
 
 Prompt, search settings (`max_results=5`, 500 characters of each result) and graph are unchanged.
-`agent.patch.diff` is the exact diff; `agent_patched.py` is the current code: the code that produced these outputs, plus change 6.
+`agent.patch.diff` is the exact diff; `agent_patched.py` is the current code: the code that produced these outputs, plus changes 6 and 7.
 
 ## Rerunning
 
