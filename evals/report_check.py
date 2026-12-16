@@ -18,7 +18,7 @@ question = " ".join(sys.argv[1:]) or (
     "agent hijacking and data leaks, and how are organizations responding?")
 
 start = time.time()
-out = build_graph().invoke({"question": question}, {"max_concurrency": 4, "recursion_limit": 12})
+out = build_graph().invoke({"question": question}, {"max_concurrency": 4, "recursion_limit": 15})
 seconds = time.time() - start
 
 text = out["report"]
@@ -34,6 +34,9 @@ report.add(f"Time: {seconds:.1f}s, extra search rounds: {out.get('round', 0)}, f
 report.add(f"Words (without sources): {len(body.split())}, citations: {len(cited)}, "
            f"sources listed: {len(listed)}, sources cited: {len(set(cited) & listed)}, unknown numbers: {unknown}")
 report.add(f"Has 'What we don't know': {'what we don' in body.lower()}")
+report.add(f"Verifier: {out['verdict']}, rewrites: {out.get('rewrites', 0)}, {out['metrics']}")
+for error in out["errors"]:
+    report.add(f"   - {error}")
 report.add("\n---\n")
 report.add(text)
 report.save()

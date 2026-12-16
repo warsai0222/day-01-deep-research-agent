@@ -17,6 +17,7 @@ def _run(monkeypatch, answers):
     monkeypatch.setattr(graph_module, "planner", lambda state: {"sub_questions": ["first?"], "round": 0})
     monkeypatch.setattr(graph_module, "research", fake_research)
     monkeypatch.setattr(graph_module, "writer", lambda state: {"report": "r"})
+    monkeypatch.setattr(graph_module, "verifier", lambda state: {"verdict": "pass"})
     monkeypatch.setattr(reflector_module, "reflect", lambda *args: next(calls))
     graph_module.build_graph().invoke({"question": "q"}, {"recursion_limit": 12})
     return searched

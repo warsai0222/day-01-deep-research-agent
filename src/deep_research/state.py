@@ -27,3 +27,6 @@ class State(TypedDict, total=False):
     round: int
     report: str
     verdict: str
+    errors: list[str]  # what the verifier found in the latest draft
+    rewrites: int
+    metrics: dict
