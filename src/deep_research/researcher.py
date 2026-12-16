@@ -15,6 +15,7 @@ MIN_CONTENT_CHARS = 200
 MAX_PER_DOMAIN = 2
 MAX_CONTENT_CHARS = 2000
 MAX_CLAIMS = 4
+MIN_SNIPPET_CHARS = 20
 
 PROMPT = """You extract evidence for a research report. {today}
 From the sources, extract 2 to 4 factual claims that help answer the sub-question.
@@ -74,16 +75,33 @@ def _format_sources(results: list[dict]) -> str:
     )
 
 
+def _normalize(text: str) -> str:
+    """Ignore only differences that do not change the words: case, spacing, quote style."""
+    for curly, plain in (("\u2018", "'"), ("\u2019", "'"), ("\u201c", '"'), ("\u201d", '"')):
+        text = text.replace(curly, plain)
+    return " ".join(text.split()).lower()
+
+
+def snippet_in_source(snippet: str, content: str) -> bool:
+    snippet = _normalize(snippet)
+    return len(snippet) >= MIN_SNIPPET_CHARS and snippet in _normalize(content)
+
+
 def extract_claims(sub_question: str, results: list[dict], llm=None) -> list[Finding]:
     llm = llm or fast_llm()
     extraction = llm.with_structured_output(Extraction).invoke([
         ("system", PROMPT.format(today=today_line())),
         ("human", f"Sub-question: {sub_question}\n\n{_format_sources(results)}"),
     ])
-    fetched = {r["url"] for r in results}
-    # Code, not the model, decides what counts: a url we did not fetch is dropped.
-    return [Finding(sub_question=sub_question, **c.model_dump())
-            for c in extraction.claims if c.url in fetched][:MAX_CLAIMS]
+    shown = {r["url"]: r["content"][:MAX_CONTENT_CHARS] for r in results}
+    # Code, not the model, decides what counts: the url must be one we fetched, and the
+    # snippet must really be in that page. (It does not prove the snippet supports the claim.)
+    kept = [Finding(sub_question=sub_question, **c.model_dump())
+            for c in extraction.claims if c.url in shown and snippet_in_source(c.snippet, shown[c.url])]
+    if len(kept) < len(extraction.claims):
+        print(f"dropped {len(extraction.claims) - len(kept)}/{len(extraction.claims)} claims "
+              f"(unfetched url or snippet not in page)")
+    return kept[:MAX_CLAIMS]
 
 
 def research(task: ResearchTask) -> dict:

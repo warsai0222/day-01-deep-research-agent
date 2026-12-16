@@ -1,7 +1,7 @@
 """Step 5 tests with a fake search and model (no API calls)."""
 from deep_research import graph as graph_module
 from deep_research import researcher
-from deep_research.researcher import Claim, Extraction, extract_claims, filter_results
+from deep_research.researcher import Claim, Extraction, extract_claims, filter_results, snippet_in_source
 
 LONG = "x" * 300
 
@@ -28,7 +28,7 @@ class FakeLLM:
 
     def invoke(self, messages):
         self.messages = messages
-        return Extraction(claims=[Claim(claim="c", url=u, snippet="s") for u in self.urls])
+        return Extraction(claims=[Claim(claim="c", url=u, snippet="x" * 30) for u in self.urls])
 
 
 def test_claims_with_unfetched_urls_are_dropped():
@@ -45,6 +45,7 @@ def test_one_branch_per_sub_question_and_failures_do_not_sink_the_run(monkeypatc
         return [_result(f"https://{query[0]}.com/1")]
 
     monkeypatch.setattr(graph_module, "planner", lambda state: {"sub_questions": ["a?", "b?", "boom?"]})
+    monkeypatch.setattr(graph_module, "reflector", lambda state: {"sub_questions": []})
     monkeypatch.setattr(researcher, "web_search", fake_search)
     monkeypatch.setattr(researcher, "fast_llm", lambda: FakeLLM(["https://a.com/1", "https://b.com/1"]))
 
@@ -54,3 +55,11 @@ def test_one_branch_per_sub_question_and_failures_do_not_sink_the_run(monkeypatc
     out = graph_module.build_graph().invoke({"question": "q"})
     assert sorted(f.url for f in out["findings"]) == ["https://a.com/1", "https://b.com/1"]
     assert set(out["sources"]) == {"https://a.com/1", "https://b.com/1"}
+
+
+def test_snippet_must_be_in_the_page():
+    page = "Attackers hid text with zero font-size.  It\u2019s been seen in the wild."
+    assert snippet_in_source("zero FONT-SIZE. It's been seen", page)  # case, spacing, quotes ignored
+    assert not snippet_in_source("initiating $5,000 unauthorized transfers", page)
+    assert not snippet_in_source("", page)
+    assert not snippet_in_source("zero", page)  # too short to be evidence
