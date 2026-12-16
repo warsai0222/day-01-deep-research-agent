@@ -1,0 +1,52 @@
+"""Step 10: the screen. Run from the project folder: uv run streamlit run ui/app.py"""
+import re
+import sys
+from pathlib import Path
+
+import streamlit as st
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from deep_research.run import build_graph, new_checkpointer, new_thread_id, run_config, stream_research  # noqa: E402
+
+
+def safe_markdown(text: str) -> str:
+    """The report is built from web pages: never load remote images, and keep $ from turning into maths."""
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    return text.replace("$", "\\$")
+
+
+st.set_page_config(page_title="Deep Research Agent")
+st.title("Deep Research Agent")
+st.caption("Cites only pages it fetched. A second model spot-checks a sample of the citations.")
+
+with st.form("ask"):
+    question = st.text_input("Research question")
+    asked = st.form_submit_button("Research")
+
+if asked and question.strip():
+    st.session_state.pop("result", None)
+    graph, thread_id = build_graph(new_checkpointer()), new_thread_id()
+    try:
+        with st.status("Planning…", expanded=True) as status:
+            for message in stream_research(graph, question.strip(), thread_id):
+                st.markdown(safe_markdown(message))
+                status.update(label=message.split("\n")[0].rstrip(":"))
+            status.update(label="Done", state="complete", expanded=False)
+        # Kept in the session: clicking Download reruns the script.
+        st.session_state.result = graph.get_state(run_config(thread_id)).values
+    except Exception as e:
+        st.error(f"The run failed: {type(e).__name__}: {str(e)[:300]}")
+
+if result := st.session_state.get("result"):
+    body, _, sources = result["report"].partition("\n## Sources")
+    metrics = result.get("metrics") or {}
+    if result.get("verdict") == "pass" and metrics.get("sampled"):
+        st.success(f"Verification passed. {metrics['sampled']} cited sentences were spot-checked.")
+    elif result.get("verdict") == "fail":
+        st.warning("Verification still found problems. They are listed at the end of the report.")
+    st.markdown(safe_markdown(body))
+    if sources:
+        with st.expander("Sources"):
+            st.markdown(safe_markdown(sources))
+    st.download_button("Download .md", result["report"], file_name="research-report.md", mime="text/markdown")

@@ -12,7 +12,8 @@ Status
 - [ ] Step 6 gap: a live vague question giving exactly one extra round was not observed (unit-tested only)
 - [x] Step 8 citation verifier (regex + 5-sentence judge, one rewrite). Judge not yet calibrated (Block E)
 - [x] Step 9 streaming + InMemorySaver (main.py). Saved runs are lost when the process exits
-- [ ] Block D: Step 10 Streamlit UI
+- [x] Step 10 Streamlit UI (`uv run streamlit run ui/app.py`)
+- [ ] Step 10 demo video (user records)
 - [ ] Blocks E-G: 15-question eval vs baseline, README, LinkedIn post
 
 Checks: `uv run pytest`; `uv run python evals/{planner,research,report}_check.py` (real API calls, saved to evals/results/).

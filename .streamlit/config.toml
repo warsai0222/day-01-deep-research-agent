@@ -1,0 +1,8 @@
+[server]
+address = "localhost"   # otherwise anyone on the same network could spend your API credit
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"   # hides the Deploy button
