@@ -9,7 +9,7 @@ from deep_research.state import Finding, State
 from deep_research.writer import number_sources
 
 SAMPLE_SIZE = 5
-MAX_REWRITES = 1
+MAX_REPAIRS = 1
 MIN_WORDS = 6  # shorter lines are labels, not claims
 CITATION = re.compile(r"\[(\d+)\]")
 MALFORMED = re.compile(r"\[\d+(?:\s*[,;–-]\s*\d+)+\]")
@@ -26,7 +26,8 @@ class Judgement(BaseModel):
 
 
 def split_body(report: str) -> str:
-    return report.partition("\n## Sources")[0]
+    """The report itself: without the sources list or the verification note."""
+    return report.partition("\n## Sources")[0].partition("\n> **Verification")[0]
 
 
 def units(body: str) -> list[str]:
@@ -60,23 +61,32 @@ def sentences(body: str) -> list[str]:
             if len(s.split()) >= MIN_WORDS]
 
 
-def check_citations(body: str, valid: set[int]) -> list[str]:
-    """Deterministic pass: no model involved."""
-    errors = [f"Citation [{n}] is not in the source list."
-              for n in sorted({int(x) for x in CITATION.findall(body)} - valid)]
-    errors += [f"Write citations separately, like [1][4], not {m}." for m in sorted(set(MALFORMED.findall(body)))]
-    errors += [f'Paragraph has no citation: "{u[:120]}"' for u in units(body) if not CITATION.search(u)]
-    return errors
+def check_citations(body: str, valid: set[int]) -> list[dict]:
+    """Deterministic pass: no model involved. Each problem names the text to repair."""
+    problems = []
+    for n in sorted({int(x) for x in CITATION.findall(body)} - valid):
+        hits = [t for t in sentences(body) if f"[{n}]" in t] or [""]
+        problems += [{"text": t, "reason": f"Citation [{n}] is not in the source list."} for t in hits]
+    for m in sorted(set(MALFORMED.findall(body))):
+        hits = [t for t in sentences(body) if m in t] or [""]
+        problems += [{"text": t, "reason": f"Write citations separately, like [1][4], not {m}."} for t in hits]
+    problems += [{"text": u, "reason": "Paragraph has no citation."} for u in units(body) if not CITATION.search(u)]
+    return problems
 
 
-def check_support(body: str, findings: list[Finding], llm=None) -> list[tuple[str, Judgement]]:
-    """LLM pass: judge a sample of cited sentences against the snippets of the sources they cite."""
+def check_support(body: str, findings: list[Finding], llm=None,
+                  only: list[str] | None = None) -> list[tuple[str, Judgement]]:
+    """LLM pass: judge cited sentences against the snippets of their sources.
+
+    Judges a sample of SAMPLE_SIZE, or every cited sentence in `only` (used for repaired ones).
+    """
     numbers = number_sources(findings)
     snippets: dict[int, list[str]] = {}
     for f in findings:
         snippets.setdefault(numbers[f.url], []).append(f.snippet.replace("</snippet", ""))
-    cited = [s for s in sentences(body) if any(int(n) in snippets for n in CITATION.findall(s))]
-    sample = random.Random(0).sample(cited, min(SAMPLE_SIZE, len(cited)))
+    candidates = sentences(body) if only is None else only
+    cited = [s for s in candidates if any(int(n) in snippets for n in CITATION.findall(s))]
+    sample = cited if only is not None else random.Random(0).sample(cited, min(SAMPLE_SIZE, len(cited)))
     if not sample:
         return []
     llm = llm or fast_llm()
@@ -89,23 +99,29 @@ def check_support(body: str, findings: list[Finding], llm=None) -> list[tuple[st
     return list(zip(sample, llm.with_structured_output(Judgement).batch(prompts)))
 
 
-def verify(report: str, findings: list[Finding], llm=None) -> tuple[list[str], dict]:
+def message(problem: dict) -> str:
+    return f'{problem["reason"]} In: "{problem["text"]}"' if problem["text"] else problem["reason"]
+
+
+def verify(report: str, findings: list[Finding], llm=None,
+           repaired: list[str] | None = None) -> tuple[list[dict], dict]:
     body = split_body(report)
-    errors = check_citations(body, set(number_sources(findings).values()))
-    judged = check_support(body, findings, llm=llm)
-    errors += [f'Not supported by its source: "{s}" ({j.reason})' for s, j in judged if not j.supported]
+    problems = check_citations(body, set(number_sources(findings).values()))
+    judged = check_support(body, findings, llm=llm, only=repaired)
+    problems += [{"text": s, "reason": f"Not supported by its source ({j.reason})"} for s, j in judged if not j.supported]
     every = sentences(body)
-    metrics = {
-        # All prose sentences count; labelling which ones are factual is a Block E metric.
-        "citation_coverage": round(sum(bool(CITATION.search(s)) for s in every) / len(every), 2) if every else None,
-        "support_rate": round(sum(j.supported for _, j in judged) / len(judged), 2) if judged else None,
-        "sampled": len(judged),
-    }
-    return errors, metrics
+    rate = round(sum(j.supported for _, j in judged) / len(judged), 2) if judged else None
+    # All prose sentences count; labelling which ones are factual is a Block E metric.
+    metrics = {"citation_coverage": round(sum(bool(CITATION.search(s)) for s in every) / len(every), 2) if every else None}
+    if repaired is None:
+        metrics.update(support_rate=rate, sampled=len(judged))
+    else:  # second pass: only the repaired sentences were judged
+        metrics.update(repaired_checked=len(judged), repaired_support_rate=rate)
+    return problems, metrics
 
 
 def block_unknown(report: str, findings: list[Finding], errors: list[str]) -> str:
-    """Last resort after the rewrite: remove made-up numbers and say what is still wrong."""
+    """Last resort after the repair: remove made-up numbers and say what is still wrong."""
     valid = set(number_sources(findings).values())
     body, sep, sources = report.partition("\n## Sources")
     body = CITATION.sub(lambda m: m.group(0) if int(m.group(1)) in valid else "", body)
@@ -116,12 +132,15 @@ def block_unknown(report: str, findings: list[Finding], errors: list[str]) -> st
 def verifier(state: State) -> dict:
     findings = state.get("findings", [])
     if not findings:  # the writer made no claims
-        return {"verdict": "pass", "errors": [], "metrics": {}}
-    errors, metrics = verify(state["report"], findings)
+        return {"verdict": "pass", "errors": [], "problems": [], "metrics": {}}
+    repairs = state.get("repairs", 0)
+    problems, metrics = verify(state["report"], findings, repaired=state.get("repaired", []) if repairs else None)
+    metrics = {**state.get("metrics", {}), **metrics}  # keep the first draft's sample result
+    errors = [message(p) for p in problems]
     print(f"verifier: {'fail' if errors else 'pass'}, {len(errors)} errors, {metrics}")
     for error in errors:
         print(f"   - {error}")
-    out = {"verdict": "fail" if errors else "pass", "errors": errors, "metrics": metrics}
-    if errors and state.get("rewrites", 0) >= MAX_REWRITES:
+    out = {"verdict": "fail" if errors else "pass", "errors": errors, "problems": problems, "metrics": metrics}
+    if errors and repairs >= MAX_REPAIRS:
         out["report"] = block_unknown(state["report"], findings, errors)
     return out

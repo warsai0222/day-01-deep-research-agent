@@ -28,6 +28,9 @@ class State(TypedDict, total=False):
     report: str
     verdict: str
     errors: list[str]  # what the verifier found in the latest draft
-    rewrites: int
+    problems: list[dict]  # the same, with the text to repair
+    repairs: int
+    repaired: list[str]  # sentences the repair step changed
+    trimmed: int  # sentences removed to meet the length limit
     metrics: dict
     searches: Annotated[int, operator.add]  # successful search calls, for cost

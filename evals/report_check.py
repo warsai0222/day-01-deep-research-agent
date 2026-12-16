@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from deep_research.cost import cost_line, new_tracker  # noqa: E402
 from deep_research.graph import build_graph  # noqa: E402
+from deep_research.verifier import split_body  # noqa: E402
 from report import Report  # noqa: E402
 
 question = " ".join(sys.argv[1:]) or (
@@ -24,7 +25,7 @@ out = build_graph().invoke({"question": question}, {"max_concurrency": 4, "recur
 seconds = time.time() - start
 
 text = out["report"]
-body, _, sources = text.partition("\n## Sources")
+body, sources = split_body(text), text.partition("\n## Sources")[2]
 listed = {int(n) for n in re.findall(r"(?m)^(\d+)\. ", sources)}
 cited = [int(n) for n in re.findall(r"\[(\d+)\]", body)]
 unknown = sorted(set(cited) - listed)
@@ -37,7 +38,7 @@ report.add(cost_line(tracker.usage_metadata, out.get("searches", 0)))
 report.add(f"Words (without sources): {len(body.split())}, citations: {len(cited)}, "
            f"sources listed: {len(listed)}, sources cited: {len(set(cited) & listed)}, unknown numbers: {unknown}")
 report.add(f"Has 'What we don't know': {'what we don' in body.lower()}")
-report.add(f"Verifier: {out['verdict']}, rewrites: {out.get('rewrites', 0)}, {out['metrics']}")
+report.add(f"Verifier: {out['verdict']}, repairs: {out.get('repairs', 0)}, trimmed: {out.get('trimmed', 0)}, {out['metrics']}")
 for error in out["errors"]:
     report.add(f"   - {error}")
 report.add("\n---\n")

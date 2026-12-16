@@ -1,7 +1,8 @@
 """Step 5 tests with a fake search and model (no API calls)."""
 from deep_research import graph as graph_module
 from deep_research import researcher
-from deep_research.researcher import Claim, Extraction, extract_claims, filter_results, snippet_in_source
+from deep_research.state import Finding
+from deep_research.researcher import Claim, ClaimCheck, ClaimVerdict, Extraction, check_claims, extract_claims, filter_results, snippet_in_source
 
 LONG = "x" * 300
 
@@ -24,9 +25,12 @@ class FakeLLM:
         self.urls = urls
 
     def with_structured_output(self, schema):
+        self.schema = schema
         return self
 
     def invoke(self, messages):
+        if self.schema is ClaimCheck:  # every claim is supported in these tests
+            return ClaimCheck(verdicts=[ClaimVerdict(index=i, supported=True) for i in range(1, 9)])
         self.messages = messages
         return Extraction(claims=[Claim(claim="c", url=u, snippet="x" * 30) for u in self.urls])
 
@@ -65,3 +69,16 @@ def test_snippet_must_be_in_the_page():
     assert not snippet_in_source("initiating $5,000 unauthorized transfers", page)
     assert not snippet_in_source("", page)
     assert not snippet_in_source("zero", page)  # too short to be evidence
+
+
+def test_claims_without_a_clear_yes_are_dropped():
+    class Judge:
+        def with_structured_output(self, schema):
+            return self
+
+        def invoke(self, messages):  # says nothing about claim 3
+            return ClaimCheck(verdicts=[ClaimVerdict(index=1, supported=True), ClaimVerdict(index=2, supported=False)])
+
+    findings = [Finding(sub_question="q", claim=c, url="u", snippet="s") for c in ("a", "b", "c")]
+    assert [f.claim for f in check_claims(findings, Judge())] == ["a"]
+    assert check_claims([], llm=None) == []  # nothing to check, no call

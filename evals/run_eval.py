@@ -17,6 +17,7 @@ sys.path.insert(0, str(PROJECT / "src"))
 from deep_research.cost import llm_cost, new_tracker  # noqa: E402
 from deep_research.graph import build_graph  # noqa: E402
 from deep_research.run import new_thread_id, run_config  # noqa: E402
+from deep_research.verifier import split_body  # noqa: E402
 
 BASELINE = PROJECT.parent / "_baseline" / "web-research-agent"
 
@@ -29,7 +30,7 @@ def run_ours(question: str) -> dict:
         "usage": tracker.usage_metadata, "searches": out.get("searches", 0),
         "findings": [f.model_dump() for f in out.get("findings", [])], "sources": out.get("sources", {}),
         "verdict": out.get("verdict"), "errors": out.get("errors", []), "metrics": out.get("metrics", {}),
-        "rewrites": out.get("rewrites", 0), "extra_rounds": out.get("round", 0),
+        "repairs": out.get("repairs", 0), "trimmed": out.get("trimmed", 0), "extra_rounds": out.get("round", 0),
     }
 
 
@@ -66,8 +67,8 @@ def main() -> None:
             result.update(id=qid, query=question, run_at=f"{datetime.now():%Y-%m-%d %H:%M}",
                           llm_cost_usd=round(llm_cost(result["usage"]), 5))
             path.write_text(json.dumps(result, indent=2) + "\n")
-            words = len(result["report"].partition("\n## Sources")[0].split())
-            extra = (f", verdict {result['verdict']}, rewrites {result['rewrites']}, {result['metrics']}"
+            words = len(split_body(result["report"]).split())
+            extra = (f", verdict {result['verdict']}, repairs {result['repairs']}, trimmed {result['trimmed']}, {result['metrics']}"
                      if agent == "ours" else "")
             print(f"{qid} {agent}: {result['seconds']}s, ${result['llm_cost_usd']:.4f}, "
                   f"{result['searches']} searches, {words} words{extra}", flush=True)

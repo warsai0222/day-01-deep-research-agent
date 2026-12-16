@@ -10,7 +10,7 @@
     "id": "q02",
     "domain": "finance",
     "question": "How accurate and fair are AI credit-scoring models compared with traditional scoring?",
-    "seen_in_development": false,
+    "seen_in_development": true,
     "manual_timing": false
   },
   {

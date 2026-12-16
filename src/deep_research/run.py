@@ -38,7 +38,11 @@ def describe(node: str, update: dict) -> str:
         gaps = update["sub_questions"]
         return f"Found {len(gaps)} gaps, searching again" if gaps else "Finished searching"
     if node == "write":
-        return "Report rewritten" if update.get("rewrites") else "Report drafted"
+        return "Report drafted"
+    if node == "trim":
+        return f"Too long: cut {update['trimmed']} sentences" if update["trimmed"] else ""
+    if node == "repair":
+        return f"Repaired {len(update['repaired'])} sentence(s)"
     if node == "verify":
         if update["verdict"] == "pass":
             return "Verification passed"
@@ -51,7 +55,8 @@ def stream_research(graph, question: str | None, thread_id: str, tracker=None) -
     inputs = None if question is None else {"question": question}
     for chunk in graph.stream(inputs, run_config(thread_id, tracker), stream_mode="updates"):
         for node, update in chunk.items():
-            yield describe(node, update)
+            if message := describe(node, update):
+                yield message
 
 
 __all__ = ["build_graph", "describe", "new_checkpointer", "new_thread_id", "run_config", "stream_research"]

@@ -1,0 +1,30 @@
+digraph flow {
+  graph [rankdir=TB, fontname="Helvetica", fontsize=18, labelloc=t, nodesep=0.5, ranksep=0.38, pad=0.4,
+         label="Day 1: Deep Research Agent, current flow\n "];
+  node  [shape=box, style="rounded,filled", fillcolor="white", color="#555555", fontname="Helvetica", fontsize=11, margin="0.18,0.09"];
+  edge  [color="#555555", fontname="Helvetica", fontsize=10];
+
+  q       [label="Question", shape=oval];
+  plan    [label="Planner (Haiku)\n3-5 sub-questions"];
+  research[label="Researcher x N, in parallel (Haiku)\nsearch and filter, extract claims + snippets\ncode: real URL? snippet really on the page?"];
+  claim   [label="Claim check (Haiku, one call per branch)\ndoes the snippet support the claim? if not, drop it", fillcolor="#FFE9A8", color="#B8860B", penwidth=2];
+  reflect [label="Reflector (Haiku)\ngaps left, and fewer than 2 extra rounds?", shape=diamond, style=filled, margin="0.02,0.04"];
+  write   [label="Writer: full draft (Sonnet)\naims for 700-800 words", fillcolor="#FFE9A8", color="#B8860B", penwidth=2];
+  trim    [label="Length check (code)\nover 1,000 words? Sonnet picks sentences, code deletes them", fillcolor="#FFE9A8", color="#B8860B", penwidth=2];
+  verify  [label="Verifier\ncode: citation numbers valid? paragraphs cited?\nHaiku: judges 5 sampled sentences"];
+  repair  [label="Repair only the flagged sentences (Sonnet)\nsees the paragraph and evidence; rewrite or delete\ncode swaps in just those sentences", fillcolor="#FFE9A8", color="#B8860B", penwidth=2];
+  verify2 [label="Verify again\nrechecks the repaired sentences", fillcolor="#FFE9A8", color="#B8860B", penwidth=2];
+  note    [label="Still failing: remove invalid numbers\nand list what is left"];
+  done    [label="Done: report + sources", shape=oval];
+
+  q -> plan -> research -> claim -> reflect;
+  reflect -> research [label="  yes: search the gaps", constraint=false];
+  reflect -> write [label="  no"];
+  write -> trim -> verify;
+  verify -> done [label="  pass"];
+  verify -> repair [label="  fail (one attempt)"];
+  repair -> verify2;
+  verify2 -> done [label="  pass"];
+  verify2 -> note [label="  fail"];
+  note -> done;
+}
