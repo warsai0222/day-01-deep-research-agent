@@ -8,7 +8,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from deep_research.graph import build_graph  # noqa: E402
+from deep_research.planner import planner  # noqa: E402
+from report import Report  # noqa: E402
 
 QUESTIONS = [
     "How are mid-size banks using AI agents in fraud operations, and what are the main risks and limitations?",
@@ -18,18 +19,19 @@ QUESTIONS = [
     "Tell me about AI in education.",  # deliberately vague
 ]
 
-graph = build_graph()
+report = Report("planner-check")
 valid = 0
 for i, q in enumerate(QUESTIONS, 1):
     start = time.time()
     try:
-        out = graph.invoke({"question": q})
+        out = planner({"question": q})
     except Exception as e:  # report every question, then fail at the end
-        print(f"\nQ{i} FAILED: {type(e).__name__}: {str(e)[:300]}")
+        report.add(f"\nQ{i} FAILED: {type(e).__name__}: {str(e)[:300]}")
         continue
     valid += 1
-    print(f"\nQ{i} ({time.time() - start:.1f}s): {q}")
+    report.add(f"\nQ{i} ({time.time() - start:.1f}s): {q}")
     for s in out["sub_questions"]:
-        print(f"   - {s}")
-print(f"\nvalid plans: {valid}/{len(QUESTIONS)}")
+        report.add(f"   - {s}")
+report.add(f"\nvalid plans: {valid}/{len(QUESTIONS)}")
+report.save()
 sys.exit(0 if valid == len(QUESTIONS) else 1)

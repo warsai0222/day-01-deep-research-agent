@@ -10,7 +10,7 @@ Rules:
 - Each sub-question must be searchable on its own, without seeing the others or the original question.
 - No overlap between sub-questions.
 - Exactly one sub-question must look for criticism, failures, limitations or counter-evidence.
-- Only mention a year if recency matters, and then use the current one."""
+- Do not limit a search to a single year unless the question asks for that year; say "recent" instead."""
 
 
 class Plan(BaseModel):
