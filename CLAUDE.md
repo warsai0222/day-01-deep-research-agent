@@ -7,7 +7,11 @@ sources numbered in code) -> Citation Verifier (regex check + LLM spot-check, on
 Baseline to beat: repo ashishpatel26/500-AI-Agents-Projects, agents/01-web-research-agent (run in its own venv, save 3 answers to baseline/).
 
 Status
-- [x] Project scaffolded, deps installed, .env.example, folders
-- [x] Step 2 written (untested): src/deep_research/react_scratch.py (framework-free ReAct loop)
-- [ ] User must create .env (ANTHROPIC_API_KEY, TAVILY_API_KEY) and set an API spend limit
-- [ ] Run baseline, write NOTES.md (3 baseline weaknesses), test react_scratch, then steps 3-13
+- [x] Blocks A-B: baseline weaknesses (NOTES.md), 3 baseline answers in baseline/ (patched to Haiku, see its README)
+- [x] Block C (Steps 2-7): ReAct scratch loop, state, planner, parallel researchers, reflector, writer
+- [ ] Step 6 gap: a live vague question giving exactly one extra round was not observed (unit-tested only)
+- [ ] Block D: Step 8 citation verifier, Step 9 checkpointer + streaming, Step 10 Streamlit UI
+- [ ] Blocks E-G: 15-question eval vs baseline, README, LinkedIn post
+
+Checks: `uv run pytest`; `uv run python evals/{planner,research,report}_check.py` (real API calls, saved to evals/results/).
+Baseline venv: ../_baseline/web-research-agent/.venv (needed again in Block E).

@@ -1,0 +1,40 @@
+"""Step 7 "done when": a question becomes a markdown report with a sources list. Real API calls.
+
+Run: uv run python evals/report_check.py ["your question"]
+"""
+import os
+import re
+import sys
+import time
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+
+from deep_research.graph import build_graph  # noqa: E402
+from report import Report  # noqa: E402
+
+question = " ".join(sys.argv[1:]) or (
+    "What are the most significant AI security risks that have emerged recently, such as prompt injection, "
+    "agent hijacking and data leaks, and how are organizations responding?")
+
+start = time.time()
+out = build_graph().invoke({"question": question}, {"max_concurrency": 4, "recursion_limit": 12})
+seconds = time.time() - start
+
+text = out["report"]
+body, _, sources = text.partition("\n## Sources")
+listed = {int(n) for n in re.findall(r"(?m)^(\d+)\. ", sources)}
+cited = [int(n) for n in re.findall(r"\[(\d+)\]", body)]
+unknown = sorted(set(cited) - listed)
+
+report = Report("report-check")
+report.add(f"Writer model: {os.environ.get('LLM_MODEL', 'claude-sonnet-5-5')}")
+report.add(f"Question: {question}")
+report.add(f"Time: {seconds:.1f}s, extra search rounds: {out.get('round', 0)}, findings: {len(out['findings'])}")
+report.add(f"Words (without sources): {len(body.split())}, citations: {len(cited)}, "
+           f"sources listed: {len(listed)}, sources cited: {len(set(cited) & listed)}, unknown numbers: {unknown}")
+report.add(f"Has 'What we don't know': {'what we don' in body.lower()}")
+report.add("\n---\n")
+report.add(text)
+report.save()
+sys.exit(0 if cited and listed and not unknown else 1)

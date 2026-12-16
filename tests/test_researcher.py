@@ -46,6 +46,7 @@ def test_one_branch_per_sub_question_and_failures_do_not_sink_the_run(monkeypatc
 
     monkeypatch.setattr(graph_module, "planner", lambda state: {"sub_questions": ["a?", "b?", "boom?"]})
     monkeypatch.setattr(graph_module, "reflector", lambda state: {"sub_questions": []})
+    monkeypatch.setattr(graph_module, "writer", lambda state: {"report": "r"})
     monkeypatch.setattr(researcher, "web_search", fake_search)
     monkeypatch.setattr(researcher, "fast_llm", lambda: FakeLLM(["https://a.com/1", "https://b.com/1"]))
 
