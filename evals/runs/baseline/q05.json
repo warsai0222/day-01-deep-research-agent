@@ -1,0 +1,64 @@
+{
+  "query": "Are stablecoins being used for cross-border business payments, and what holds adoption back?",
+  "report": "# Research Report: Stablecoins in Cross-Border Business Payments\n\n## Summary\n\nStablecoins are being used for cross-border business payments, but mainly as a transit layer rather than a store of value. Early adopters include freelance marketplaces, exporters, and companies with distributed international teams. They typically convert local currency into a stablecoin, move it across borders, and convert it back on arrival. The main use cases are supplier payments, intercompany treasury settlement, and contractor payroll.\n\nAdoption is held back less by the technology than by the operational layer around it. The main obstacles are converting stablecoins back into local currency, fragmented liquidity, on- and off-ramp friction, custody and counterparty risk, and compliance requirements. Corporate finance teams also need predictable cost, settlement time, and audit-ready reporting, which many providers have not yet delivered. The sources are mostly vendor or industry blogs, so the adoption claims are directional rather than independently measured.\n\n## Key Findings\n\n**Where adoption is happening**\n- Early adopters are freelance marketplaces, export businesses, and companies with distributed international teams (findtechome.com).\n- Stablecoins are used as an intermediate step: local currency in, stablecoin across the border, local currency out. They are not held as long-term reserves (findtechome.com).\n- Emerging markets in Africa, the Philippines, and Indonesia are cited as places where merchants already use stablecoins (Triple-A).\n- Three B2B use cases are identified as the clearest fit against traditional methods: cross-border supplier payments, intercompany treasury settlement, and contractor payroll (DashDevs).\n\n**Why businesses are interested**\n- Stablecoins offer on-demand liquidity, letting treasury teams move dollar-denominated value across subsidiaries quickly (Yellowcard).\n- Businesses cite avoiding currency devaluation shocks and working around capital controls as motivations (Yellowcard).\n- Concern about fraud, money laundering, and crypto market risk, which previously deterred businesses, has largely faded. Interest now focuses more on the opportunity than the risks (Triple-A).\n- Some practitioners argue stablecoins are becoming infrastructure rather than pilots (DashDevs).\n\n**What holds adoption back**\n- **Off-ramp reliability:** Converting stablecoins back into local currency still depends on access to reliable liquidity, which is the most cited unresolved problem (findtechome.com).\n- **Liquidity fragmentation and on/off-ramp friction:** Named as primary failure modes for B2B use (DashDevs).\n- **Custody and counterparty risk:** Businesses must rely on third parties to hold and move assets (DashDevs).\n- **Technology-first sales pitches:** Providers often sell chains, throughput, and programmability, while treasurers buy outcomes: known cost, known arrival time, and fit with existing systems and audits. This gap is described as a main reason adoption lags the technology (The Paypers).\n- **Regulatory clarity:** One vendor survey claims 95% of CFOs cite regulatory clarity and compliance as the top adoption driver. This figure is unverified and comes from a company that sells compliant infrastructure.\n- **Bank participation varies by market:** In the US and Japan, banks reportedly start with custody and issuance rather than payments (The Paypers).\n\n**Recommended adoption path**\n- Dual-rail orchestration, which keeps traditional and stablecoin rails side by side, is presented as the pragmatic route to adoption (DashDevs).\n- Prioritize partners with licensed infrastructure, audit-ready reporting, and proven security (Yellowcard).\n\n## Limitations\n\n- No transaction volume, market share, or independent survey data appears in the sources, so the extent of adoption cannot be quantified from these results.\n- Most sources are vendor or industry marketing content with commercial interests in the outcome.\n- Several snippets are truncated, so some arguments (such as the full discussion of off-ramp availability) are incomplete.\n\n## Sources\n\n1. findtechome.com, \"How Stablecoins Are Reshaping Cross Border Payments.\" https://findtechome.com/how-stablecoins-are-reshaping-cross-border-payments\n2. DashDevs, \"Stablecoins for Cross-Border Payments: B2B Guide 2026.\" https://dashdevs.com/blog/stablecoins-for-cross-border-payments\n3. Yellowcard, \"How Stablecoins Are Revolutionizing Cross-Border Payments.\" https://yellowcard.io/blog/http-stablecoins-cross-border-payments\n4. The Paypers, \"How stablecoins are transforming cross-border payments\" (interview with Darren Wang). https://thepaypers.com/crypto-web3-and-cbdc/interviews/stablecoins-as-a-settlement-layer-darren-wang-on-cross-border-payments\n5. Triple-A, \"Stablecoin Cross-Border Payments Explained.\" https://www.triple-a.io/blog/stablecoin-cross-border-payments",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1284,
+      "output_tokens": 2400,
+      "total_tokens": 3684,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 12.0,
+  "search_results": [
+    {
+      "url": "https://findtechome.com/how-stablecoins-are-reshaping-cross-border-payments",
+      "title": "How Stablecoins Are Reshaping Cross Border Payments - findtechome.com",
+      "score": 0.8200375,
+      "content": "# Where adoption is happening fastest\nFreelance marketplaces, export businesses, and companies with distributed international teams are among the earliest adopters, often using stablecoins as a middle step, converting local currency in, moving value across borders as a stablecoin, then converting to local currency out, rather than as a long term store of value. [...] \n\n# What has not been solved yet\nConverting stablecoins back into local currency still depends on the availability of a reliable exchange or on-ramp in the receiving country, which is not universal, and users in some markets still face friction on the last mile of a transaction even after the cross border transfer itself is fast. [...] Volatility risk is generally low for a well collateralized, dollar pegged stablecoin, but not zero, and businesses still need to manage counterparty risk with whichever issuer backs the coin they use. Even with those caveats, the core value proposition, moving money across a border in minutes instead of days, is real enough that adoption has kept growing through 2026 rather than fading as a passing trend.\n* Share This Article",
+      "raw_content": null,
+      "id": "40a3eb-00"
+    },
+    {
+      "url": "https://dashdevs.com/blog/stablecoins-for-cross-border-payments",
+      "title": "Stablecoins for Cross-Border Payments: B2B Guide 2026 | DashDevs",
+      "score": 0.7981868,
+      "content": "# How Stablecoins Are Changing Cross-Border Payments for Businesses\n- Cross-border supplier payments, intercompany treasury settlement, and contractor payroll are the three B2B use cases where stablecoin economics clearest beat traditional payment methods.\n- Liquidity fragmentation, on/off-ramp friction, and custody counterparty risk remain the primary failure modes\u2014dual-rail orchestration is the pragmatic adoption path. [...] \n## Stablecoin cross border payments are infrastructure, not a pilot category\nCorporate adoption accelerated after regulatory clarity improved in major markets and issuer scale crossed a threshold institutions could underwrite. Payment stablecoins \u2014 dollar-pegged tokens designed for settlement rather than speculation \u2014 now circulate at volumes that exceed many national payment systems. [...] McKinsey estimates stablecoin circulation still represents less than one percent of global money flows, but B2B adoption concentrates in corridors where traditional payment methods impose the highest friction: emerging-market supplier bases, multi-entity treasury structures, and contractor networks paid across borders.",
+      "raw_content": null,
+      "id": "644927-01"
+    },
+    {
+      "url": "https://yellowcard.io/blog/http-stablecoins-cross-border-payments",
+      "title": "How Stablecoins Are Revolutionizing Cross-Border Payments",
+      "score": 0.78874594,
+      "content": "# How Stablecoins Are Revolutionizing Cross-Border Payments\n## Key Takeaways\n* Regulatory clarity and compliance matter most\u201495% of CFOs cite it as the top adoption driver, so prioritize partners with licensed infrastructure, audit-ready reporting, and proven security.\n* Stablecoins unlock on-demand liquidity, giving treasury teams the power to instantly move digital USD across subsidiaries\u2014bypassing capital controls and avoiding currency devaluation shocks. [...] \n## The Cross-Border Payment Challenge in Emerging Markets\n### Why Traditional Cross-Border Payments Hold Businesses Back\n* Multi-day transaction times due to reliance on outdated correspondent banking networks\n* High transaction fees and FX spreads that eat directly into profit margins\n* Multiple intermediaries involved, each increasing costs and complexity\n* Limited access to hard currencies like USD, leading to frustrating liquidity bottlenecks [...] \n## How Stablecoins Transform Cross-Border Transactions\n### Quantifying the Impact\n* 90% of financial institutions are piloting or planning to integrate stablecoins for payments as of 2025.\n* Nearly half already use stablecoins for cross-border settlement as part of their core operations.\nBut stablecoin benefits aren\u2019t uniform everywhere.\n* Network fees can occasionally rise, impacting corridors with lower liquidity.\n* Regulatory environments may introduce friction or slow adoption.\n* Not every blockchain corridor offers deep liquidity yet, especially in developing markets.",
+      "raw_content": null,
+      "id": "03eef8-02"
+    },
+    {
+      "url": "https://thepaypers.com/crypto-web3-and-cbdc/interviews/stablecoins-as-a-settlement-layer-darren-wang-on-cross-border-payments",
+      "title": "How stablecoins are transforming cross-border payments | The Paypers",
+      "score": 0.78874594,
+      "content": "Stablecoins will become a mainstream payment rail when finance teams stop noticing them. Much of the industry still sells the technology: chains, throughput, programmability. Corporate treasurers buy outcomes. They want a known cost, a known arrival time, and a transaction that fits their existing systems and passes an audit. The gap between those two conversations is the main reason adoption has lagged the technology. [...] In the US and Japan, banks tend to start with custody and issuance and work toward payments. In Asia's trade corridors, payment firms and their business customers usually move first, and banks follow once the flows are proven.\n\nThat brings me back to where I started. Businesses are not asking for stablecoins, but asking for payments that arrive when expected, at a known cost. Where that need is sharpest, adoption will move first.\n\nAbout author",
+      "raw_content": null,
+      "id": "edf1bb-03"
+    },
+    {
+      "url": "https://www.triple-a.io/blog/stablecoin-cross-border-payments",
+      "title": "Stablecoin Cross-Border Payments Explained",
+      "score": 0.7709825,
+      "content": "# Stablecoin Cross-Border Payments Explained\n## Why stablecoin adoption is accelerating\nA few years ago, many businesses stayed away from stablecoins because of concerns about fraud, money laundering and broader risks with the crypto market. That hesitation has largely faded. Today, businesses are increasingly focused on the opportunity stablecoins offer than on the risks that previously held them back. [...] In emerging markets across Africa, the Philippines, and Indonesia, merchants already use stablecoins as a practical tool against local currency volatility, similar to their shift from cash to digital wallets like M-Pesa and GCash. What has been missing for wider business adoption has been institutional legitimacy: regulated platforms with clear rules that allow companies to use stablecoins with greater confidence. [...] That said, it\u2019s still early in the adoption phase. FXC Intelligence estimates that stablecoins still account for less than 1% of cross-border payments, even as many providers report year-over-year growth rates above 100% . This gap reflects a market still moving from isolated pilots to widespread adoption. While stablecoins offer powerful advantages, they have not yet become the default infrastructure.\n\n\u200d",
+      "raw_content": null,
+      "id": "750407-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q05",
+  "run_at": "2026-12-16 19:39",
+  "llm_cost_usd": 0.00133
+}

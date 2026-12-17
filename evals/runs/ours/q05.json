@@ -1,0 +1,145 @@
+{
+  "report": "# Stablecoins in Cross-Border Business Payments: Early Use, Real Barriers\n\n## Summary\n\nStablecoins are being used for cross-border and treasury payments, and measured volumes are growing. They still make up a small share of global payments, and the estimates of that share differ widely between sources [1][8]. The barriers the sources identify include fragmented regulation, on- and off-ramp friction and conversion fees, custody counterparty risk, de-pegging events, and accounting uncertainty [4][7][9][10][11]. Much of the evidence comes from single reports or commentary, so the findings are best treated as indicative.\n\n## Are businesses using them?\n\nYes, there is evidence of stablecoin use in cross-border and treasury payments, though it is a mix of volume estimates and corporate examples [2][3].\n\n- **Payments volume.** McKinsey and Artemis Analytics estimated actual stablecoin payments at about $390 billion a year, on a December 2025 run-rate. They put that at roughly 0.02% of global payments volume [1].\n- **Growth in 2026.** Allium's September 2026 report put stablecoin payments at between $401 billion and $527 billion from January to August 2026, up 42% to 63% year over year [2]. The two figures cover different periods and come from different analysts, so they should not be read as one consistent series.\n- **Corporate and provider activity.** Convera, a global B2B payments provider, announced a partnership with Ripple in March 2026 [3]. It is meant to let organizations make cross-border and treasury payments using stablecoins [3]. Siemens uses JPMorgan's JPM Coin to automate liquidity sweeps between international accounts [3].\n\nThese examples show intent and some live treasury use [3]. They do not show how widespread adoption is among businesses generally.\n\n## How large is the share?\n\nThe sources disagree on share. One analysis puts actual stablecoin payments at roughly 0.02% of global payments volume [1]. Another says stablecoins account for just 1% of global payment flows [8]. That second source says the figure has not changed since 2023, despite explosive growth in absolute volume [8]. The snippets do not explain the gap, which may reflect different definitions or methods. Both sources agree the share is small.\n\n## What holds adoption back\n\n### Regulatory fragmentation\n\nOne source calls regulatory fragmentation the most significant obstacle [4]. It notes that although the GENIUS Act addressed U.S. stablecoin oversight, the EU (under MiCA), Singapore, and Hong Kong each maintain distinct compliance requirements [4].\n\nA separate analysis spells out the cost. An issuer serving cross-border demand in the EU, US, Singapore, and Japan must effectively run four compliance programs. Each has its own capital, custody, and reporting requirements [5]. That cost structure favors large, well-capitalized issuers and raises barriers for new entrants [5].\n\nSome countries go further. China, for example, prohibits crypto-based payments [6]. Nigeria enforces capital controls that could affect stablecoin off-ramps [6].\n\n### On-ramp and off-ramp costs and liquidity\n\nConversion fees for on-ramping and off-ramping run from 0.5% to more than 2% per leg [10]. On a full round trip that is 1% to 4%, depending on provider, corridor, and volume [10].\n\nCost is not the only issue. One source says converting to local currency at a predictable spread, in the volume needed, is harder than sending the stablecoin itself [12]. Another names liquidity fragmentation, on/off-ramp friction, and custody counterparty risk as the primary failure modes [7].\n\n### Stability and risk\n\nOne source points to six hundred de-pegging events in two years. It says these suggest real vulnerabilities that will shape adoption speed [9]. The snippet gives no further detail on how these events were counted or how severe they were. Custody counterparty risk is listed separately as a primary failure mode [7].\n\n### Accounting\n\nAccounting treatment can raise questions about whether stablecoins are cash equivalents or other assets [11]. The snippet frames this as a source of questions, not as a settled problem.\n\n## Pragmatic path\n\nOne source argues that dual-rail orchestration is the pragmatic adoption path [7]. It does not define the term in the snippet. The snippet does not say which rails are combined or whether stablecoins are meant to replace existing ones [7]. The Convera\u2013Ripple partnership and Siemens's use of JPM Coin show provider-led and bank-linked routes in practice [3]. They do not by themselves show that dual-rail orchestration is the dominant model.\n\n## What we don't know\n\n- **True cross-border business share.** The volume figures cover \"stablecoin payments\" broadly. The snippets do not say how much of that is cross-border business-to-business activity [1][2].\n- **Why the share estimates differ.** The gap between roughly 0.02% and 1% is unexplained in the evidence [1][8].\n- **Scale of corporate adoption.** The evidence gives a partnership announcement and one corporate example. It gives no count of businesses using stablecoins or the value they move [3].\n- **Which barrier matters most in practice.** One source ranks regulatory fragmentation first [4], and others emphasize ramps and liquidity [7][12]. None of the evidence tests these claims against each other.\n- **Whether costs will fall.** The evidence gives current fee ranges but no trend [10].\n- **Impact of de-pegging.** The evidence does not say how severe the six hundred events were, or whether they affected business payments [9].\n- **Whether regulation will converge.** The evidence describes divergent regimes but gives no outlook for harmonization [4][5].\n\n## Sources\n\n1. Stablecoin Statistics 2026: Market Data for Finance Teams - <https://www.inxy.io/blog/stablecoin-statistics-2026>\n2. Stablecoin payment statistics 2026: B2B and cross-border | BlindPay - <https://blindpay.com/resources/more/stablecoin-payments-statistics-2026>\n3. Stablecoins: Coming for $100 trillion global B2B payments market - <https://blog.451alliance.com/stablecoins-are-coming-for-the-100-trillion-global-b2b-payments-market>\n4. Morph Stablecoin Report: $33T Annual Volume, 10% Cross-Border Payments by 2030 \u2014 Coincu - <https://coincu.com/news/morph-stablecoin-33t-annual-volume-10-percent-cross-border-payments-2030>\n5. Stablecoin Issuers Face Conflicting Licensing And Reserve Rules Across EU And US In 2026 | OneBullEx - <https://www.onebullex.com/news/articles/stablecoin-issuers-face-conflicting-licensing-and-reserve-rules-across-eu-and-us-in-2026>\n6. Stablecoins for Cross-Border Payments: A Guide | Stripe - <https://stripe.com/en-mx/resources/more/stablecoin-cross-border-payments>\n7. Stablecoins for Cross-Border Payments: B2B Guide 2026 | DashDevs - <https://dashdevs.com/blog/stablecoins-for-cross-border-payments>\n8. 2026 Stablecoin Flow Analysis: How Regulatory Clarity is Driving Record Cross-Border Liquidity | Stablecoin Flows - <https://www.stablecoinflows.com/2026-stablecoin-flow-analysis-how-regulatory-clarity-is-driving-record-cross-bor>\n9. Stablecoins & Cross-Border Payments 2026 \u2014 Stablecon Edition | OpenFX - <https://www.openfx.com/reports/stablecoins-cross-border-payments-2026-stablecon-edition>\n10. Stablecoin Payment Infrastructure in 2026 - <https://www.inxy.io/blog/stablecoin-payment-infrastructure-in-2026>\n11. Stablecoin Payments: Multi-Rail Adoption Pace Irks Advocates - OneSafe Blog - <https://www.onesafe.io/blog/stablecoin-payments-multi-rail-adoption-2026>\n12. Stablecoin Payments for Business: From Pilot to Production - <https://spacedev.io/blog/stablecoin-payments-for-business>",
+  "seconds": 37.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 31379,
+      "output_tokens": 5490,
+      "total_tokens": 36869
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 836
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 5270,
+      "output_tokens": 2977,
+      "total_tokens": 8247
+    }
+  },
+  "searches": 5,
+  "findings": [
+    {
+      "sub_question": "Recent data on stablecoin volume and share used for cross-border business-to-business payments and remittances",
+      "claim": "McKinsey and Artemis Analytics estimated actual stablecoin payments at about $390 billion a year, roughly 0.02% of global payments volume, in an analysis published in February 2026.",
+      "url": "https://www.inxy.io/blog/stablecoin-statistics-2026",
+      "snippet": "Actual stablecoin payments, annualised | about $390 billion (roughly 0.02% of global payments) | December 2025 run-rate | McKinsey, February 2026"
+    },
+    {
+      "sub_question": "Recent data on stablecoin volume and share used for cross-border business-to-business payments and remittances",
+      "claim": "Stablecoin payments reached between $401 billion and $527 billion from January to August 2026, up 42% to 63% year over year, according to Allium's September 2026 report.",
+      "url": "https://blindpay.com/resources/more/stablecoin-payments-statistics-2026",
+      "snippet": "Stablecoin payments reached between $401 billion and $527 billion from January to August 2026, up 42% to 63% year over year, according to Allium's September 2026 report."
+    },
+    {
+      "sub_question": "Case studies of companies or banks using stablecoins for international B2B payments and settlement",
+      "claim": "Convera Holdings LLC announced a partnership with Ripple Labs Inc. in March 2026 that will enable organizations to make cross-border and treasury payments using stablecoins.",
+      "url": "https://blog.451alliance.com/stablecoins-are-coming-for-the-100-trillion-global-b2b-payments-market",
+      "snippet": "Convera Holdings LLC: The global B2B payments provider announced a partnership with Ripple Labs Inc. in March 2026 that will enable organizations to make cross-border and treasury payments using stablecoins."
+    },
+    {
+      "sub_question": "Case studies of companies or banks using stablecoins for international B2B payments and settlement",
+      "claim": "Siemens uses JPMorgan Chase & Co.'s JPM Coin to automate liquidity sweeps between international accounts.",
+      "url": "https://blog.451alliance.com/stablecoins-are-coming-for-the-100-trillion-global-b2b-payments-market",
+      "snippet": "Additionally, Siemens uses JPMorgan Chase & Co.\u2019s JPM Coin to automate liquidity sweeps between international accounts."
+    },
+    {
+      "sub_question": "Regulatory barriers to stablecoin use in cross-border business payments across major jurisdictions",
+      "claim": "Regulatory fragmentation is described as the most significant obstacle to stablecoin cross-border payments, with the EU (under MiCA), Singapore, and Hong Kong each maintaining distinct compliance requirements.",
+      "url": "https://coincu.com/news/morph-stablecoin-33t-annual-volume-10-percent-cross-border-payments-2030",
+      "snippet": "Regulatory fragmentation is the most significant obstacle. While the GENIUS Act addressed U.S. stablecoin oversight, jurisdictions like the EU (under MiCA), Singapore, and Hong Kong each maintain distinct compliance requirements."
+    },
+    {
+      "sub_question": "Regulatory barriers to stablecoin use in cross-border business payments across major jurisdictions",
+      "claim": "A stablecoin issuer serving cross-border payment demand in the EU, US, Singapore and Japan must effectively run four compliance programs, each with its own capital, custody, and reporting requirements, which favors large well-capitalized issuers.",
+      "url": "https://www.onebullex.com/news/articles/stablecoin-issuers-face-conflicting-licensing-and-reserve-rules-across-eu-and-us-in-2026",
+      "snippet": "A stablecoin issuer that wants to serve cross-border payment demand in the EU, the US, Singapore, and Japan must effectively run four compliance programs, each with its own capital, custody, and reporting requirements. That cost structure favors large, well-capitalized issuers and raises barriers for new entrants"
+    },
+    {
+      "sub_question": "Regulatory barriers to stablecoin use in cross-border business payments across major jurisdictions",
+      "claim": "Some countries restrict or ban stablecoin use entirely, for example China prohibits crypto-based payments, and Nigeria enforces capital controls that could affect stablecoin off-ramps.",
+      "url": "https://stripe.com/en-mx/resources/more/stablecoin-cross-border-payments",
+      "snippet": "Some countries are following those leads, while others restrict or ban stablecoin use entirely. [...] China, for example, prohibits crypto-based payments. Other countries, such as Nigeria, enforce capital controls that could affect stablecoin off-ramps."
+    },
+    {
+      "sub_question": "Criticisms, failures, and limitations of stablecoins for cross-border payments, including depegging, liquidity, off-ramp, and compliance problems",
+      "claim": "Liquidity fragmentation, on/off-ramp friction, and custody counterparty risk are described as the primary failure modes for stablecoins in cross-border business payments.",
+      "url": "https://dashdevs.com/blog/stablecoins-for-cross-border-payments",
+      "snippet": "Liquidity fragmentation, on/off-ramp friction, and custody counterparty risk remain the primary failure modes\u2014dual-rail orchestration is the pragmatic adoption path."
+    },
+    {
+      "sub_question": "Criticisms, failures, and limitations of stablecoins for cross-border payments, including depegging, liquidity, off-ramp, and compliance problems",
+      "claim": "Stablecoins account for just 1% of global payment flows, a figure that has remained unchanged since 2023 despite explosive growth in absolute volume.",
+      "url": "https://www.stablecoinflows.com/2026-stablecoin-flow-analysis-how-regulatory-clarity-is-driving-record-cross-bor",
+      "snippet": "However, stablecoins still account for just 1% of global payment flows, a figure that has remained unchanged since 2023 despite explosive growth in absolute volume."
+    },
+    {
+      "sub_question": "Criticisms, failures, and limitations of stablecoins for cross-border payments, including depegging, liquidity, off-ramp, and compliance problems",
+      "claim": "Six hundred de-pegging events in two years suggest real vulnerabilities that will shape adoption speed.",
+      "url": "https://www.openfx.com/reports/stablecoins-cross-border-payments-2026-stablecon-edition",
+      "snippet": "Six hundred de-pegging events in two years suggest real vulnerabilities that will shape adoption speed."
+    },
+    {
+      "sub_question": "Operational and infrastructure obstacles such as on/off-ramp costs, FX liquidity, accounting and tax treatment for businesses adopting stablecoin payments",
+      "claim": "Conversion fees for on-ramping and off-ramping stablecoins run from 0.5% to more than 2% per leg, or 1% to 4% on a full round trip, depending on provider, corridor, and volume.",
+      "url": "https://www.inxy.io/blog/stablecoin-payment-infrastructure-in-2026",
+      "snippet": "Depending on provider, corridor, and volume, conversion fees run from 0.5% to more than 2% per leg \u2014 1% to 4% on a full round trip."
+    },
+    {
+      "sub_question": "Operational and infrastructure obstacles such as on/off-ramp costs, FX liquidity, accounting and tax treatment for businesses adopting stablecoin payments",
+      "claim": "Accounting treatment for stablecoins can raise questions about whether they are cash equivalents or other assets.",
+      "url": "https://www.onesafe.io/blog/stablecoin-payments-multi-rail-adoption-2026",
+      "snippet": "Accounting treatment for stablecoins can raise questions about cash equivalents versus other assets."
+    },
+    {
+      "sub_question": "Operational and infrastructure obstacles such as on/off-ramp costs, FX liquidity, accounting and tax treatment for businesses adopting stablecoin payments",
+      "claim": "Off-ramp liquidity is harder than sending the stablecoin: converting to local currency at a predictable spread, in the volume needed, is harder than sending the stablecoin itself.",
+      "url": "https://spacedev.io/blog/stablecoin-payments-for-business",
+      "snippet": "Converting to local currency at a predictable spread, in the volume you need, is harder than sending the stablecoin."
+    }
+  ],
+  "sources": {
+    "https://www.inxy.io/blog/stablecoin-statistics-2026": "Stablecoin Statistics 2026: Market Data for Finance Teams",
+    "https://blindpay.com/resources/more/stablecoin-payments-statistics-2026": "Stablecoin payment statistics 2026: B2B and cross-border | BlindPay",
+    "https://blog.451alliance.com/stablecoins-are-coming-for-the-100-trillion-global-b2b-payments-market": "Stablecoins: Coming for $100 trillion global B2B payments market",
+    "https://coincu.com/news/morph-stablecoin-33t-annual-volume-10-percent-cross-border-payments-2030": "Morph Stablecoin Report: $33T Annual Volume, 10% Cross-Border Payments by 2030 \u2014 Coincu",
+    "https://www.onebullex.com/news/articles/stablecoin-issuers-face-conflicting-licensing-and-reserve-rules-across-eu-and-us-in-2026": "Stablecoin Issuers Face Conflicting Licensing And Reserve Rules Across EU And US In 2026 | OneBullEx",
+    "https://stripe.com/en-mx/resources/more/stablecoin-cross-border-payments": "Stablecoins for Cross-Border Payments: A Guide | Stripe",
+    "https://dashdevs.com/blog/stablecoins-for-cross-border-payments": "Stablecoins for Cross-Border Payments: B2B Guide 2026 | DashDevs",
+    "https://www.stablecoinflows.com/2026-stablecoin-flow-analysis-how-regulatory-clarity-is-driving-record-cross-bor": "2026 Stablecoin Flow Analysis: How Regulatory Clarity is Driving Record Cross-Border Liquidity | Stablecoin Flows",
+    "https://www.openfx.com/reports/stablecoins-cross-border-payments-2026-stablecon-edition": "Stablecoins & Cross-Border Payments 2026 \u2014 Stablecon Edition | OpenFX",
+    "https://www.inxy.io/blog/stablecoin-payment-infrastructure-in-2026": "Stablecoin Payment Infrastructure in 2026",
+    "https://www.onesafe.io/blog/stablecoin-payments-multi-rail-adoption-2026": "Stablecoin Payments: Multi-Rail Adoption Pace Irks Advocates - OneSafe Blog",
+    "https://spacedev.io/blog/stablecoin-payments-for-business": "Stablecoin Payments for Business: From Pilot to Production"
+  },
+  "verdict": "pass",
+  "errors": [],
+  "metrics": {
+    "citation_coverage": 0.65,
+    "support_rate": 0.6,
+    "sampled": 5,
+    "repaired_checked": 4,
+    "repaired_support_rate": 1.0
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q05",
+  "query": "Are stablecoins being used for cross-border business payments, and what holds adoption back?",
+  "run_at": "2026-12-16 19:40",
+  "llm_cost_usd": 0.04619
+}

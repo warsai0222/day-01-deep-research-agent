@@ -1,0 +1,62 @@
+{
+  "q01": {
+    "A": "baseline",
+    "B": "ours"
+  },
+  "q02": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q03": {
+    "A": "baseline",
+    "B": "ours"
+  },
+  "q04": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q05": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q06": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q07": {
+    "A": "baseline",
+    "B": "ours"
+  },
+  "q08": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q09": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q10": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q11": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q12": {
+    "A": "baseline",
+    "B": "ours"
+  },
+  "q13": {
+    "A": "baseline",
+    "B": "ours"
+  },
+  "q14": {
+    "A": "ours",
+    "B": "baseline"
+  },
+  "q15": {
+    "A": "ours",
+    "B": "baseline"
+  }
+}

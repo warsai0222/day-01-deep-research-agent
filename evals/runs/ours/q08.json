@@ -1,0 +1,131 @@
+{
+  "report": "# Do Telehealth Visits Produce Outcomes Comparable to In-Person Care?\n\n## Summary\n\nThe evidence reviewed here mostly points to comparable outcomes between telehealth and in-person care. This holds for many conditions, especially in primary care and mental health. A 2024 systematic review of 77 studies found generally small differences, but most of the included studies had a serious or high risk of bias [1]. There are exceptions, such as eating disorders, and some signs that a share of virtual visits leads to follow-up in person [7][8]. The evidence is uneven across conditions and delivery modes.\n\n## Broad evidence across conditions\n\nA 2024 Johns Hopkins systematic review of 77 studies found that differences in healthcare use and clinical outcomes between telehealth and in-person care were generally small and/or not clinically meaningful [1]. The same review noted that most included studies had a serious or high risk of bias, so the finding is only as strong as the underlying studies [1].\n\nA rapid systematic review of allied health interventions reported that telehealth delivered similar improvements to face-to-face care for several outcomes. These were knee range, Health-Related Quality of Life, pain, language function, depression, anxiety, and Post-Traumatic Stress Disorder [4].\n\n## Primary care and chronic disease\n\nA separate systematic review found few studies comparing clinical outcomes of synchronous telemedicine with in-person office visits [2]. Within that limited literature, telemedicine in primary care was not inferior to in-person visits for managing diabetes, hypertension, or hypercholesterolemia [2].\n\nOne randomized trial examined telemonitoring among patients at high risk of readmission. It used a modified intention-to-treat analysis. Readmission or death within 30 days was 18.2% (87/477) in the telemonitoring group and 23.7% (137/578) in the control group [5]. The absolute risk difference was \u22125.5% (95% CI \u221210.4 to \u22120.6%) [5]. This is a single trial of telemonitoring, not of routine video visits, so it shows that remote approaches can match or beat usual care in one setting rather than speaking to telehealth visits in general [5].\n\n## Mental health\n\nMental health research includes trials and meta-analyses finding no significant difference in symptom outcomes between telehealth and face-to-face therapy [3][9][10].\n\n- A meta-analysis of 12 trials of psychotherapy for less common mental health conditions found no significant difference in symptom severity between telehealth and face-to-face therapy immediately after treatment (SMD 0.05, 95% CI \u22120.17 to 0.27) [3]. It found no difference at any other follow-up time point either [3].\n- A 2017 Lancet Psychiatry trial, described as one of the largest randomised controlled trials in this space, found internet-delivered CBT for depression non-inferior to face-to-face CBT. Internet-delivered CBT for depression was non-inferior to face-to-face CBT across all primary and secondary outcome measures, at both post-treatment and 12-month follow-up [9].\n- A study of youth with anxiety found that CBT delivered via telehealth was similarly efficacious as CBT delivered in person [10].\n- Working alliance scores are slightly lower in videoconferencing than in in-person psychotherapy. The source states this does not affect clinical outcomes or symptom reduction [8].\n\n## Where in-person care may do better\n\nThe picture is not uniform. One source reports that face-to-face treatment is superior for eating disorders, with a standardized mean difference of 0.368 favoring in-person care [8]. The snippet gives no further detail on the studies behind this figure [8].\n\nA review of telehealth visits in a Florida family medicine department affiliated with the Mayo Clinic raised a different concern. Over 16% of patients presented within 30 days of their virtual visit for in-person evaluations their physician had not originally suggested [7]. In 60% of those in-person visits, the diagnosis changed [7]. This is a single-department review. The snippet does not say whether the change in diagnosis harmed patients or how this compares with return visits after in-person care [7].\n\n## Mode of telehealth matters\n\nNot all telehealth is the same. A cross-sectional analysis found that video consultations were associated with higher patient-reported helpfulness and lower short-term recurrence than telephone consultations [6]. Telephone offered faster access [6]. Because the analysis is cross-sectional, it shows association rather than cause [6].\n\n## Overall reading\n\nFor many common conditions, particularly depression, anxiety, and the primary care management of diabetes, hypertension, and hypercholesterolemia, the evidence reviewed suggests telehealth performs comparably to in-person care [2][3][9][10]. Reviews that span many conditions also find small or non-meaningful differences [1][4]. That conclusion carries real caveats. The risk of bias is high in much of the underlying research [1]. Direct comparative studies of clinical outcomes in primary care are few [2]. Some conditions, such as eating disorders, may respond better to in-person treatment [8]. Some virtual visits are followed by unplanned in-person care [7].\n\n## What we don't know\n\n- How much the high risk of bias in most included studies might change the conclusion that differences are small [1].\n- Whether the equivalence seen in primary care for diabetes, hypertension, and hypercholesterolemia extends to other conditions, given how few comparative studies exist [2].\n- How the finding on eating disorders was derived, and whether it applies across patient groups and treatment types [8].\n- Whether the 16% rate of unplanned in-person follow-up after virtual visits is higher than after in-person visits, and whether those diagnostic changes affected patient outcomes [7].\n- How well results from telemonitoring and internet-delivered CBT carry over to ordinary video visits [5][9].\n- How telephone visits compare with in-person care on clinical outcomes, since the evidence here compares only telephone with video [6].\n\n## Sources\n\n1. What Conditions Can Be Treated Through Telehealth: The Complete 2026 Evidence-Based Guide | TeleDirectMD - <https://teledirectmd.com/health-guides/complete-telehealth-conditions-guide>\n2. Influence of synchronous primary care telemedicine versus in-person visits on diabetes, hypertension, and hyperlipidemia outcomes: a systematic review - <https://pmc.ncbi.nlm.nih.gov/articles/PMC8936383>\n3. Telehealth Versus Face-to-face Psychotherapy for Less Common Mental Health Conditions: Systematic Review and Meta-analysis of Randomized Controlled Trials - Bond University Research Portal - <https://research.bond.edu.au/en/publications/telehealth-versus-face-to-face-psychotherapy-for-less-common-ment>\n4. Delivery of Allied Health Interventions Using Telehealth Modalities: A Rapid Systematic Review of Randomized Controlled Trials - <https://www.mdpi.com/2227-9032/12/12/1217>\n5. Home Telemonitoring to Reduce Readmission of High-Risk Patients: a Modified Intention-to-Treat Randomized... - <https://www.researchgate.net/publication/348823774_Home_Telemonitoring_to_Reduce_Readmission_of_High-Risk_Patients_a_Modified_Intention-to-Treat_Randomized_Clinical_Trial>\n6. Comparing the quality of video and phone consultations in primary care telemedicine: a cross-sectional study of over 180,000 appointments | BMC Primary Care | Springer Nature Link - <https://link.springer.com/article/10.1186/s12875-026-03454-8>\n7. Telehealth is convenient but doesn't always measure up to in-person visits | Expert Opinion - <https://www.inquirer.com/health/expert-opinions/telehealth-virtual-visits-convenience-problems-20260409.html>\n8. Is telepsychiatry (telepsychiatric care) as effective as face-to-face engagement for psychiatric patients, considering factors such as condition severity and technological comfort? - <https://www.droracle.ai/articles/768731/is-telepsychiatry-telepsychiatric-care-as-effective-as-face-to-face-engagement>\n9. Is Telehealth Therapy as Effective as In-Person? What Research Says | Creative Space - <https://csocounseling.com/is-telehealth-therapy-as-effective-as-in-person>\n10. A Comparison of Telehealth and In-Person Therapy for Youth Anxiety Disorders - <https://connectwithcare.org/wp-content/uploads/2025/04/A-Comparison-of-Telehealth-and-In-Person-Therapy-for-Youth-Anxiety-Disorders.pdf>",
+  "seconds": 32.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 28981,
+      "output_tokens": 5481,
+      "total_tokens": 34462
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 243
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 4923,
+      "output_tokens": 2332,
+      "total_tokens": 7255
+    }
+  },
+  "searches": 5,
+  "findings": [
+    {
+      "sub_question": "Systematic reviews and meta-analyses comparing clinical outcomes of telehealth versus in-person care across medical specialties",
+      "claim": "A 2024 Johns Hopkins systematic review of 77 studies found that differences in healthcare use and clinical outcomes between telehealth and in-person care were generally small and/or not clinically meaningful, though most included studies had a serious or high risk of bias.",
+      "url": "https://teledirectmd.com/health-guides/complete-telehealth-conditions-guide",
+      "snippet": "A 2024 Johns Hopkins systematic review of 77 studies found that differences in healthcare use and clinical outcomes between telehealth and in-person care were generally small and/or not clinically meaningful, though most included studies had a serious or high risk of bias."
+    },
+    {
+      "sub_question": "Systematic reviews and meta-analyses comparing clinical outcomes of telehealth versus in-person care across medical specialties",
+      "claim": "A systematic review found few studies comparing clinical outcomes of synchronous telemedicine versus in-person office visits, but in primary care telemedicine was not inferior to in-person visits for managing diabetes, hypertension, or hypercholesterolemia.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8936383",
+      "snippet": "A systematic review of the literature found few studies comparing clinical outcomes resulting from synchronous telemedicine versus in-person office visits, but the existing literature showed that in the primary care setting, telemedicine was not inferior to in-person visits for the management of diabetes, hypertension, or hypercholesterolemia."
+    },
+    {
+      "sub_question": "Randomized controlled trials comparing telehealth and face-to-face visits on patient health outcomes such as symptom improvement, disease control, and readmission",
+      "claim": "A meta-analysis of 12 trials of psychotherapy for less common mental health conditions found no significant difference in symptom severity between telehealth and face-to-face therapy immediately after treatment (SMD 0.05, 95% CI -0.17 to 0.27), or at any other follow-up time point.",
+      "url": "https://research.bond.edu.au/en/publications/telehealth-versus-face-to-face-psychotherapy-for-less-common-ment",
+      "snippet": "There were no significant differences in symptom severity between telehealth and face-to-face therapy immediately after treatment (standardized mean difference \\[SMD] 0.05, 95% CI -0.17 to 0.27) or at any other follow-up time point."
+    },
+    {
+      "sub_question": "Randomized controlled trials comparing telehealth and face-to-face visits on patient health outcomes such as symptom improvement, disease control, and readmission",
+      "claim": "A rapid systematic review of allied health interventions found that telehealth delivered similar improvements to face-to-face interventions for knee range, Health-Related Quality of Life, pain, language function, depression, anxiety, and Post-Traumatic Stress Disorder.",
+      "url": "https://www.mdpi.com/2227-9032/12/12/1217",
+      "snippet": "Overall, telehealth delivered similar improvements to face-to-face interventions for knee range, Health-Related Quality of Life, pain, language function, depression, anxiety, and Post-Traumatic Stress Disorder."
+    },
+    {
+      "sub_question": "Randomized controlled trials comparing telehealth and face-to-face visits on patient health outcomes such as symptom improvement, disease control, and readmission",
+      "claim": "In a modified intention-to-treat randomized trial of high-readmission-risk patients, 30-day readmission or death was 18.2% in the telemonitoring group versus 23.7% in the control group (absolute risk difference -5.5%, 95% CI -10.4 to -0.6%).",
+      "url": "https://www.researchgate.net/publication/348823774_Home_Telemonitoring_to_Reduce_Readmission_of_High-Risk_Patients_a_Modified_Intention-to-Treat_Randomized_Clinical_Trial",
+      "snippet": "the risk of readmission or death within 30 days among patients at high readmission risk was 23.7% (137/578) in the control group and 18.2% (87/477) in the telemonitoring group (absolute risk difference, \u2212 5.5% [95% CI, \u2212 10.4 to \u2212 0.6%]"
+    },
+    {
+      "sub_question": "Evidence on patient satisfaction, adherence to treatment, and diagnostic accuracy of video or phone consultations compared with in-person consultations",
+      "claim": "In a cross-sectional analysis, video consultations were associated with higher patient-reported helpfulness and lower short-term recurrence than telephone consultations, while telephone offered faster access.",
+      "url": "https://link.springer.com/article/10.1186/s12875-026-03454-8",
+      "snippet": "In this cross-sectional analysis, video consultations were associated with higher patient-reported helpfulness and lower short-term recurrence than telephone consultations, while telephone offered faster access."
+    },
+    {
+      "sub_question": "Criticisms, limitations, and counter-evidence showing where telehealth produces worse outcomes or missed diagnoses compared with in-person care",
+      "claim": "A review of telehealth visits in a Mayo-affiliated family medicine department in Florida found that over 16% of patients presented within 30 days of their virtual visit for in-person evaluations not originally suggested by their physician, and 60% of those in-person visits resulted in a change of diagnosis.",
+      "url": "https://www.inquirer.com/health/expert-opinions/telehealth-virtual-visits-convenience-problems-20260409.html",
+      "snippet": "A review of telehealth visits performed in a family medicine department in Florida affiliated with the Mayo Clinic showed that over 16% of patients presented within 30 days of their virtual visit for in-person evaluations that were not originally suggested by their physician. When those patients saw a doctor in person, 60% of those visits resulted in a change of diagnosis."
+    },
+    {
+      "sub_question": "Criticisms, limitations, and counter-evidence showing where telehealth produces worse outcomes or missed diagnoses compared with in-person care",
+      "claim": "Working alliance scores are slightly lower in videoconferencing compared to in-person psychotherapy, though this does not affect clinical outcomes or symptom reduction.",
+      "url": "https://www.droracle.ai/articles/768731/is-telepsychiatry-telepsychiatric-care-as-effective-as-face-to-face-engagement",
+      "snippet": "Working alliance scores are slightly lower in videoconferencing compared to in-person psychotherapy, though this does not affect clinical outcomes or symptom reduction"
+    },
+    {
+      "sub_question": "Criticisms, limitations, and counter-evidence showing where telehealth produces worse outcomes or missed diagnoses compared with in-person care",
+      "claim": "Face-to-face treatment is superior for eating disorders, with a standardized mean difference of 0.368 favoring in-person care.",
+      "url": "https://www.droracle.ai/articles/768731/is-telepsychiatry-telepsychiatric-care-as-effective-as-face-to-face-engagement",
+      "snippet": "Face-to-face treatment is superior for eating disorders, with standardized mean difference of 0.368 favoring in-person care"
+    },
+    {
+      "sub_question": "Recent studies on telehealth outcome equivalence for mental health care versus in-person therapy",
+      "claim": "A 2017 Lancet Psychiatry trial found that internet-delivered CBT for depression was non-inferior to face-to-face CBT across all primary and secondary outcome measures at both post-treatment and 12-month follow-up.",
+      "url": "https://csocounseling.com/is-telehealth-therapy-as-effective-as-in-person",
+      "snippet": "A 2017 Lancet Psychiatry trial, one of the largest randomised controlled trials in this space, found that internet-delivered CBT for depression was non-inferior to face-to-face CBT across all primary and secondary outcome measures at both post-treatment and 12-month follow-up."
+    },
+    {
+      "sub_question": "Recent studies on telehealth outcome equivalence for mental health care versus in-person therapy",
+      "claim": "In a study of youth with anxiety, CBT administered via telehealth was similarly efficacious as CBT administered in-person.",
+      "url": "https://connectwithcare.org/wp-content/uploads/2025/04/A-Comparison-of-Telehealth-and-In-Person-Therapy-for-Youth-Anxiety-Disorders.pdf",
+      "snippet": "Findings support that CBT administered via telehealth is similarly efficacious as CBT administered in-person for youth with anxiety."
+    }
+  ],
+  "sources": {
+    "https://teledirectmd.com/health-guides/complete-telehealth-conditions-guide": "What Conditions Can Be Treated Through Telehealth: The Complete 2026 Evidence-Based Guide | TeleDirectMD",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8936383": "Influence of synchronous primary care telemedicine versus in-person visits on diabetes, hypertension, and hyperlipidemia outcomes: a systematic review",
+    "https://research.bond.edu.au/en/publications/telehealth-versus-face-to-face-psychotherapy-for-less-common-ment": "Telehealth Versus Face-to-face Psychotherapy for Less Common Mental Health Conditions: Systematic Review and Meta-analysis of Randomized Controlled Trials - Bond University Research Portal",
+    "https://www.mdpi.com/2227-9032/12/12/1217": "Delivery of Allied Health Interventions Using Telehealth Modalities: A Rapid Systematic Review of Randomized Controlled Trials",
+    "https://www.researchgate.net/publication/348823774_Home_Telemonitoring_to_Reduce_Readmission_of_High-Risk_Patients_a_Modified_Intention-to-Treat_Randomized_Clinical_Trial": "Home Telemonitoring to Reduce Readmission of High-Risk Patients: a Modified Intention-to-Treat Randomized...",
+    "https://link.springer.com/article/10.1186/s12875-026-03454-8": "Comparing the quality of video and phone consultations in primary care telemedicine: a cross-sectional study of over 180,000 appointments | BMC Primary Care | Springer Nature Link",
+    "https://www.inquirer.com/health/expert-opinions/telehealth-virtual-visits-convenience-problems-20260409.html": "Telehealth is convenient but doesn't always measure up to in-person visits | Expert Opinion",
+    "https://www.droracle.ai/articles/768731/is-telepsychiatry-telepsychiatric-care-as-effective-as-face-to-face-engagement": "Is telepsychiatry (telepsychiatric care) as effective as face-to-face engagement for psychiatric patients, considering factors such as condition severity and technological comfort?",
+    "https://csocounseling.com/is-telehealth-therapy-as-effective-as-in-person": "Is Telehealth Therapy as Effective as In-Person? What Research Says | Creative Space",
+    "https://connectwithcare.org/wp-content/uploads/2025/04/A-Comparison-of-Telehealth-and-In-Person-Therapy-for-Youth-Anxiety-Disorders.pdf": "A Comparison of Telehealth and In-Person Therapy for Youth Anxiety Disorders"
+  },
+  "verdict": "pass",
+  "errors": [],
+  "metrics": {
+    "citation_coverage": 0.74,
+    "support_rate": 0.8,
+    "sampled": 5,
+    "repaired_checked": 2,
+    "repaired_support_rate": 1.0
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q08",
+  "query": "Do telehealth visits produce outcomes comparable to in-person care?",
+  "run_at": "2026-12-16 19:43",
+  "llm_cost_usd": 0.0388
+}

@@ -1,0 +1,64 @@
+{
+  "query": "Do AI coding assistants make software developers more productive?",
+  "report": "# Research Report: Do AI Coding Assistants Make Software Developers More Productive?\n\n## Summary\n\nThe evidence is mixed and depends on how productivity is measured. Vendor-linked and consultancy sources report gains of roughly 20% to 50% on specific tasks, and developers themselves report feeling more productive. One randomized controlled trial (METR) found that experienced developers were 19% slower on real tasks, even though they believed they were faster. The most defensible conclusion is that AI coding assistants speed up narrow, well-defined activities such as boilerplate, repetitive edits, and documentation. Whether they improve overall productivity, including delivery speed and code quality, is less clear.\n\n## Key Findings\n\n**Reported gains in output and task speed**\n- A McKinsey study, as cited by Forte Group, found developers using AI tools completed code generation, refactoring, and documentation 20% to 50% faster on average than those without them.\n- Forte Group cites independent studies reporting productivity increases of up to 45% on tasks such as code generation, code review, and documentation.\n- WWT reports individual developer output rising 20% to 40% on average, with some reports as high as 50% for routine tasks.\n- WWT also reports code commits and build frequency rising 13% to 38%.\n\n**Uneven benefits across experience levels**\n- According to WWT, junior developers gain the most, completing up to 39% more tasks, compared with 7% to 16% for senior developers.\n\n**Self-reported productivity and satisfaction**\n- GitHub's research, as reported by Tech Monitor, found 88% of developers felt more productive and 59% felt less frustrated when coding with Copilot. The main reported benefits were faster handling of repetitive tasks and faster completion of lines of code.\n\n**Perception gap**\n- SoftwareSeni reports that developers believe they are about 20% more productive with AI assistants, but the METR randomized controlled trial found they were actually 19% slower at completing tasks.\n- SoftwareSeni explains the gap: individual output metrics such as lines of code or commits rise, while organizational outcomes such as delivery speed and system-level productivity may not improve at the same rate.\n\n**Quality concerns**\n- Tech Monitor's headline states that AI coding assistants can leave developers \"deluded\" about the quality of their software, suggesting that perceived quality may not match actual quality.\n- WWT states that code quality is maintained or improved when AI tools are used appropriately, though the excerpt does not give the conditions.\n\n**Tools in common use**\n- Stewart Townsend names GitHub Copilot, Amazon CodeWhisperer, and Tabnine as widely used tools, and cites an Uplevel study on productivity, though the excerpt does not include its findings.\n\n## Caveats and Limitations\n\n- **Source quality:** Most sources are secondary summaries. Forte Group and WWT are consultancies, and GitHub is a vendor with a commercial interest in Copilot. The McKinsey, METR, and Uplevel findings are cited secondhand, and the full studies were not reviewed.\n- **Metric mismatch:** Gains are often measured as output (lines of code, commits, task completion speed), which may not equal better software or faster delivery.\n- **Conflicting results:** The 20% to 50% gains and the 19% slowdown come from different methods, populations, and tasks, so they are not directly comparable. The METR trial involved experienced developers on real tasks, which may differ from the routine tasks behind the higher gain figures.\n- **Self-report bias:** Satisfaction and perceived productivity figures may overstate actual gains, as the perception gap illustrates.\n\n## Sources\n\n1. Forte Group, \"Research Shows AI Coding Assistants Can Improve Developer Productivity.\" https://fortegrp.com/insights/ai-coding-assistants\n2. WWT, \"AI Coding Assistants: Seizing the Once-in-a-Generation Opportunity for Your Organization.\" https://www.wwt.com/wwt-research/ai-coding-assistants-seizing-the-once-in-a-generation-opportunity-for-your-organization\n3. SoftwareSeni, \"What the Research Actually Shows About AI Coding Assistant Productivity.\" https://www.softwareseni.com/what-the-research-actually-shows-about-ai-coding-assistant-productivity\n4. Tech Monitor, \"AI coding assistants leave devs 'deluded' about quality of software.\" https://www.techmonitor.ai/digital-economy/ai-and-automation/ai-coding-assistants-github-copilot\n5. Stewart Townsend, \"AI Agents Coding: Do we need developers still?\" https://stewarttownsend.com/ai-agents-coding-do-we-need-developers-still",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1187,
+      "output_tokens": 2008,
+      "total_tokens": 3195,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 9.8,
+  "search_results": [
+    {
+      "url": "https://fortegrp.com/insights/ai-coding-assistants",
+      "title": "Research Shows AI Coding Assistants Can Improve Developer Productivity",
+      "score": 0.8632764,
+      "content": "Independent studies have shown that developers using AI coding assistants can experience productivity increases of up to 45%. This is measured by comparing the speed and efficiency of tasks such as code generation, code review, and documentation when AI tools are used versus traditional methods. [...] A McKinsey study showed that developers using AI tools performed coding tasks like code generation, refactoring, and documentation 20%-50% faster on average compared to those not using AI tools. This study effectively measures the time taken to complete specific tasks, offering a direct measurement of productivity improvement. [...] According to the study, developers who integrate AI programming assistants into their workflow report that a significant portion of their code\u2014over 30%\u2014is written with the help of these tools.  \nThis not only accelerates the coding process, but also aids in completing programming tasks more quickly. The ability of these AI tools to reduce mundane tasks allows developers to focus on more complex and creative aspects of software development, enhancing both productivity and job satisfaction\u200b\u200b.",
+      "raw_content": null,
+      "id": "e186e0-00"
+    },
+    {
+      "url": "https://www.wwt.com/wwt-research/ai-coding-assistants-seizing-the-once-in-a-generation-opportunity-for-your-organization",
+      "title": "AI Coding Assistants: Seizing the Once-in-a-Generation Opportunity for Your Organization - WWT",
+      "score": 0.86153823,
+      "content": "# AI Coding Assistants: Seizing the Once-in-a-Generation Opportunity for Your Organization\n## What are typical productivity gains?\n- Individual developer output increases by 20-40% on average, with some reports as high as 50% for routine tasks\n- Junior developers see the largest gains \u2013 up to 39% more tasks completed, compared to 7-16% for senior developers\n- Code commits and build frequency rise by 13-38%, enabling faster iteration and prototyping\n- Code quality is maintained or improved when AI is paired with robust review processes",
+      "raw_content": null,
+      "id": "a963ae-01"
+    },
+    {
+      "url": "https://www.softwareseni.com/what-the-research-actually-shows-about-ai-coding-assistant-productivity",
+      "title": "What the Research Actually Shows About AI Coding Assistant Productivity - SoftwareSeni",
+      "score": 0.86083776,
+      "content": "# What the Research Actually Shows About AI Coding Assistant Productivity\n## What does the research actually show about AI coding assistant productivity?\nThe research reveals a fundamental disconnect: developers believe they\u2019re 20% more productive with AI coding assistants, but the METR randomised controlled trial shows they\u2019re actually 19% slower at completing tasks. This perception gap emerges because individual output metrics like lines of code or commits increase 20-40%, while organisational metrics like lead time or deployment frequency remain unchanged or worsen due to downstream bottlenecks in code review and quality assurance. [...] The METR study tested 16 experienced open source developers with 246 real tasks using Cursor Pro with Claude models. The results challenged vendor claims of 50-100% productivity gains. Individual developers completed 21% more tasks according to Faros research, yet review time increased 91% as teams generated 98% more pull requests. The productivity gains vanished into expanded review queues. [...] \n## What is the AI productivity paradox in software development?\nThe Faros Engineering research quantifies this. Teams with high AI adoption complete 21% more tasks and merge 98% more pull requests. Sounds productive. But PR review time increases 91%, and context switching jumps 47% as developers juggle more concurrent work items. DORA metrics\u2014deployment frequency, lead time for changes, change failure rate\u2014don\u2019t improve despite all that coding activity.\n\nThere are three layers to the paradox.",
+      "raw_content": null,
+      "id": "6a44bc-02"
+    },
+    {
+      "url": "https://www.techmonitor.ai/digital-economy/ai-and-automation/ai-coding-assistants-github-copilot",
+      "title": "AI coding assistants leave devs 'deluded' about quality of software",
+      "score": 0.85989916,
+      "content": "In its own research published in September this year, GitHub found that it was making developers more productive. With 88% reporting themselves as being more productive and 59% less frustrated when coding. The main benefits were put down to becoming faster with repetitive tasks and faster completion of code lines.",
+      "raw_content": null,
+      "id": "cb7409-03"
+    },
+    {
+      "url": "https://stewarttownsend.com/ai-agents-coding-do-we-need-developers-still",
+      "title": "AI Agents Coding: Do we need developers still?",
+      "score": 0.8587186,
+      "content": "# Productivity Gains with AI Coding Tools\nThe rise of ai agents coding has sparked a renewed interest in artificial intelligence\u2019s potential to enhance developer productivity. Studies show AI coding assistants can significantly increase software developer efficiency. They help developers write more code, focus on higher-level tasks, and reduce time on repetitive work. [...] Tools like GitHub Copilot, Amazon CodeWhisperer, and Tabnine are boosting developer productivity. A study by Uplevel found GitHub Copilot introduced 41% more bugs. This shows AI tools can improve efficiency but may not always ensure code quality. Yet, other reports suggest AI coding assistants can lead to significant productivity gains, with developers at Innovative Solutions seeing a two to three-fold increase in output.",
+      "raw_content": null,
+      "id": "75658f-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q12",
+  "run_at": "2026-12-16 19:45",
+  "llm_cost_usd": 0.00112
+}

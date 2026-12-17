@@ -1,0 +1,158 @@
+{
+  "report": "# What companies are learning from moving workloads back from the cloud\n\n## Summary\n\nSeveral companies report large savings from leaving public cloud for owned or private infrastructure. The clearest cases involve stable, predictable workloads [1][2]. Survey data suggest repatriation is selective, since only about 8% of organizations intend to move everything off the cloud, and most organizations pursuing reverse migration end up with hybrid setups [6][7][11]. The evidence is mostly company anecdotes and secondary write-ups. The lessons are about workload fit, hidden costs, staffing, and planning [8][9][10].\n\n## Lesson 1: Steady workloads are where the savings are\n\nGEICO is the clearest example of the \"elasticity premium\" argument. One source says the company spent a decade migrating to the cloud and saw costs climb 2.5x to over $300 million annually. It is now building private cloud infrastructure on Open Compute Project hardware [2]. The stated driver was stable, predictable workloads where the elasticity premium cost more than the elasticity was worth [2]. A separate source says GEICO migrated more than 600 applications to Azure over a decade. It describes the result as costs 2.5 times higher than expected, with declining reliability [8]. The two sources frame the 2.5x figure differently, so it should not be read as one precise measurement.\n\n## Lesson 2: The reported savings can be large, but the figures vary\n\n37signals is the most-cited case, and its numbers differ by source:\n\n- One account says the company spent roughly $3.2 million annually on AWS. It then invested approximately $600,000 in Dell servers and cut its annual compute bill by $1.5 million to $2 million [1].\n- Another account puts the Dell server investment at $700,000 and adds $1.5 million for 18 petabytes of Pure Storage [4].\n- A third source says monthly cloud spend fell from roughly $180,000 to under $80,000, about a 60% reduction, after the compute exit alone [5].\n- Another reports that 37signals saved $1 million annually by moving email and other services back on-premises [3].\n\nThese figures come from secondary descriptions of one company's own experience. They are not independent audits. The differing server costs suggest the numbers depend on what is counted. Storage, for example, appears in only one account [4].\n\nDropbox is an older precedent. It moved approximately 90% of customer data off AWS between 2013 and 2016 in a project codenamed Magic Pocket [2]. The reported savings over two years were approximately $75 million [2].\n\n## Lesson 3: Hidden cloud costs drive the decision\n\nOne source calls egress fees and API request charges the \"real killers at volume.\" It says these costs rarely appear in early migration business cases and show up later in invoices that grow month by month [8]. This is one source's characterization. The evidence here does not quantify how much these fees contributed to any specific company's decision.\n\n## Lesson 4: Repatriation has its own costs and risks\n\nThe move back is not simply a reversal. Sources point to several practical hurdles:\n\n- **Skills.** Cloud abstracts several operational layers that colocation does not. Repatriation needs people with hands-on hardware, OS, and network operations experience. If those skills must be hired or rebuilt, they should be included in the TCO model [10].\n- **Lead times.** Hardware procurement for the destination infrastructure can add 8\u201316 weeks [10].\n- **Remediation.** Application changes for workloads that depend on cloud-native services often take longer than estimated. The full scope is unknown until the inventory is done [10].\n- **Dependencies.** Skipping discovery and dependency mapping lets hidden dependencies surface mid-migration, and surprises mean downtime [9]. One example is a nightly batch job still running on an on-premises server with a hard-coded IP address [9]. That example comes from a retailer moving to the cloud, but the source uses it to illustrate the general discovery problem [9].\n\n## Lesson 5: Most firms end up hybrid, not cloud-free\n\nMost organizations pursuing reverse cloud migration end up with a hybrid architecture [11]. Certain workloads benefit from cloud economics while others belong on dedicated infrastructure [11]. IDC data back this up: only about 8% of organizations intend to move everything off the cloud [7].\n\n## How widespread is it?\n\nFlexera's 2026 survey defines repatriation narrowly, as workloads and data moved from public cloud back to on-premises or private infrastructure, and puts it at 21 percent of enterprises [6].\n\n- Flexera's 2026 State of the Cloud Report puts workload and data repatriation among enterprises at 21 percent, up two points on the year before [6].\n- Flexera defines repatriation narrowly, as workloads and data that moved from public cloud back to on-premises or private infrastructure, not merely a pause in cloud growth [6].\n- The Barclays CIO Survey found that around 83% of CIOs plan to repatriate at least some workloads. That rose to about 86% by late 2024, the highest on record, from roughly 43% in 2020 [7].\n- The Barclays figure counts organizations moving something, not the volume of workloads moved [7].\n\nRead together, Barclays found that around 83% of CIOs plan to repatriate at least some workloads, while Flexera, using a narrow definition, puts actual workload and data repatriation among enterprises at 21 percent [6][7].\n\n## What we don't know\n\n- **Independent verification.** The 37signals figures differ across sources, for example $600,000 versus $700,000 for servers [1][4]. The evidence here does not show audited, like-for-like cost comparisons.\n- **Full cost accounting.** The sources do not say whether the quoted savings include staffing, facilities, hardware refresh, or migration labor. One source says staffing should be in the TCO model [10].\n- **Generalizability.** The big examples are single companies with large, stable workloads [1][2]. The evidence does not show whether smaller or more variable workloads would see similar results.\n- **Scale of repatriation.** The Barclays figure measures intent among CIOs, not the volume of workloads moved [7]. The Flexera figure uses a narrow definition [6]. Neither tells us how much total cloud spend is actually moving back.\n- **Long-term outcomes.** The evidence does not show how reliability, performance, or costs hold up over time after repatriation. GEICO's reported reliability decline concerned the cloud phase, not the return [8].\n\n> **Verification: 1 issue(s) remain.**\n> - Not supported by its source (Snippet 7 supports the \"about 8% intend to move everything off the cloud\" figure and snippet 11 supports that most reverse migrators end up hybrid, but nothing in the snippets says survey data show repatriation is \"selective\" as a conclusion; the claim that 8% is the figure \"since only\" supports selectivity is an inference, and snippet 6 (21% workload repatriation) is cited but not used to support any part of the sentence, so the sentence's citations are only partly backed.) In: \"Survey data suggest repatriation is selective, since only about 8% of organizations intend to move everything off the cloud, and most organizations pursuing reverse migration end up with hybrid setups [6][7][11].\"\n\n## Sources\n\n1. Cloud Repatriation 2026: Why 86% of CIOs Are Moving Workloads Back | Tasrie IT Services - <https://tasrieit.com/blog/cloud-repatriation-guide-2026>\n2. Cloud Repatriation Trends 2026: Why 80% of CIOs Are Pulling Workloads Back from the Cloud - <https://www.linkedin.com/pulse/cloud-repatriation-trends-2026-why-80-cios-pulling-workloads-back-jyo2f>\n3. Understanding Cloud Repatriation The Shift Back to On-Premises Infrastructure | IOMETE - <https://iomete.com/resources/blog/cloud-repatriation>\n4. Cloud Repatriation 2026: 80% of Enterprises Leaving AWS | byteiota - <https://byteiota.com/cloud-repatriation-2026-80-of-enterprises-leaving-aws>\n5. Enterprise Cloud Repatriation Case Studies | Gart Solutions - <https://gartsolutions.com/enterprise-cloud-repatriation>\n6. Cloud Repatriation in 2026: The Real Numbers | FlowVerify - <https://www.flowverify.co/blog/cloud-repatriation-21-percent-2026>\n7. Cloud repatriation statistics (2026) | Server Configurator - <https://server-configurator.com/statistics/cloud-repatriation-statistics>\n8. The \u201cCloud Exit\u201d: Why Major Tech Firms are Moving Their Data Back to Physical Servers in 2026 - NewsBreak - <https://www.newsbreak.com/nerdy-digest-325136183/4621996824762-the-cloud-exit-why-major-tech-firms-are-moving-their-data-back-to-physical-servers-in-2026>\n9. Cloud Migration Mistakes That Cost Businesses Millions \u2014 Skills Technology Solutions - <https://sktechnology.org/blog/cloud-migration-mistakes-that-cost-businesses-millions-in-2026-e94aa>\n10. Cloud Repatriation and What Enterprises Learn After the Move - <https://resources.digitaledgedc.com/blog/cloud-repatriation-enterprise-lessons-after-the-move>\n11. Cloud Repatriation Strategy Guide 2026 - <https://squareops.com/blog/cloud-repatriation-strategy-guide>",
+  "seconds": 39.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 30712,
+      "output_tokens": 5709,
+      "total_tokens": 36421
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 419
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 6126,
+      "output_tokens": 2723,
+      "total_tokens": 8849
+    }
+  },
+  "searches": 5,
+  "findings": [
+    {
+      "sub_question": "Case studies of companies that moved workloads from public cloud back to on-premises or self-hosted servers (cloud repatriation), and the reasons they gave",
+      "claim": "37signals invested approximately $600,000 in Dell servers after spending roughly $3.2 million annually on AWS, and cut its annual compute bill by $1.5 million to $2 million.",
+      "url": "https://tasrieit.com/blog/cloud-repatriation-guide-2026",
+      "snippet": "After spending roughly $3.2 million annually on AWS, the team invested approximately $600,000 in Dell servers and cut its annual compute bill by $1.5 million to $2 million."
+    },
+    {
+      "sub_question": "Case studies of companies that moved workloads from public cloud back to on-premises or self-hosted servers (cloud repatriation), and the reasons they gave",
+      "claim": "Dropbox moved approximately 90% of customer data off AWS between 2013 and 2016 in a project codenamed Magic Pocket, with savings over two years of approximately $75 million.",
+      "url": "https://www.linkedin.com/pulse/cloud-repatriation-trends-2026-why-80-cios-pulling-workloads-back-jyo2f",
+      "snippet": "Dropbox moved approximately 90% of customer data off AWS between 2013 and 2016 before the current repatriation conversation in a project codenamed Magic Pocket. The savings over two years: approximately $75 million."
+    },
+    {
+      "sub_question": "Case studies of companies that moved workloads from public cloud back to on-premises or self-hosted servers (cloud repatriation), and the reasons they gave",
+      "claim": "GEICO spent a decade migrating to the cloud, saw costs climb 2.5x to over $300 million annually, and is now building private cloud infrastructure on Open Compute Project hardware, with the driver being stable, predictable workloads where the elasticity premium of public cloud cost more than the elasticity was worth.",
+      "url": "https://www.linkedin.com/pulse/cloud-repatriation-trends-2026-why-80-cios-pulling-workloads-back-jyo2f",
+      "snippet": "GEICO spent a decade migrating to the cloud, watched costs climb 2.5x to over $300 million annually, and is now building private cloud infrastructure on Open Compute Project hardware. The driver: stable, predictable workloads where the elasticity premium of public cloud was costing more than the elasticity was worth."
+    },
+    {
+      "sub_question": "Case studies of companies that moved workloads from public cloud back to on-premises or self-hosted servers (cloud repatriation), and the reasons they gave",
+      "claim": "37signals reported saving $1 million annually by moving email and other services back on-premises.",
+      "url": "https://iomete.com/resources/blog/cloud-repatriation",
+      "snippet": "37signals reported saving $1 million annually by moving email and other services back on-premises"
+    },
+    {
+      "sub_question": "Reported cost savings or cost increases after cloud repatriation, with figures from companies such as 37signals or others",
+      "claim": "37signals' AWS bill was $3.2 million annually before it decided the cloud premium wasn't worth it, and it invested $700,000 in Dell servers for compute and $1.5 million in 18 petabytes of Pure Storage.",
+      "url": "https://byteiota.com/cloud-repatriation-2026-80-of-enterprises-leaving-aws",
+      "snippet": "Their AWS bill hit $3.2 million annually before they decided the cloud premium wasn\u2019t worth it. They invested $700,000 in Dell servers for compute and $1.5 million in 18 petabytes of Pure Storage."
+    },
+    {
+      "sub_question": "Reported cost savings or cost increases after cloud repatriation, with figures from companies such as 37signals or others",
+      "claim": "37signals' monthly cloud spend fell from roughly $180,000 to under $80,000 after the compute exit, about a 60% reduction.",
+      "url": "https://gartsolutions.com/enterprise-cloud-repatriation",
+      "snippet": "monthly cloud spend fell from roughly $180,000 to under $80,000 \u2014 about a 60% reduction \u2014 after the compute exit alone"
+    },
+    {
+      "sub_question": "Recent surveys or analyst reports on cloud repatriation trends, including how many organizations are repatriating and which workloads move",
+      "claim": "Flexera's 2026 State of the Cloud Report puts workload and data repatriation among enterprises at 21 percent, up two points on the year before.",
+      "url": "https://www.flowverify.co/blog/cloud-repatriation-21-percent-2026",
+      "snippet": "Flexera's 2026 State of the Cloud Report puts workload and data repatriation among enterprises at 21 percent, up two points on the year before."
+    },
+    {
+      "sub_question": "Recent surveys or analyst reports on cloud repatriation trends, including how many organizations are repatriating and which workloads move",
+      "claim": "Flexera defines repatriation narrowly as workloads and data that moved from public cloud back to on-premises or private infrastructure, not merely a pause in cloud growth.",
+      "url": "https://www.flowverify.co/blog/cloud-repatriation-21-percent-2026",
+      "snippet": "Flexera surveys IT leaders directly and defines repatriation narrowly: workloads and data that moved from public cloud back to on-premises or private infrastructure, not merely a pause in cloud growth."
+    },
+    {
+      "sub_question": "Recent surveys or analyst reports on cloud repatriation trends, including how many organizations are repatriating and which workloads move",
+      "claim": "Only about 8% of organizations intend to move everything off the cloud, according to IDC, while the Barclays CIO Survey found around 83% of CIOs plan to repatriate at least some workloads.",
+      "url": "https://server-configurator.com/statistics/cloud-repatriation-statistics",
+      "snippet": "The Barclays CIO Survey found that around 83% of CIOs plan to repatriate at least some workloads from public cloud (rising to ~86% by late 2024 \u2014 the highest on record), up from roughly 43% in 2020 (Barclays via EE Times). But that figure is the share of organisations moving something \u2014 not the volume of workloads. The crucial caveat: only about 8% intend to move everything off the cloud (IDC)."
+    },
+    {
+      "sub_question": "Operational challenges, failures, hidden costs, or regrets companies reported after moving workloads from the cloud back to their own servers",
+      "claim": "GEICO migrated more than 600 applications to Azure over a decade, and the result was costs running 2.5 times higher than expected, with declining reliability.",
+      "url": "https://www.newsbreak.com/nerdy-digest-325136183/4621996824762-the-cloud-exit-why-major-tech-firms-are-moving-their-data-back-to-physical-servers-in-2026",
+      "snippet": "GEICO migrated more than 600 applications to Azure over a decade. The result was costs running 2.5 times higher than expected, with declining reliability."
+    },
+    {
+      "sub_question": "Operational challenges, failures, hidden costs, or regrets companies reported after moving workloads from the cloud back to their own servers",
+      "claim": "Egress fees and API request charges are described as hidden costs that rarely appear in early cloud migration business cases and tend to show up later in growing invoices.",
+      "url": "https://www.newsbreak.com/nerdy-digest-325136183/4621996824762-the-cloud-exit-why-major-tech-firms-are-moving-their-data-back-to-physical-servers-in-2026",
+      "snippet": "The hidden costs \u2013 egress fees and API request charges \u2013 are the real killers at volume. These costs rarely appear in early cloud migration business cases. They tend to show up later, buried in invoices that grow month by month."
+    },
+    {
+      "sub_question": "Operational challenges, failures, hidden costs, or regrets companies reported after moving workloads from the cloud back to their own servers",
+      "claim": "Skipping workload discovery and dependency mapping can cause hidden dependencies to surface mid-migration as surprises, leading to downtime; one example is a nightly batch job still running on an on-premises server with a hard-coded IP address.",
+      "url": "https://sktechnology.org/blog/cloud-migration-mistakes-that-cost-businesses-millions-in-2026-e94aa",
+      "snippet": "Skip discovery and these dependencies surface mid-migration as surprises, and surprises mean downtime. A common pattern: a retailer moves its order system to the cloud, then finds a nightly batch job still running on an on-premises server with a hard-coded IP address."
+    },
+    {
+      "sub_question": "Lessons on planning a cloud repatriation, such as hybrid architecture, staffing, hardware procurement, and migration timelines, from engineering teams that did it",
+      "claim": "Repatriation requires staff with hands-on hardware, OS, and network operations skills at layers the cloud previously handled, and if these must be hired or rebuilt, they should be included in the TCO model.",
+      "url": "https://resources.digitaledgedc.com/blog/cloud-repatriation-enterprise-lessons-after-the-move",
+      "snippet": "Staffing. Cloud abstracts several operational layers that colocation does not. Repatriation requires people with hands-on experience in hardware, OS, and network operations at layers the cloud previously handled. If these capabilities need to be hired or rebuilt, they should be included in the TCO model."
+    },
+    {
+      "sub_question": "Lessons on planning a cloud repatriation, such as hybrid architecture, staffing, hardware procurement, and migration timelines, from engineering teams that did it",
+      "claim": "Hardware procurement lead times for destination infrastructure can add 8\u201316 weeks, and application remediation for cloud-native dependencies often takes longer than estimated because full scope is unknown until inventory is done.",
+      "url": "https://resources.digitaledgedc.com/blog/cloud-repatriation-enterprise-lessons-after-the-move",
+      "snippet": "Hardware procurement lead times for the destination infrastructure \u2014 whether owned servers or pre-provisioned capacity in colocation \u2014 can add 8\u201316 weeks. Application remediation for workloads that depend on cloud-native services takes longer than estimated because the full scope isn\u2019t known until the inventory is done."
+    },
+    {
+      "sub_question": "Lessons on planning a cloud repatriation, such as hybrid architecture, staffing, hardware procurement, and migration timelines, from engineering teams that did it",
+      "claim": "Most organizations pursuing reverse cloud migration end up with a hybrid architecture, with certain workloads benefiting from cloud economics while others belong on dedicated infrastructure.",
+      "url": "https://squareops.com/blog/cloud-repatriation-strategy-guide",
+      "snippet": "In practice, most organizations pursuing reverse cloud migration end up with a hybrid architecture. The practical reality is that certain workloads genuinely benefit from cloud economics while others belong on dedicated infrastructure."
+    }
+  ],
+  "sources": {
+    "https://www.linkedin.com/pulse/cloud-repatriation-trends-2026-why-80-cios-pulling-workloads-back-jyo2f": "Cloud Repatriation Trends 2026: Why 80% of CIOs Are Pulling Workloads Back from the Cloud",
+    "https://tasrieit.com/blog/cloud-repatriation-guide-2026": "Cloud Repatriation 2026: Why 86% of CIOs Are Moving Workloads Back | Tasrie IT Services",
+    "https://iomete.com/resources/blog/cloud-repatriation": "Understanding Cloud Repatriation The Shift Back to On-Premises Infrastructure | IOMETE",
+    "https://byteiota.com/cloud-repatriation-2026-80-of-enterprises-leaving-aws": "Cloud Repatriation 2026: 80% of Enterprises Leaving AWS | byteiota",
+    "https://gartsolutions.com/enterprise-cloud-repatriation": "Enterprise Cloud Repatriation Case Studies | Gart Solutions",
+    "https://www.flowverify.co/blog/cloud-repatriation-21-percent-2026": "Cloud Repatriation in 2026: The Real Numbers | FlowVerify",
+    "https://server-configurator.com/statistics/cloud-repatriation-statistics": "Cloud repatriation statistics (2026) | Server Configurator",
+    "https://www.newsbreak.com/nerdy-digest-325136183/4621996824762-the-cloud-exit-why-major-tech-firms-are-moving-their-data-back-to-physical-servers-in-2026": "The \u201cCloud Exit\u201d: Why Major Tech Firms are Moving Their Data Back to Physical Servers in 2026 - NewsBreak",
+    "https://sktechnology.org/blog/cloud-migration-mistakes-that-cost-businesses-millions-in-2026-e94aa": "Cloud Migration Mistakes That Cost Businesses Millions \u2014 Skills Technology Solutions",
+    "https://resources.digitaledgedc.com/blog/cloud-repatriation-enterprise-lessons-after-the-move": "Cloud Repatriation and What Enterprises Learn After the Move",
+    "https://squareops.com/blog/cloud-repatriation-strategy-guide": "Cloud Repatriation Strategy Guide 2026"
+  },
+  "verdict": "fail",
+  "errors": [
+    "Not supported by its source (Snippet 7 supports the \"about 8% intend to move everything off the cloud\" figure and snippet 11 supports that most reverse migrators end up hybrid, but nothing in the snippets says survey data show repatriation is \"selective\" as a conclusion; the claim that 8% is the figure \"since only\" supports selectivity is an inference, and snippet 6 (21% workload repatriation) is cited but not used to support any part of the sentence, so the sentence's citations are only partly backed.) In: \"Survey data suggest repatriation is selective, since only about 8% of organizations intend to move everything off the cloud, and most organizations pursuing reverse migration end up with hybrid setups [6][7][11].\""
+  ],
+  "metrics": {
+    "citation_coverage": 0.67,
+    "support_rate": 0.6,
+    "sampled": 5,
+    "repaired_checked": 3,
+    "repaired_support_rate": 0.67
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q13",
+  "query": "What are companies learning from moving workloads from the cloud back to their own servers?",
+  "run_at": "2026-12-16 19:47",
+  "llm_cost_usd": 0.04541
+}

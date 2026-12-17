@@ -1,0 +1,64 @@
+{
+  "query": "Do telehealth visits produce outcomes comparable to in-person care?",
+  "report": "# Research Report: Do Telehealth Visits Produce Outcomes Comparable to In-Person Care?\n\n## Summary\n\nThe evidence suggests that telehealth often produces outcomes comparable to in-person care, but the answer depends on the visit type, patient population, and clinical condition. A 2024 systematic review in *npj Digital Medicine* found overall comparability across many outcomes, but described the evidence as \"weak and heterogeneous.\" A VA study found telehealth primary care was broadly comparable when used in moderation, but heavy reliance on telehealth was associated with worse results on some cardiovascular, behavioral health, and preventive measures. Commercial sources characterize telehealth as equivalent for stable conditions and follow-up care, and as unsuitable for physical exams, procedures, and acute presentations. Those claims are consistent with the research but are not drawn from the studies themselves.\n\n## Key Findings\n\n- **Overall comparability:** A systematic review of telehealth versus in-person care during the COVID-19 pandemic found telehealth comparable across various outcomes and clinical areas. The authors cautioned that the underlying evidence is \"weak and heterogeneous.\" (TechTarget/*npj Digital Medicine*, June 2024; PubMed systematic review)\n- **Process outcomes favor telehealth in some respects:** Patients with an initial telehealth visit had mostly lower rates of missed visits and higher rates of therapy or medication adherence than those with in-person care. (PubMed systematic review)\n- **Some process measures lag with telehealth:** Rates of up-to-date laboratory or paraclinical assessments were lower among patients whose initial visit was by telehealth. (PubMed systematic review)\n- **Dose matters in VA primary care:** Telehealth for primary care was essentially comparable to in-person visits when used at low or moderate levels. A high share of telephone or video care was associated with lower influenza vaccination rates and worse cardiovascular and behavioral health outcomes. (U.S. Medicine, reporting on VA Puget Sound/University of Washington research)\n- **Condition and visit type are central:** Commercial sources state that virtual care matches office visits for stable conditions, follow-up, behavioral health, and chronic disease management. They also state that in-person care remains necessary for physical examinations, procedures, diagnostics, and acute presentations. These are assertions from non-research sources and should be checked against primary studies. (Tenovi; SecureVideo)\n\n## Limitations\n\n- Several sources are only partially visible in the search results, so the details above come from the excerpts provided.\n- Two of the four sources are commercial telehealth vendors (SecureVideo, Tenovi). Their claims may be promotional and are not backed by the cited data in the excerpts.\n- Much of the systematic review evidence comes from the COVID-19 period, when patient populations and care models differed from routine practice.\n\n## Sources\n\n1. SecureVideo, \"What the Research Actually Says About Telehealth vs. In-Person Care Quality.\" https://securevideo.com/what-the-research-actually-says-about-telehealth-vs-in-person-care-quality *(Vendor source)*\n2. U.S. Medicine, \"Too Much Use of VA Primary-Care Telehealth Falls Short of In-Person Visit Quality.\" https://www.usmedicine.com/non-clinical-topics/technology/telemedicine/too-much-use-of-va-primary-care-telehealth-falls-short-of-in-person-visit-quality\n3. TechTarget/mHealth Intelligence, \"Evidence of telehealth effectiveness versus in-person care 'weak'\" (published June 18, 2024). https://mhealthintelligence.com/news/evidence-of-telehealth-effectiveness-versus-in-person-care-weak\n4. Tenovi, \"Telemedicine vs In Person: Which Approach for Every Situation?\" https://www.tenovi.com/telemedicine-vs-in-person *(Vendor source)*\n5. PubMed, \"Effectiveness of telehealth versus in-person care during the COVID-19 pandemic: a systematic review.\" https://pubmed.ncbi.nlm.nih.gov/38879682",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1271,
+      "output_tokens": 1809,
+      "total_tokens": 3080,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 9.0,
+  "search_results": [
+    {
+      "url": "https://securevideo.com/what-the-research-actually-says-about-telehealth-vs-in-person-care-quality",
+      "title": "What the Research Actually Says About Telehealth Quality",
+      "score": 0.85919183,
+      "content": "# What the Research Actually Says About Telehealth vs. In-Person Care Quality\nIt supports a more precise answer: telehealth produces outcomes comparable to in-person care for specific visit types, patient populations, and clinical conditions, and it produces different or sometimes inferior outcomes for others. Providers and patients who understand those distinctions can make better decisions about which modality to use and when. Here is what the research actually shows.\n\nThe Most Comprehensive Summary of the Evidence [...] A systematic review published in Nature Digital Medicine identified 77 studies comparing telehealth with in-person care across primary care, mental health, chronic disease, and specialty settings, and found that differences in healthcare utilization and clinical outcomes between in-person and telehealth care were generally small and not clinically meaningful, varying across the type of outcome and clinical area. That is a qualified but important finding. [...] For process outcomes, rates of up-to-date labs and paraclinical assessment were lower among patients receiving an initial telehealth visit compared to those receiving in-person care. Patients seen virtually are less likely to have bloodwork ordered, referrals completed, or preventive screenings initiated than those seen in person. The access benefit of telehealth does not automatically translate to equivalent completion of the preventive care components that in-person visits often capture. nih",
+      "raw_content": null,
+      "id": "ae17ee-00"
+    },
+    {
+      "url": "https://www.usmedicine.com/non-clinical-topics/technology/telemedicine/too-much-use-of-va-primary-care-telehealth-falls-short-of-in-person-visit-quality",
+      "title": "Too Much Use of VA Primary-Care Telehealth Falls Short of In-Person Visit Quality - U.S. Medicine",
+      "score": 0.8509647,
+      "content": "# Low, Moderate Percentage of Telehealth Appears to Work Well\nSEATTLE \u2014 Used somewhat sparingly, telehealth for primary care is essentially comparable to in-person visits, according to a new report.\n\nBut a high percentage of care by telephone or video led to lower influenza vaccine rates as well as worse outcomes for cardiovascular and behavioral health measures, cautioned the researchers led by the VA Puget Sound Healthcare System and the University of Washington, both in Seattle. [...] The results indicated that, compared with veterans receiving in-person care only, those who received a low proportion of care via telehealth had similar quality of outcomes for all cardiovascular and behavioral health measures. Although Influenza vaccination rates were modestly lower in the low-telehealth group vs the in-person only group\u2014age \u226566 years, AME, \u22121.93% \\[95% CI, \u22122.58% to \u22121.29%]; age 19-65 years, AME, \u22121.57% \\[95% CI, \u22122.28% to \u22120.86%]).",
+      "raw_content": null,
+      "id": "03b5a7-01"
+    },
+    {
+      "url": "https://mhealthintelligence.com/news/evidence-of-telehealth-effectiveness-versus-in-person-care-weak",
+      "title": "Evidence of telehealth effectiveness versus in-person care \u2018weak\u2019 | TechTarget",
+      "score": 0.84695786,
+      "content": "# Evidence of telehealth effectiveness versus in-person care \u2018weak\u2019\nPublished: 18 Jun 2024\n\nA review of clinical evidence shows that telehealth is comparable to in-person care across various outcomes and clinical areas; however, researchers caution that the available evidence is \u201cweak and heterogeneous.\u201d\n\nPublished in the journal npj digital medicine, the study compared clinical evidence on the effectiveness of telehealth during the COVID-19 pandemic. [...] Overall, researchers observed that the differences between telehealth and in-person care with regard to healthcare utilization and clinical outcomes were generally small and not clinically meaningful.\n\nFor condition-specific clinical outcomes, the evidence of telehealth effectiveness versus in-person care varied by patient populations, clinical areas, and outcomes assessed across the studies and follow-up periods. [...] Within the process outcomes category, clinical evidence revealed a \u201cmostly lower rate of missed visits, lower rate of change in therapy/medication, and higher rates of therapy/medication adherence\u201d associated with telehealth compared to in-person care. However, it also showed that patients receiving initial telehealth visits had lower rates of up-to-date labs and paraclinical assessments.",
+      "raw_content": null,
+      "id": "b2ac0f-02"
+    },
+    {
+      "url": "https://www.tenovi.com/telemedicine-vs-in-person",
+      "title": "Telemedicine vs In Person: Which Approach for Every Situation?",
+      "content": "# Understanding Telemedicine vs. In Person Care\nFor stable conditions, follow-up, behavioral health, and chronic disease management, virtual care produces outcomes comparable to office visits, often at lower cost and with fewer downstream encounters. For physical examination, procedures, diagnostics, and acute presentations, in person care remains necessary and is not substitutable.",
+      "score": 0.8456877,
+      "raw_content": null,
+      "id": "d6d187-03"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38879682",
+      "title": "Effectiveness of telehealth versus in-person care during the COVID-19 pandemic: a systematic review - PubMed",
+      "score": 0.8449215,
+      "content": "# Effectiveness of telehealth versus in-person care during the COVID-19 pandemic: a systematic review\n## Abstract\nFor process outcomes, there was a mostly lower rate of missed visits and changes in therapy/medication and higher rates of therapy/medication adherence among patients receiving an initial telehealth visit compared with those receiving in-person care. However, the rates of up-to-date labs/paraclinical assessment were also lower among patients receiving an initial telehealth visit compared with those receiving in-person care. Most studies lacked a standardized approach to assessing outcomes.",
+      "raw_content": null,
+      "id": "a8151f-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q08",
+  "run_at": "2026-12-16 19:42",
+  "llm_cost_usd": 0.00103
+}

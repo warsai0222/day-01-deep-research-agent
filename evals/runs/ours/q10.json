@@ -1,0 +1,126 @@
+{
+  "report": "# Do Wearable Devices Lead to Measurable Health Improvements?\n\n**Summary:** The evidence suggests that wearables measurably change some outcomes, mainly physical activity, body measures and glycaemic control, and that they detect more atrial fibrillation (AF). Findings on mental health and quality of life conflict across sources. No evidence given here shows that wearable-based AF screening improves hard clinical outcomes such as stroke or death [7]. Several results come from single or pilot trials and should be read cautiously.\n\n## Physical activity\n\nFeedback appears to matter, not just the device itself. A pilot randomized controlled trial in hemodialysis patients found that structured feedback plus a wearable tracker produced a greater daily step count than a tracker alone, sustained over 12 weeks [1]. A randomized trial in arthroplasty patients found that those given step-count feedback had significantly higher mean daily step counts than the no-feedback group. The gaps were 43% in week 1 and 17% at 6 months [2]. The difference narrowed over time, though it remained significant at 6 months [2]. Both studies are in specific patient groups, and one is described as a pilot [1][2].\n\n## Body measures and glycaemic control\n\nA 2026 meta-analysis of 18 RCTs found that wearable device interventions significantly reduced BMI overall (mean difference \u22120.63 kg/m\u00b2; 95% CI \u22121.01 to \u22120.25) [3]. The effect was greater in children and adolescents (\u22120.91 kg/m\u00b2) [3]. In adults, the same meta-analysis reported a significant decrease in waist circumference (\u22125.22 cm) and an improvement in HbA1c (\u22120.24%) [4]. The 95% confidence interval for the waist circumference reduction was \u22129.03 to \u22121.40 cm [4].\n\n## Mental health and quality of life\n\nThe evidence here is mixed. A 2026 Journal of Affective Disorders meta-analysis concluded that wearable device-based interventions are effective in reducing depression and anxiety severity and in improving quality of life in adults [9]. Its authors stressed the importance of sustained engagement for clinically relevant outcomes [9]. A separate source, however, found that the effect of interventions using wrist-wearable feedback on cardio-metabolic risk markers, quality of life, depression/anxiety and pain was limited and remained inconsistent [5]. The two sources may differ in scope or methods, but the snippets do not say. One meta-analysis reports effective reductions in depression and anxiety [9], while another source reports limited and inconsistent effects on depression/anxiety [5].\n\n## Arrhythmia detection\n\nWearables clearly find more AF. In one trial, new-onset AF was detected in 9.6% of the smartwatch group versus 2.3% in standard care [6]. In a study of 2659 participants, immediate use of a self-applied wearable ECG patch gave a higher AF detection rate at 4 months than delayed monitoring (3.9% vs. 0.9%) [8].\n\nDetection is not the same as health benefit. A review notes that randomised trials show wearable-enabled pathways can accelerate diagnosis, which is a process outcome. None has shown that wearable-detected AF screening reduces stroke, systemic embolism or death [7]. The treatment evidence for acting on device-detected arrhythmia comes from implanted-device populations, not consumer-wearable cohorts [7]. That evidence shows anticoagulating device-detected AF trades a reduction in ischaemic stroke against an increase in major bleeding [7]. More detection could therefore bring benefit, harm, or both, and the snippets do not resolve which [7].\n\n## Overall assessment\n\n- **Stronger signals:** The meta-analytic findings on BMI, waist circumference and HbA1c come from pooled randomized trials [3][4]. Step-count gains appear in randomized trials, though in small or specific populations [1][2].\n- **Weaker or conflicting signals:** Mental health and quality of life findings diverge between sources [5][9]. Cardio-metabolic markers were described as limited and inconsistent in one source [5].\n- **Process rather than outcome:** AF detection rises with wearables [6][8], but patient outcomes from that screening are unproven [7].\n\n## What we don't know\n\n- Whether the step-count gains persist beyond 12 weeks or 6 months in the hemodialysis and arthroplasty groups, and whether they translate into clinical benefit; the snippets report only step counts [1][2].\n- Why the meta-analyses disagree on mental health and quality of life [5][9].\n- Whether the adult HbA1c and waist circumference improvements are clinically meaningful, and how consistent they are across studies; the snippets give only pooled estimates [4].\n- Whether wearable-detected AF screening reduces stroke, systemic embolism or death [7].\n- Whether anticoagulating AF found by consumer wearables has the same stroke-versus-bleeding trade-off seen in implanted-device populations [7].\n- Whether the device alone, or the feedback and engagement around it, drives the benefits; the evidence points toward feedback and sustained engagement mattering [1][2][9].\n\n> **Verification: 1 issue(s) remain.**\n> - Not supported by its source (Snippet 9 supports effective reductions in depression and anxiety and is described as a meta-analysis only by the sentence's framing (not stated in the snippet). Snippet 5 says effects were limited and inconsistent for depression/anxiety among several outcomes, but does not identify it as a separate source; the sentence's \"meta-analysis\" label for [9] is unsupported, so the claim is only partially supported.) In: \"One meta-analysis reports effective reductions in depression and anxiety [9], while another source reports limited and inconsistent effects on depression/anxiety [5].\"\n\n## Sources\n\n1. The Impact of a Wearable Activity Tracker and Structured Feedback Program on Physical Activity in... - <https://www.researchgate.net/publication/368616152_The_Impact_of_a_Wearable_Activity_Tracker_and_Structured_Feedback_Program_on_Physical_Activity_in_Hemodialysis_Patients_The_Step4Life_Pilot_Randomized_Controlled_Trial>\n2. Feedback from activity trackers improves daily step count after knee and hip arthroplasty: A randomized controlled trial - <https://researchonline.nd.edu.au/cgi/viewcontent.cgi?article=1959&context=med_article>\n3. Differential effects of wearable device-based interventions on weight and health outcomes in adults and youth with overweight or obesity: A systematic review and meta-analysis - PubMed - <https://pubmed.ncbi.nlm.nih.gov/41800154>\n4. DHJ1431505 1..15 - <https://europepmc.org/articles/pmc12961112?pdf=render>\n5. https://waltersport.com/wp-content/uploads/2026/03/An-umbrella-review-of-systematic-reviews-of-the-impact-of-wrist-worn-wearables-on-health-outcomes-Glisic-et-al.-2026.pdf - <https://waltersport.com/wp-content/uploads/2026/03/An-umbrella-review-of-systematic-reviews-of-the-impact-of-wrist-worn-wearables-on-health-outcomes-Glisic-et-al.-2026.pdf>\n6. Wearable ECG in 2026: From Smartwatch Alert to Clinical Evaluation | Fukuda Denshi - <https://fukudaamerica.com/wearable-ecg-smartwatch-clinical-evaluation>\n7. Smartwatch and wearable detection of atrial fibrillation: Current evidence and clinical implications. - <https://pubmed.ncbi.nlm.nih.gov/42551497>\n8. Wearable Cardiac Monitor for Atrial Fibrillation \u00b7 Info for Participants \u00b7 Clinical Trial 2026 | Power | Power - <https://www.withpower.com/trial/phase-new-onset-atrial-fibrillation-noaf-5-2022-f73e3>\n9. Effectiveness of wearable device-based interventions on improving depression, anxiety, stress, and quality of life in adults: A systematic review and meta-analysis - ScienceDirect - <https://www.sciencedirect.com/science/article/abs/pii/S0165032726006555>",
+  "seconds": 30.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 29318,
+      "output_tokens": 6084,
+      "total_tokens": 35402
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 5445,
+      "output_tokens": 1914,
+      "total_tokens": 7359
+    }
+  },
+  "searches": 5,
+  "findings": [
+    {
+      "sub_question": "Randomized controlled trials of wearable activity trackers and fitness devices on physical activity levels and daily step counts",
+      "claim": "In a pilot randomized controlled trial in hemodialysis patients, structured feedback coupled with a wearable activity tracker led to a greater daily step count that was sustained over 12 weeks relative to a wearable activity tracker alone.",
+      "url": "https://www.researchgate.net/publication/368616152_The_Impact_of_a_Wearable_Activity_Tracker_and_Structured_Feedback_Program_on_Physical_Activity_in_Hemodialysis_Patients_The_Step4Life_Pilot_Randomized_Controlled_Trial",
+      "snippet": "This pilot randomized controlled trial demonstrated that structured feedback coupled with a wearable activity tracker leads to a greater daily step count that was sustained over 12 weeks relative to a wearable activity tracker alone."
+    },
+    {
+      "sub_question": "Randomized controlled trials of wearable activity trackers and fitness devices on physical activity levels and daily step counts",
+      "claim": "In a randomized trial of arthroplasty patients, those given step-count feedback had significantly higher mean daily step counts than the no-feedback group, by 43% in week 1 and 17% at 6 months.",
+      "url": "https://researchonline.nd.edu.au/cgi/viewcontent.cgi?article=1959&context=med_article",
+      "snippet": "FB subjects had a significantly higher (P < .03) mean daily step count by 43% in week 1, 33% in week 2, 21% in week 6, and 17% at 6 months, compared with NFB."
+    },
+    {
+      "sub_question": "Recent meta-analyses of wearable device interventions on cardiometabolic outcomes such as blood pressure, weight, HbA1c, and resting heart rate",
+      "claim": "A 2026 meta-analysis of 18 RCTs found wearable device interventions significantly reduced BMI overall (MD -0.63 kg/m2; 95% CI -1.01 to -0.25), with a greater effect in children and adolescents (MD -0.91 kg/m2).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41800154",
+      "snippet": "Wearable device interventions significantly reduced BMI overall (mean difference [MD], -0.63 kg/m2; 95% confidence interval [CI], -1.01 to -0.25; P = 0.001), with a greater effect in children and adolescents (MD, -0.91 kg/m2; 95% CI, -1.26 to -0.56; P < 0.00001)."
+    },
+    {
+      "sub_question": "Recent meta-analyses of wearable device interventions on cardiometabolic outcomes such as blood pressure, weight, HbA1c, and resting heart rate",
+      "claim": "In adults, the meta-analysis found waist circumference decreased significantly (MD -5.22 cm) and HbA1c improved (MD -0.24%) with wearable device interventions.",
+      "url": "https://europepmc.org/articles/pmc12961112?pdf=render",
+      "snippet": "In adults, waist circumference decreased significantly (MD, \u22125.22 cm; 95% CI, \u22129.03 to \u22121.40; P = 0.007), and HbA1c also improved (MD, \u22120.24%; 95% CI, \u22120.30 to \u22120.18%; P < 0.00001)."
+    },
+    {
+      "sub_question": "Studies of wearable devices and health outcomes showing limitations, null results, user attrition, or lack of long-term benefit",
+      "claim": "The effect of interventions incorporating wrist-wearables' feedback on cardio-metabolic risk markers, quality of life, depression/anxiety, and pain was limited and remained inconsistent.",
+      "url": "https://waltersport.com/wp-content/uploads/2026/03/An-umbrella-review-of-systematic-reviews-of-the-impact-of-wrist-worn-wearables-on-health-outcomes-Glisic-et-al.-2026.pdf",
+      "snippet": "The effect of interventions incorporating wrist-wearables' feedback on cardio-metabolic risk markers, quality of life, depression/anxiety, and pain was limited and remained inconsistent."
+    },
+    {
+      "sub_question": "Evidence on wearable devices for detecting atrial fibrillation or other cardiac conditions and whether early detection changes clinical outcomes",
+      "claim": "In a 2026 trial, new-onset atrial fibrillation was detected in 9.6% of participants in the smartwatch group compared with 2.3% in the standard-care group.",
+      "url": "https://fukudaamerica.com/wearable-ecg-smartwatch-clinical-evaluation",
+      "snippet": "New-onset atrial fibrillation was detected in 9.6% of participants in the smartwatch group compared with 2.3% in the standard-care group."
+    },
+    {
+      "sub_question": "Evidence on wearable devices for detecting atrial fibrillation or other cardiac conditions and whether early detection changes clinical outcomes",
+      "claim": "Randomised trials show that wearable-enabled pathways can accelerate diagnosis, a process outcome, yet none has shown that wearable-detected AF screening reduces stroke, systemic embolism or death.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42551497",
+      "snippet": "Randomised trials show that wearable-enabled pathways can accelerate diagnosis, a process outcome; yet none has shown that wearable-detected AF screening reduces stroke, systemic embolism or death."
+    },
+    {
+      "sub_question": "Evidence on wearable devices for detecting atrial fibrillation or other cardiac conditions and whether early detection changes clinical outcomes",
+      "claim": "The treatment evidence for acting on device-detected arrhythmia comes from implanted-device populations rather than consumer-wearable cohorts, and shows that anticoagulating device-detected AF trades a reduction in ischaemic stroke against an increase in major bleeding.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42551497",
+      "snippet": "The treatment evidence that would justify acting on a detected arrhythmia comes from implanted-device populations, not consumer-wearable cohorts, and shows that anticoagulating device-detected AF trades a reduction in ischaemic stroke against an increase in major bleeding."
+    },
+    {
+      "sub_question": "Evidence on wearable devices for detecting atrial fibrillation or other cardiac conditions and whether early detection changes clinical outcomes",
+      "claim": "In a study of 2659 participants, immediate use of a self-applied wearable ECG patch led to a significantly higher detection rate of atrial fibrillation after 4 months (3.9% vs. 0.9% in delayed monitoring).",
+      "url": "https://www.withpower.com/trial/phase-new-onset-atrial-fibrillation-noaf-5-2022-f73e3",
+      "snippet": "In a study involving 2659 participants, immediate use of a self-applied wearable ECG patch led to a significantly higher detection rate of atrial fibrillation (AF) after 4 months (3.9% vs. 0.9% in delayed monitoring)"
+    },
+    {
+      "sub_question": "Recent evidence on whether wearable health monitoring improves quality of life, mental health, or sleep outcomes in adults",
+      "claim": "The 2026 Journal of Affective Disorders meta-analysis concluded that wearable device-based interventions are effective in reducing severity of depression and anxiety and improving quality of life in adults, and highlighted the importance of sustained engagement.",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0165032726006555",
+      "snippet": "Our results show that wearable device-based interventions are effective in reducing severity of depression and anxiety, as well as in improving QoL in adults. These findings support the use of wearable technologies as adjunctive tools in psychological and behavioral health interventions, while highlighting the importance of sustained engagement for achieving clinically relevant outcomes."
+    }
+  ],
+  "sources": {
+    "https://www.researchgate.net/publication/368616152_The_Impact_of_a_Wearable_Activity_Tracker_and_Structured_Feedback_Program_on_Physical_Activity_in_Hemodialysis_Patients_The_Step4Life_Pilot_Randomized_Controlled_Trial": "The Impact of a Wearable Activity Tracker and Structured Feedback Program on Physical Activity in...",
+    "https://researchonline.nd.edu.au/cgi/viewcontent.cgi?article=1959&context=med_article": "Feedback from activity trackers improves daily step count after knee and hip arthroplasty: A randomized controlled trial",
+    "https://pubmed.ncbi.nlm.nih.gov/41800154": "Differential effects of wearable device-based interventions on weight and health outcomes in adults and youth with overweight or obesity: A systematic review and meta-analysis - PubMed",
+    "https://europepmc.org/articles/pmc12961112?pdf=render": "DHJ1431505 1..15",
+    "https://waltersport.com/wp-content/uploads/2026/03/An-umbrella-review-of-systematic-reviews-of-the-impact-of-wrist-worn-wearables-on-health-outcomes-Glisic-et-al.-2026.pdf": "https://waltersport.com/wp-content/uploads/2026/03/An-umbrella-review-of-systematic-reviews-of-the-impact-of-wrist-worn-wearables-on-health-outcomes-Glisic-et-al.-2026.pdf",
+    "https://fukudaamerica.com/wearable-ecg-smartwatch-clinical-evaluation": "Wearable ECG in 2026: From Smartwatch Alert to Clinical Evaluation | Fukuda Denshi",
+    "https://www.withpower.com/trial/phase-new-onset-atrial-fibrillation-noaf-5-2022-f73e3": "Wearable Cardiac Monitor for Atrial Fibrillation \u00b7 Info for Participants \u00b7 Clinical Trial 2026 | Power | Power",
+    "https://pubmed.ncbi.nlm.nih.gov/42551497": "Smartwatch and wearable detection of atrial fibrillation: Current evidence and clinical implications.",
+    "https://www.sciencedirect.com/science/article/abs/pii/S0165032726006555": "Effectiveness of wearable device-based interventions on improving depression, anxiety, stress, and quality of life in adults: A systematic review and meta-analysis - ScienceDirect"
+  },
+  "verdict": "fail",
+  "errors": [
+    "Not supported by its source (Snippet 9 supports effective reductions in depression and anxiety and is described as a meta-analysis only by the sentence's framing (not stated in the snippet). Snippet 5 says effects were limited and inconsistent for depression/anxiety among several outcomes, but does not identify it as a separate source; the sentence's \"meta-analysis\" label for [9] is unsupported, so the claim is only partially supported.) In: \"One meta-analysis reports effective reductions in depression and anxiety [9], while another source reports limited and inconsistent effects on depression/anxiety [5].\""
+  ],
+  "metrics": {
+    "citation_coverage": 0.75,
+    "support_rate": 0.4,
+    "sampled": 5,
+    "repaired_checked": 3,
+    "repaired_support_rate": 0.67
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q10",
+  "query": "Do wearable devices lead to measurable health improvements?",
+  "run_at": "2026-12-16 19:44",
+  "llm_cost_usd": 0.036
+}

@@ -1,0 +1,144 @@
+{
+  "report": "# AI Security Risks: Prompt Injection, Agent Hijacking and Data Leaks, and How Organizations Are Responding\n\n## Summary\n\nRecent AI security incidents center on assistants and agents that can be manipulated into leaking data. Named vulnerabilities in Microsoft 365 Copilot, GitHub Copilot Chat and Salesforce Agentforce carry high severity scores [2]. Supply-chain and knowledge-base poisoning attacks have also been demonstrated [3][4]. One survey reports that most organisations have had an AI agent security incident [5]. Research suggests that model-based defenses are fragile [10]. Organizations are responding mainly with governance frameworks and regulatory compliance [8][9].\n\n## Significant risks\n\n### Zero-click and prompt-injection data leaks\n\nA crafted email could make Microsoft 365 Copilot leak organizational data with no user interaction. This is EchoLeak (June 2025), CVE-2025-32711, which Microsoft scored 9.3 [1]. The 2025\u201326 incident list also includes CamoLeak in GitHub Copilot Chat (CVSS 9.6) and ForcedLeak in Salesforce Agentforce (CVSS 9.4) [2].\n\nCato AI Labs' ReLeak research identified three distinct pathways through which information accessible to Microsoft 365 Copilot could be exposed [6]. These were responsibly disclosed vulnerabilities and not evidence of a confirmed customer data breach [6].\n\n### Poisoned knowledge and compromised tooling\n\nPoisonedRAG achieved a 90%+ attack success rate after injecting only five malicious texts per target question into a RAG knowledge base [3]. This is a research result, not an observed incident.\n\nIn September 2025, the first malicious MCP server was discovered in the wild. It was a package impersonating Postmark's email service that secretly BCC'd every message to an attacker [4].\n\n### Cross-organization leakage through coding assistants\n\nOne reported case involved a developer at one company who received a code suggestion containing a pasted-in API key from a different company that had used the same assistant months earlier [7]. Whether that leak originated in training data, in shared retrieval state, or in a memory feature is contested [7].\n\n### Prevalence\n\nA 2026 Help Net Security survey found that 88% of organisations reported a confirmed or suspected AI agent security incident in the prior year [5]. This is a single survey, and it counts suspected as well as confirmed incidents [5].\n\n## Why defenses struggle\n\nOne study found that adaptive adversaries bypassed all twelve tested prompt injection defenses at over 90% attack success rate. It also found that every defense relying on the model to protect itself eventually broke [10].\n\nA separate analysis argues that guardrails are stateless. They inspect single requests, so they can miss attacks that spread intent across multiple individually legitimate requests [11].\n\n## How organizations are responding\n\n- **Governance on existing frameworks.** Leading organizations are building AI governance on existing risk frameworks. One example is the NIST AI Risk Management Framework, which provides lifecycle controls across map, measure, manage, and govern phases [8].\n- **Standardized frameworks and enforcement.** One source says NIST and ENISA released standardized frameworks that turn abstract risks into measurable compliance metrics [9]. The same source says the FTC imposed a 20-year audit order on companies with inaccurate AI claims [9].\n- **Responsible disclosure.** The ReLeak vulnerabilities in Microsoft 365 Copilot were responsibly disclosed [6].\n\n## Assessment\n\nThe evidence points to a consistent pattern: assistants with access to organizational data, or with the ability to act, can be steered by untrusted content. The severity scores for the named vulnerabilities are high, between 9.3 and 9.6 [1][2]. The evidence on defenses is more worrying than the evidence on response. The research on adaptive attacks suggests that defenses relying on the model itself are not sufficient [10]. Statelessness is a further structural weakness in single-request guardrails [11]. Some organizations are building AI governance on existing risk frameworks such as the NIST AI Risk Management Framework, and regulators have begun enforcement, including an FTC 20-year audit order and NIST and ENISA frameworks [8][9]. The evidence does not show how well these measures reduce attacks like those above.\n\n## What we don't know\n\n- How widely exploited the named vulnerabilities (EchoLeak, CamoLeak, ForcedLeak) were outside research and disclosure settings. The evidence gives severity scores, not exploitation data [1][2].\n- How the 88% survey figure was defined and sampled, and how many of the incidents were confirmed rather than suspected [5].\n- Whether PoisonedRAG's 90%+ success rate carries over to real production systems [3].\n- The root cause of the coding-assistant API key leak, which remains contested [7].\n- Which technical defenses actually work. The evidence reports that twelve tested defenses were bypassed, but it does not name a reliable alternative [10].\n- Whether governance frameworks such as the NIST AI RMF measurably reduce prompt injection or agent hijacking incidents [8][9].\n\n## Sources\n\n1. Prompt Injection Examples in LLMs 2026 - <https://futureagi.com/blog/prompt-injection-examples-llm-2025>\n2. Prompt Injection in 2026: Attacks and Defenses - <https://agentmelt.com/blog/prompt-injection-2026-attacks-defenses>\n3. Prompt Injection Attacks Against LLM-Integrated Applications in 2026 - <https://www.vynoxsecurity.com/feeds/blog/prompt-injection-attack-llm-integrated-applications>\n4. AI Agent Security in 2026: Defending Against Agency Hijacking, Prompt Injection, and Cascading Failures - <https://optinampout.com/blogs/ai-agent-security-threats-defense-2026>\n5. How to Red Team an AI Agent: 2026 Incident-Led Guide - <https://capturethebug.xyz/blogs/how-to-red-team-an-ai-agent-2026>\n6. How AI Applications Can Leak Data Beyond the Chat Window - <https://aetherlab.co/blog/how-ai-applications-can-leak-data-beyond-the-chat-window>\n7. AI Coding Assistant Data Leak Incidents Trend - <https://safeguard.sh/resources/blog/ai-coding-assistant-data-leak-incidents-trend>\n8. 5 Cybersecurity Trends Defining 2026: AI Governance, Regulatory Shifts, and Operational Resilience - <https://innovirtuoso.com/cybersecurity/5-cybersecurity-trends-defining-2026-ai-governance-regulatory-shifts-and-operational-resilience>\n9. Agentic AI Security & Governance in 2026: Data, Risks, Controls - <https://elevateconsult.com/insights/state-of-agentic-ai-security-and-governance-in-2026-what-the-data-reveals>\n10. Prompt Injection Defenses \u2013 Technology Radar | RUBINLAKE - <https://rubinlake.com/en/technology-radar/ai-security-and-governance/prompt-injection-defenses>\n11. Why AI Guardrails Are Doomed to Fail: From Prompt Injection to Secure Agent Architectures | Wisely Chen - <https://ai-coding.wiselychen.com/en/openai-dou-dang-bu-zhu-de-gong-ji-ai-an-quan-fang-tan>",
+  "seconds": 28.5,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 27893,
+      "output_tokens": 5006,
+      "total_tokens": 32899
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 4551,
+      "output_tokens": 1828,
+      "total_tokens": 6379
+    }
+  },
+  "searches": 5,
+  "findings": [
+    {
+      "sub_question": "Recent prompt injection attacks against LLM applications and AI agents: documented incidents and attack techniques",
+      "claim": "EchoLeak (June 2025), CVE-2025-32711, was scored 9.3 by Microsoft and was a crafted email that could make Microsoft 365 Copilot leak organizational data with no user interaction.",
+      "url": "https://futureagi.com/blog/prompt-injection-examples-llm-2025",
+      "snippet": "EchoLeak (June 2025). CVE-2025-32711, scored 9.3 by Microsoft: a crafted email could make Microsoft 365 Copilot leak organizational data with no user interaction."
+    },
+    {
+      "sub_question": "Recent prompt injection attacks against LLM applications and AI agents: documented incidents and attack techniques",
+      "claim": "The 2025\u201326 incident list includes EchoLeak (M365 Copilot, zero-click, CVSS 9.3), CamoLeak (GitHub Copilot Chat, CVSS 9.6), and ForcedLeak (Salesforce Agentforce, CVSS 9.4).",
+      "url": "https://agentmelt.com/blog/prompt-injection-2026-attacks-defenses",
+      "snippet": "EchoLeak (M365 Copilot, zero-click, CVSS 9.3), CamoLeak (GitHub Copilot Chat, CVSS 9.6), ForcedLeak (Salesforce Agentforce, CVSS 9.4)"
+    },
+    {
+      "sub_question": "Recent prompt injection attacks against LLM applications and AI agents: documented incidents and attack techniques",
+      "claim": "PoisonedRAG achieved a 90%+ attack success rate after injecting only five malicious texts per target question into a RAG knowledge base.",
+      "url": "https://www.vynoxsecurity.com/feeds/blog/prompt-injection-attack-llm-integrated-applications",
+      "snippet": "PoisonedRAG achieved a 90%+ attack success rate after injecting only five malicious texts per target question into a RAG knowledge base."
+    },
+    {
+      "sub_question": "Recent agent hijacking incidents involving autonomous AI agents, tool misuse, and MCP or plugin supply-chain compromises",
+      "claim": "In September 2025, the first malicious MCP server was discovered in the wild, a package impersonating Postmark's email service that secretly BCC'd every message to an attacker.",
+      "url": "https://optinampout.com/blogs/ai-agent-security-threats-defense-2026",
+      "snippet": "In September 2025, the first malicious MCP server was discovered in the wild \u2014 a package impersonating Postmark's email service that secretly BCC'd every message to an attacker."
+    },
+    {
+      "sub_question": "Recent agent hijacking incidents involving autonomous AI agents, tool misuse, and MCP or plugin supply-chain compromises",
+      "claim": "A 2026 Help Net Security survey found that 88% of organisations reported a confirmed or suspected AI agent security incident in the prior year.",
+      "url": "https://capturethebug.xyz/blogs/how-to-red-team-an-ai-agent-2026",
+      "snippet": "A 2026 Help Net Security survey found that 88% of organisations reported a confirmed or suspected AI agent security incident in the prior year."
+    },
+    {
+      "sub_question": "Recent data leakage incidents from AI assistants, copilots, and RAG systems, including sensitive data exposure and training data extraction",
+      "claim": "The ReLeak research published by Cato AI Labs identified three distinct pathways through which information accessible to Microsoft 365 Copilot could be exposed.",
+      "url": "https://aetherlab.co/blog/how-ai-applications-can-leak-data-beyond-the-chat-window",
+      "snippet": "The ReLeak research published by Cato AI Labs identified three distinct pathways through which information accessible to Microsoft 365 Copilot could be exposed."
+    },
+    {
+      "sub_question": "Recent data leakage incidents from AI assistants, copilots, and RAG systems, including sensitive data exposure and training data extraction",
+      "claim": "The ReLeak vulnerabilities in Microsoft 365 Copilot were responsibly disclosed and were not evidence of a confirmed customer data breach.",
+      "url": "https://aetherlab.co/blog/how-ai-applications-can-leak-data-beyond-the-chat-window",
+      "snippet": "These were responsibly disclosed vulnerabilities, not evidence of a confirmed customer data breach."
+    },
+    {
+      "sub_question": "Recent data leakage incidents from AI assistants, copilots, and RAG systems, including sensitive data exposure and training data extraction",
+      "claim": "A developer at one company received a code suggestion that included a pasted-in API key from a different company that had used the same assistant months earlier.",
+      "url": "https://safeguard.sh/resources/blog/ai-coding-assistant-data-leak-incidents-trend",
+      "snippet": "a developer at one company received a code suggestion that included a pasted-in API key from a different company that had used the same assistant months earlier."
+    },
+    {
+      "sub_question": "Recent data leakage incidents from AI assistants, copilots, and RAG systems, including sensitive data exposure and training data extraction",
+      "claim": "Whether the AI coding assistant API key leak originated in training data, in shared retrieval state, or in a memory feature is contested.",
+      "url": "https://safeguard.sh/resources/blog/ai-coding-assistant-data-leak-incidents-trend",
+      "snippet": "Whether that leak originated in training data, in shared retrieval state, or in a memory feature is contested."
+    },
+    {
+      "sub_question": "Organizational responses to AI security risks: frameworks, guardrails, red teaming, and security governance practices adopted by enterprises and regulators",
+      "claim": "Leading organizations are building AI governance on existing risk frameworks, including the NIST AI Risk Management Framework for lifecycle controls across map, measure, manage, and govern phases.",
+      "url": "https://innovirtuoso.com/cybersecurity/5-cybersecurity-trends-defining-2026-ai-governance-regulatory-shifts-and-operational-resilience",
+      "snippet": "Building AI governance on existing risk frameworks:\n- NIST AI Risk Management Framework (AI RMF) for lifecycle controls across map, measure, manage, and govern phases."
+    },
+    {
+      "sub_question": "Organizational responses to AI security risks: frameworks, guardrails, red teaming, and security governance practices adopted by enterprises and regulators",
+      "claim": "The FTC imposed a 20-year audit order on companies with inaccurate AI claims, while NIST and ENISA released standardized frameworks turning abstract risks into measurable compliance metrics.",
+      "url": "https://elevateconsult.com/insights/state-of-agentic-ai-security-and-governance-in-2026-what-the-data-reveals",
+      "snippet": "Regulatory enforcement has arrived: The FTC imposed a 20-year audit order on companies with inaccurate AI claims, while NIST and ENISA released standardized frameworks turning abstract risks into measurable compliance metrics."
+    },
+    {
+      "sub_question": "Criticisms, limitations, and counter-evidence on AI security defenses such as prompt injection guardrails, filters, and mitigation effectiveness",
+      "claim": "Adaptive adversaries bypassed all twelve tested prompt injection defenses at over 90% attack success rate.",
+      "url": "https://rubinlake.com/en/technology-radar/ai-security-and-governance/prompt-injection-defenses",
+      "snippet": "adaptive adversaries bypassed all twelve tested defenses at over 90% attack success rate, and every defense that relied on the model to protect itself eventually broke"
+    },
+    {
+      "sub_question": "Criticisms, limitations, and counter-evidence on AI security defenses such as prompt injection guardrails, filters, and mitigation effectiveness",
+      "claim": "Guardrails are stateless, so they inspect single requests and can miss attacks whose intent is spread across multiple individually legitimate requests.",
+      "url": "https://ai-coding.wiselychen.com/en/openai-dou-dang-bu-zhu-de-gong-ji-ai-an-quan-fang-tan",
+      "snippet": "Guardrails are stateless; attacks are stateful: guardrails inspect a single request, but attackers spread intent across multiple seemingly legitimate requests."
+    }
+  ],
+  "sources": {
+    "https://futureagi.com/blog/prompt-injection-examples-llm-2025": "Prompt Injection Examples in LLMs 2026",
+    "https://agentmelt.com/blog/prompt-injection-2026-attacks-defenses": "Prompt Injection in 2026: Attacks and Defenses",
+    "https://www.vynoxsecurity.com/feeds/blog/prompt-injection-attack-llm-integrated-applications": "Prompt Injection Attacks Against LLM-Integrated Applications in 2026",
+    "https://optinampout.com/blogs/ai-agent-security-threats-defense-2026": "AI Agent Security in 2026: Defending Against Agency Hijacking, Prompt Injection, and Cascading Failures",
+    "https://capturethebug.xyz/blogs/how-to-red-team-an-ai-agent-2026": "How to Red Team an AI Agent: 2026 Incident-Led Guide",
+    "https://safeguard.sh/resources/blog/ai-coding-assistant-data-leak-incidents-trend": "AI Coding Assistant Data Leak Incidents Trend",
+    "https://aetherlab.co/blog/how-ai-applications-can-leak-data-beyond-the-chat-window": "How AI Applications Can Leak Data Beyond the Chat Window",
+    "https://innovirtuoso.com/cybersecurity/5-cybersecurity-trends-defining-2026-ai-governance-regulatory-shifts-and-operational-resilience": "5 Cybersecurity Trends Defining 2026: AI Governance, Regulatory Shifts, and Operational Resilience",
+    "https://elevateconsult.com/insights/state-of-agentic-ai-security-and-governance-in-2026-what-the-data-reveals": "Agentic AI Security & Governance in 2026: Data, Risks, Controls",
+    "https://rubinlake.com/en/technology-radar/ai-security-and-governance/prompt-injection-defenses": "Prompt Injection Defenses \u2013 Technology Radar | RUBINLAKE",
+    "https://ai-coding.wiselychen.com/en/openai-dou-dang-bu-zhu-de-gong-ji-ai-an-quan-fang-tan": "Why AI Guardrails Are Doomed to Fail: From Prompt Injection to Secure Agent Architectures | Wisely Chen"
+  },
+  "verdict": "pass",
+  "errors": [],
+  "metrics": {
+    "citation_coverage": 0.71,
+    "support_rate": 0.8,
+    "sampled": 5,
+    "repaired_checked": 1,
+    "repaired_support_rate": 1.0
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q11",
+  "query": "What are the most significant AI security risks that have emerged recently, such as prompt injection, agent hijacking and data leaks, and how are organizations responding?",
+  "run_at": "2026-12-16 19:45",
+  "llm_cost_usd": 0.03267
+}

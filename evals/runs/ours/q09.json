@@ -1,0 +1,221 @@
+{
+  "report": "# Long-Term Effects and Limitations of GLP-1 Drugs for Weight Loss\n\n## Summary\n\nTrial data show that weight lost on GLP-1 drugs is largely regained after stopping, and many people stop within a year, often because of cost or side effects [1][8][9]. Kidney findings are favorable in some trials, and safety reviews found no increased risk for psychiatric outcomes or thyroid cancer [3][11][20]. Lean-mass loss, a retinopathy signal in diabetes, and gastrointestinal tolerability remain limitations [4][7][15]. Much of the evidence comes from single trials or observational data, so the strength of each finding varies.\n\n## Weight regain after stopping\n\nIn the STEP-1 extension, participants who stopped semaglutide regained about two-thirds of their lost weight within one year [1]. By week 120, the original semaglutide arm had moved from \u221217.3% at week 68 to \u22125.6% from original baseline [2]. In STEP-4, participants switched to placebo regained 6.9%, while those who continued semaglutide lost an additional 7.9%, a 14.8 percentage-point gap [2]. Taken together, these results suggest the drugs work only while they are being taken.\n\n## Persistence, cost, and adherence\n\nMany patients do not stay on treatment. In real-world obesity cohorts without diabetes, roughly one-third of patients remain on GLP-1 therapy at 1 year, according to ObesityWeek 2026 coverage [9]. Among Americans over 65 with diabetes, about 60% discontinued semaglutide within a year, according to studies cited in one article [5].\n\nAmong people who quit, 47.6% cited financial reasons and 28.2% cited side effects (Gasoyan et al., Obesity, 2025) [8]. Out-of-pocket costs of $150 or more were associated with greater discontinuation than low-cost exposure, which makes affordability a key modifiable determinant of persistence [10]. In one cohort, patients persistent for at least 12 months had the lowest mean total medical costs of four cohorts, a $1422 to $2400 reduction compared with discontinuation cohorts after adjustment [9].\n\n## Tolerability and specific safety signals\n\n**Gastrointestinal effects.** In the SELECT trial, 10.0% of patients on semaglutide discontinued because of GI symptoms versus 2.0% on placebo. The great majority of these discontinuations occurred during the first 20 weeks of dose escalation [7]. In a separate trial, about 18% of patients on the 12 mg dose discontinued due to adverse events, versus 4% of placebo patients [6].\n\n**Pancreatitis.** SELECT reported pancreatitis in 29 participants (0.3%) on semaglutide and 30 participants (0.3%) on placebo [3].\n\n**Retinopathy.** In SUSTAIN-6, retinopathy complications were significantly more common on semaglutide (HR 1.76, 95% CI 1.11 to 2.78; P=0.02), while new or worsening nephropathy was less common [4].\n\n**Thyroid cancer.** Across 9 studies with follow-up of 1.8 to 8 years, GLP-1RA use was not associated with a statistically significant increase in thyroid cancer risk [20].\n\n**Psychiatric outcomes.** FDA's January 2026 review of 91 trials (107,910 participants) found no increased risk of depression, anxiety or suicidal behavior with the assessed GLP-1 drugs. The agency asked to remove suicidality warnings from Saxenda, Wegovy and Zepbound labels [11]. The FDA concluded that \"the totality of these studies does not support a causal relationship\" [12]. Separately, a retrospective cohort study of 240,618 people with overweight or obesity found semaglutide associated with a lower rate of first-time and recurring suicidal ideation than other anti-obesity and antidiabetic medications. The finding was replicated in over 1.5 million people with type 2 diabetes [13]. That study is observational, so it shows association only.\n\n## Body composition\n\nIn the SURMOUNT-1 DXA substudy, tirzepatide reduced total lean mass by 10.9% over 72 weeks [14]. A 2026 systematic review and meta-analysis pooled 60 articles and more than a million people. It found no effect on bone mineral density at any site or on fractures when the most adjusted effect size was used [15]. The same review did find a consistent drop in lean body mass and fat-free mass, mainly with liraglutide and semaglutide. The certainty was low, and the change was largely tied to weight loss [15].\n\n## Cardiovascular and kidney outcomes\n\nIn a prespecified SELECT analysis, semaglutide reduced a composite kidney endpoint in adults with overweight or obesity and established cardiovascular disease but without diabetes [3]. For tirzepatide, evidence is more mixed in its comparisons with other GLP-1 drugs. A meta-analysis of eight studies (one randomized, seven observational) found no statistically significant reduction in MACE versus GLP-1 receptor agonists (HR 0.85, 95% CI 0.70\u20131.04), with substantial heterogeneity [16]. In SURPASS-CVOT, all-cause mortality was 8.6% with tirzepatide versus 10.2% with dulaglutide (HR 0.84, 95% CI 0.75\u20130.94) [17]. The authors state that tirzepatide preserved at least the full cardioprotective effect of a benchmark GLP-1 RA, with no signal of increased cardiovascular risk [18].\n\n## Eating disorders\n\nNo GLP-1 medication is approved to treat any eating disorder. Researchers are studying them for binge eating disorder, and early results are mixed [19].\n\n## What we don't know\n\n- **Whether regain can be prevented.** The evidence shows regain after stopping [1][2]. The sources provided do not show whether any strategy avoids it.\n- **Long-term outcomes of people who discontinue.** The cost analysis compares persistent and discontinuing groups [9]. The sources do not establish how stopping affects long-term health.\n- **The clinical meaning of lean-mass loss.** Lean mass fell in a DXA substudy and a meta-analysis, but the meta-analysis rated certainty as low and tied the change largely to weight loss [14][15]. Functional consequences are not described here.\n- **The retinopathy signal's relevance to obesity treatment.** The SUSTAIN-6 finding comes from a diabetes trial [4]. The sources do not say whether it applies to people without diabetes.\n- **Whether tirzepatide's cardiovascular advantage over other GLP-1 drugs is real.** One meta-analysis found no significant MACE reduction with high heterogeneity, while the comparison with dulaglutide showed lower all-cause mortality [16][17].\n- **Effects in eating disorders.** Early results are mixed [19].\n- **Long-term safety of newer agents.** The retatrutide data included here show the discontinuation rate in one trial and nothing on long-term outcomes [6].\n\n> **Verification: 1 issue(s) remain.**\n> - Not supported by its source (The snippet supports the 18% vs 4% discontinuation figures, but the sentence adds \"in a separate trial,\" which the snippet does not state.) In: \"In a separate trial, about 18% of patients on the 12 mg dose discontinued due to adverse events, versus 4% of placebo patients [6].\"\n\n## Sources\n\n1. Weight Regain After Stopping Semaglutide or Tirzepatide: STEP-1 Extension and STEP-4 Data (2026) - <https://americantelehealthreview.com/clinical/glp1-rebound-weight-regain.html>\n2. Weight Regain After Stopping Semaglutide or Tirzepatide: STEP-1 Extension and STEP-4 Data (2026) - <https://glponeeditorial.com/clinical/glp1-rebound-weight-regain.html>\n3. Long-Term Side Effects of GLP-1 Medications: What We Know (2026) | GLP1 Clinics - <https://www.glp1clinics.org/blog/glp1-long-term-side-effects>\n4. Top 10 PubMed Studies on GLP-1 Long-Term Safety (2026) - <https://www.weightlossrankings.org/research/lists/top-glp1-long-term-safety-studies>\n5. Critical Health and Pandemic News | 'Older Americans discontinue GLP-1 weight-loss drugs at alarming rates\u2014nearly half within a year\u2014despite significant health benefits, citing cost,... | Facebook - <https://www.facebook.com/groups/512757932950177/posts/1941015090124447>\n6. GLP-1 Side Effects Compared: Retatrutide vs Tirzepatide vs Semaglutide (2026) - <https://www.peptidedeck.com/blog/glp1-side-effects>\n7. GLP-1 Side Effects Statistics 2026 | Nausea, Muscle Loss & Discontinuation Data - GoalBMI Wellness - <https://wellness.goalbmi.com/glp-1-side-effects-statistics-2026>\n8. GLP-1 Side Effects Statistics (2026) | PeptidesExplorer - <https://peptidesexplorer.com/blog/glp-1-side-effects-statistics>\n9. ObesityWeek 2026: Studies Map GLP-1 Access Gaps, Obesity's Costs | AJMC - <https://www.ajmc.com/view/obesityweek-2026-studies-map-glp-1-access-gaps-obesity-s-costs>\n10. Gaps in Persistence, Coverage Limit GLP-1 Impact in Obesity | AJMC - <https://www.ajmc.com/view/gaps-in-persistence-coverage-limit-glp-1-impact-in-obesity>\n11. GLP-1 drugs and mental health: FDA review and trial data | GLP-3 Wiki - <https://www.glp3.wiki/articles/glp-1-mental-health>\n12. GLP-1 Medications and Mental Health: What the Latest Research Actually Shows | Birmingham Psychiatry & Behavioral Health - <https://www.birminghampsych.com/blogglp-1-medications-mental-health>\n13. GLP-1 Drugs and Mental Health: What the Evidence Actually Shows (2026) | Simply Psychology - <https://www.simplypsychology.com/articles/glp1-mental-health-evidence>\n14. GLP-1s and Bone Health: What the Evidence Says About Semaglutide, Bone Density, and Muscle Loss | Jeremy Burnham, MD - <https://www.jeremyburnhammd.com/glp-1s-and-bone-health-what-the-evidence-says-about-semaglutide-bone-density-and-muscle-loss>\n15. GLP-1 medications and bone density loss \u2014 Knurle - <https://knurle.com/blog/glp-1-medications-and-bone-density-loss>\n16. Cardiovascular Outcomes With Tirzepatide Versus GLP\u20101 Receptor Agonists in Overweight or Obesity: A Systematic Review and Meta\u2010Analysis - <https://pmc.ncbi.nlm.nih.gov/articles/PMC13449074>\n17. Cardiorenal Outcomes With GLP-1 vs. GLP-1/GIP Agonists - <https://consultqd.clevelandclinic.org/dual-agonist-incretin-therapy-outshines-glp-1-agonist>\n18. Tirzepatide and Cardiovascular Outcomes: A Narrative Review of Mechanisms, Efficacy and Implications for Heart Failure Management - <https://pmc.ncbi.nlm.nih.gov/articles/PMC12824524>\n19. GLP-1s and Eating Disorders: Ozempic, Wegovy, and Mounjaro - <https://emilyprogram.com/conditions-we-treat/glp-1-medications-and-eating-disorders>\n20. ENDO 2026 - <https://endo2026.endocrine.org/ajaxcalls/PresentationInfo.asp?PresentationID=1845150>",
+  "seconds": 49.7,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 56142,
+      "output_tokens": 10162,
+      "total_tokens": 66304
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 352
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 8442,
+      "output_tokens": 2916,
+      "total_tokens": 11358
+    }
+  },
+  "searches": 10,
+  "findings": [
+    {
+      "sub_question": "What do recent long-term clinical trial and extension study results show about sustained weight loss and weight regain after stopping GLP-1 receptor agonist drugs such as semaglutide and tirzepatide?",
+      "claim": "In the STEP-1 extension, participants who stopped semaglutide regained about two-thirds of lost weight within one year of stopping.",
+      "url": "https://americantelehealthreview.com/clinical/glp1-rebound-weight-regain.html",
+      "snippet": "The STEP-1 extension showed participants regained about two-thirds of lost weight within one year of stopping\u00b9."
+    },
+    {
+      "sub_question": "What do recent long-term clinical trial and extension study results show about sustained weight loss and weight regain after stopping GLP-1 receptor agonist drugs such as semaglutide and tirzepatide?",
+      "claim": "In the STEP-4 trial, participants randomized to switch from semaglutide to placebo regained 6.9% while the continued-semaglutide arm lost an additional 7.9%.",
+      "url": "https://glponeeditorial.com/clinical/glp1-rebound-weight-regain.html",
+      "snippet": "the continued arm lost an additional 7.9% while placebo regained 6.9%, a 14.8 percentage-point gap\u00b2"
+    },
+    {
+      "sub_question": "What do recent long-term clinical trial and extension study results show about sustained weight loss and weight regain after stopping GLP-1 receptor agonist drugs such as semaglutide and tirzepatide?",
+      "claim": "By week 120 in the STEP-1 extension, the original semaglutide arm had reverted from \u221217.3% at week 68 to \u22125.6% at week 120 from original baseline, regaining two-thirds of prior weight loss.",
+      "url": "https://glponeeditorial.com/clinical/glp1-rebound-weight-regain.html",
+      "snippet": "By week 120, the original semaglutide arm had reverted from \u221217.3% at week 68 to \u22125.6% at week 120 from original baseline \u2014 regaining two-thirds of prior weight loss\u00b9."
+    },
+    {
+      "sub_question": "What are the recent reported long-term safety outcomes of GLP-1 weight-loss drugs, including effects on cardiovascular health, pancreatitis, thyroid, kidney, and bone health?",
+      "claim": "The SELECT trial reported pancreatitis in 29 participants (0.3%) receiving semaglutide and 30 participants (0.3%) receiving placebo.",
+      "url": "https://www.glp1clinics.org/blog/glp1-long-term-side-effects",
+      "snippet": "The SELECT trial reported pancreatitis in 29 participants (0.3%) receiving semaglutide and 30 participants (0.3%) receiving placebo [\\[1\\]](#source-1)."
+    },
+    {
+      "sub_question": "What are the recent reported long-term safety outcomes of GLP-1 weight-loss drugs, including effects on cardiovascular health, pancreatitis, thyroid, kidney, and bone health?",
+      "claim": "In a prespecified SELECT analysis, semaglutide also reduced a composite kidney endpoint in adults with overweight or obesity and established cardiovascular disease but without diabetes.",
+      "url": "https://www.glp1clinics.org/blog/glp1-long-term-side-effects",
+      "snippet": "In a prespecified SELECT analysis, semaglutide also reduced a composite kidney endpoint in adults with overweight or obesity and established cardiovascular disease but without diabetes"
+    },
+    {
+      "sub_question": "What are the recent reported long-term safety outcomes of GLP-1 weight-loss drugs, including effects on cardiovascular health, pancreatitis, thyroid, kidney, and bone health?",
+      "claim": "In the SUSTAIN-6 trial, semaglutide was associated with significantly more retinopathy complications (HR 1.76) while new or worsening nephropathy was less common.",
+      "url": "https://www.weightlossrankings.org/research/lists/top-glp1-long-term-safety-studies",
+      "snippet": "retinopathy complications were significantly more common on semaglutide (HR 1.76, 95% CI 1.11 to 2.78; P=0.02), while new or worsening nephropathy was less common."
+    },
+    {
+      "sub_question": "What are the recent criticisms, documented side effects, failures, and limitations of GLP-1 weight-loss drugs, including muscle loss, gastrointestinal adverse events, discontinuation rates, and cases where expected benefits did not materialize?",
+      "claim": "Among Americans over 65 with diabetes, about 60% discontinued semaglutide within a year, according to studies cited in the article.",
+      "url": "https://www.facebook.com/groups/512757932950177/posts/1941015090124447",
+      "snippet": "among Americans over 65 with diabetes, about 60% discontinued semaglutide within a year."
+    },
+    {
+      "sub_question": "What are the recent criticisms, documented side effects, failures, and limitations of GLP-1 weight-loss drugs, including muscle loss, gastrointestinal adverse events, discontinuation rates, and cases where expected benefits did not materialize?",
+      "claim": "In TRIUMPH-4, about 18% of patients on the 12 mg retatrutide dose discontinued due to adverse events, versus 4% of placebo patients.",
+      "url": "https://www.peptidedeck.com/blog/glp1-side-effects",
+      "snippet": "~18% of patients on the 12 mg dose discontinued due to adverse events, versus 4% of placebo patients."
+    },
+    {
+      "sub_question": "What are the recent criticisms, documented side effects, failures, and limitations of GLP-1 weight-loss drugs, including muscle loss, gastrointestinal adverse events, discontinuation rates, and cases where expected benefits did not materialize?",
+      "claim": "In the SELECT trial, 10.0% of patients on semaglutide discontinued due to GI symptoms versus 2.0% on placebo, with most occurring during the first 20 weeks of dose escalation.",
+      "url": "https://wellness.goalbmi.com/glp-1-side-effects-statistics-2026",
+      "snippet": "It reported 10.0% discontinuation for GI symptoms in the semaglutide arm versus 2.0% on placebo \u2014 with the great majority occurring during the first 20 weeks of dose escalation."
+    },
+    {
+      "sub_question": "What are the recent criticisms, documented side effects, failures, and limitations of GLP-1 weight-loss drugs, including muscle loss, gastrointestinal adverse events, discontinuation rates, and cases where expected benefits did not materialize?",
+      "claim": "Among people who stopped GLP-1 drugs, 47.6% cited financial reasons and 28.2% cited side effects (Gasoyan et al., Obesity, 2025).",
+      "url": "https://peptidesexplorer.com/blog/glp-1-side-effects-statistics",
+      "snippet": "Among people who quit, 47.6% cited financial reasons and 28.2% cited side effects (Gasoyan et al., Obesity, 2025)."
+    },
+    {
+      "sub_question": "What do recent studies report about the cost, access, and adherence limitations of long-term GLP-1 drug use for obesity treatment?",
+      "claim": "In a real-world obesity cohort without diabetes, roughly one-third of patients remain on GLP-1 therapy at 1 year, according to the ObesityWeek 2026 coverage.",
+      "url": "https://www.ajmc.com/view/obesityweek-2026-studies-map-glp-1-access-gaps-obesity-s-costs",
+      "snippet": "in real-world obesity cohorts without diabetes, roughly one-third of patients remain on GLP-1 therapy at 1 year."
+    },
+    {
+      "sub_question": "What do recent studies report about the cost, access, and adherence limitations of long-term GLP-1 drug use for obesity treatment?",
+      "claim": "In one cohort, patients who stayed persistent for at least 12 months had the lowest mean total medical costs of four cohorts, a $1422 to $2400 reduction compared with discontinuation cohorts after adjustment.",
+      "url": "https://www.ajmc.com/view/obesityweek-2026-studies-map-glp-1-access-gaps-obesity-s-costs",
+      "snippet": "the persistent group had the lowest mean total medical costs of the 4 cohorts, which corresponded to a $1422 to $2400 reduction in mean costs compared with the discontinuation cohorts."
+    },
+    {
+      "sub_question": "What do recent studies report about the cost, access, and adherence limitations of long-term GLP-1 drug use for obesity treatment?",
+      "claim": "Higher out-of-pocket costs (\u2265$150) were associated with greater discontinuation of GLP-1 therapy versus low-cost exposure, making affordability a key modifiable determinant of persistence.",
+      "url": "https://www.ajmc.com/view/gaps-in-persistence-coverage-limit-glp-1-impact-in-obesity",
+      "snippet": "Higher out-of-pocket costs (\u2265$150) were associated with greater discontinuation versus low-cost exposure, reinforcing affordability as a key modifiable determinant of persistence."
+    },
+    {
+      "sub_question": "What do recent studies show about the long-term effects of GLP-1 drugs on mental health, including suicidality, eating disorders, and psychiatric side effects?",
+      "claim": "FDA's January 2026 review of 91 trials (107,910 participants) found no increased risk of depression, anxiety or suicidal behavior with the assessed GLP-1 drugs, and asked to remove suicidality warnings from Saxenda, Wegovy and Zepbound labels.",
+      "url": "https://www.glp3.wiki/articles/glp-1-mental-health",
+      "snippet": "FDA's January 2026 review of 91 trials (107,910 participants) found no increased risk of depression, anxiety or suicidal behavior with assessed GLP-1 drugs and asked to remove suicidality warnings from Saxenda, Wegovy and Zepbound labels."
+    },
+    {
+      "sub_question": "What do recent studies show about the long-term effects of GLP-1 drugs on mental health, including suicidality, eating disorders, and psychiatric side effects?",
+      "claim": "The FDA concluded that the totality of its studies does not support a causal relationship between GLP-1 drugs and suicidal ideation or behavior, anxiety, depression, irritability, or psychosis.",
+      "url": "https://www.birminghampsych.com/blogglp-1-medications-mental-health",
+      "snippet": "The FDA concluded that it \"did not find an increased risk\" for suicidal ideation or behavior, or for anxiety, depression, irritability, or psychosis, and that \"the totality of these studies does not support a causal relationship.\""
+    },
+    {
+      "sub_question": "What do recent studies show about the long-term effects of GLP-1 drugs on mental health, including suicidality, eating disorders, and psychiatric side effects?",
+      "claim": "A retrospective cohort study of 240,618 people with overweight or obesity found semaglutide associated with a lower rate of first-time and recurring suicidal ideation compared with other anti-obesity and antidiabetic medications, replicated in a population of over 1.5 million people with type 2 diabetes.",
+      "url": "https://www.simplypsychology.com/articles/glp1-mental-health-evidence",
+      "snippet": "A retrospective cohort study of 240,618 people with overweight or obesity, replicated in a second population of over 1.5 million people with type 2 diabetes, found semaglutide associated with a lower rate of first-time and recurring suicidal ideation compared with other anti-obesity and antidiabetic medications."
+    },
+    {
+      "sub_question": "GLP-1 drug effects on muscle mass and bone density in long-term use",
+      "claim": "In the SURMOUNT-1 DXA substudy, tirzepatide reduced total lean mass by 10.9% over 72 weeks.",
+      "url": "https://www.jeremyburnhammd.com/glp-1s-and-bone-health-what-the-evidence-says-about-semaglutide-bone-density-and-muscle-loss",
+      "snippet": "the SURMOUNT-1 DXA substudy by Look et al. (Diabetes, Obesity and Metabolism, 2025) showed that tirzepatide reduced total lean mass by 10.9% over 72 weeks"
+    },
+    {
+      "sub_question": "GLP-1 drug effects on muscle mass and bone density in long-term use",
+      "claim": "A 2026 systematic review and meta-analysis pooling 60 articles and more than a million people found no effect on bone mineral density at any site or on fractures when the most adjusted effect size was used.",
+      "url": "https://knurle.com/blog/glp-1-medications-and-bone-density-loss",
+      "snippet": "A 2026 systematic review and meta-analysis pooled 60 articles and more than a million people and found no effect on bone mineral density at any site or on fractures when the models used the most adjusted effect size"
+    },
+    {
+      "sub_question": "GLP-1 drug effects on muscle mass and bone density in long-term use",
+      "claim": "The same 2026 review found a consistent drop in lean body mass and fat-free mass, mainly with liraglutide and semaglutide, though the certainty was low and the change was largely tied to weight loss.",
+      "url": "https://knurle.com/blog/glp-1-medications-and-bone-density-loss",
+      "snippet": "The same review did find a consistent drop in lean body mass and fat-free mass, mainly with liraglutide and semaglutide, though the certainty was low and the change was largely tied to weight loss"
+    },
+    {
+      "sub_question": "Long-term cardiovascular and mortality outcomes of tirzepatide or GLP-1 drugs beyond SELECT trial",
+      "claim": "In a meta-analysis of eight studies (one randomized, seven observational) comparing tirzepatide with GLP-1 receptor agonists, tirzepatide was not associated with a statistically significant reduction in MACE (HR 0.85, 95% CI 0.70\u20131.04), with substantial heterogeneity.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13449074",
+      "snippet": "Tirzepatide was not associated with a statistically significant reduction in major adverse cardiovascular events (MACE) compared with GLP\u20101 receptor agonists (HR 0.85, 95% CI 0.70\u20131.04; I 2 = 90.4%). Substantial heterogeneity was observed."
+    },
+    {
+      "sub_question": "Long-term cardiovascular and mortality outcomes of tirzepatide or GLP-1 drugs beyond SELECT trial",
+      "claim": "In the SURPASS-CVOT trial comparing tirzepatide with dulaglutide, all-cause mortality was 8.6% with tirzepatide versus 10.2% with dulaglutide (HR 0.84, 95% CI 0.75\u20130.94).",
+      "url": "https://consultqd.clevelandclinic.org/dual-agonist-incretin-therapy-outshines-glp-1-agonist",
+      "snippet": "All-cause mortality | 8.6% | 10.2% | 0.84 (0.75-0.94)"
+    },
+    {
+      "sub_question": "Long-term cardiovascular and mortality outcomes of tirzepatide or GLP-1 drugs beyond SELECT trial",
+      "claim": "The authors state that tirzepatide preserved at least the full cardioprotective effect of a benchmark GLP-1 RA, with no signal of increased cardiovascular risk.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12824524",
+      "snippet": "Thus, tirzepatide preserved at least the full cardioprotective effect of a benchmark GLP\u20101 RA, with no signal of increased cardiovascular risk."
+    },
+    {
+      "sub_question": "GLP-1 drug effects on eating disorders and psychiatric outcomes in adolescents or people with a history of eating disorders",
+      "claim": "No GLP-1 medication is approved to treat any eating disorder, and researchers are studying them for binge eating disorder, with early results described as mixed.",
+      "url": "https://emilyprogram.com/conditions-we-treat/glp-1-medications-and-eating-disorders",
+      "snippet": "No GLP-1 medication is approved to treat any eating disorder. Researchers are studying them for binge eating disorder, and early results are mixed."
+    },
+    {
+      "sub_question": "Long-term effects of GLP-1 drugs on thyroid cancer risk and kidney outcomes beyond SELECT or SUSTAIN-6",
+      "claim": "Across 9 studies with follow-up ranging from 1.8 to 8 years, GLP-1RA use was not associated with a statistically significant increase in thyroid cancer risk.",
+      "url": "https://endo2026.endocrine.org/ajaxcalls/PresentationInfo.asp?PresentationID=1845150",
+      "snippet": "Across 9 studies with follow-up ranging from 1.8 to 8 years, GLP-1RA use was not associated with a statistically significant increase in thyroid cancer risk."
+    }
+  ],
+  "sources": {
+    "https://americantelehealthreview.com/clinical/glp1-rebound-weight-regain.html": "Weight Regain After Stopping Semaglutide or Tirzepatide: STEP-1 Extension and STEP-4 Data (2026)",
+    "https://glponeeditorial.com/clinical/glp1-rebound-weight-regain.html": "Weight Regain After Stopping Semaglutide or Tirzepatide: STEP-1 Extension and STEP-4 Data (2026)",
+    "https://www.glp1clinics.org/blog/glp1-long-term-side-effects": "Long-Term Side Effects of GLP-1 Medications: What We Know (2026) | GLP1 Clinics",
+    "https://www.weightlossrankings.org/research/lists/top-glp1-long-term-safety-studies": "Top 10 PubMed Studies on GLP-1 Long-Term Safety (2026)",
+    "https://www.facebook.com/groups/512757932950177/posts/1941015090124447": "Critical Health and Pandemic News | 'Older Americans discontinue GLP-1 weight-loss drugs at alarming rates\u2014nearly half within a year\u2014despite significant health benefits, citing cost,... | Facebook",
+    "https://www.peptidedeck.com/blog/glp1-side-effects": "GLP-1 Side Effects Compared: Retatrutide vs Tirzepatide vs Semaglutide (2026)",
+    "https://wellness.goalbmi.com/glp-1-side-effects-statistics-2026": "GLP-1 Side Effects Statistics 2026 | Nausea, Muscle Loss & Discontinuation Data - GoalBMI Wellness",
+    "https://peptidesexplorer.com/blog/glp-1-side-effects-statistics": "GLP-1 Side Effects Statistics (2026) | PeptidesExplorer",
+    "https://www.ajmc.com/view/obesityweek-2026-studies-map-glp-1-access-gaps-obesity-s-costs": "ObesityWeek 2026: Studies Map GLP-1 Access Gaps, Obesity's Costs | AJMC",
+    "https://www.ajmc.com/view/gaps-in-persistence-coverage-limit-glp-1-impact-in-obesity": "Gaps in Persistence, Coverage Limit GLP-1 Impact in Obesity | AJMC",
+    "https://www.glp3.wiki/articles/glp-1-mental-health": "GLP-1 drugs and mental health: FDA review and trial data | GLP-3 Wiki",
+    "https://www.birminghampsych.com/blogglp-1-medications-mental-health": "GLP-1 Medications and Mental Health: What the Latest Research Actually Shows | Birmingham Psychiatry & Behavioral Health",
+    "https://www.simplypsychology.com/articles/glp1-mental-health-evidence": "GLP-1 Drugs and Mental Health: What the Evidence Actually Shows (2026) | Simply Psychology",
+    "https://www.jeremyburnhammd.com/glp-1s-and-bone-health-what-the-evidence-says-about-semaglutide-bone-density-and-muscle-loss": "GLP-1s and Bone Health: What the Evidence Says About Semaglutide, Bone Density, and Muscle Loss | Jeremy Burnham, MD",
+    "https://knurle.com/blog/glp-1-medications-and-bone-density-loss": "GLP-1 medications and bone density loss \u2014 Knurle",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12824524": "Tirzepatide and Cardiovascular Outcomes: A Narrative Review of Mechanisms, Efficacy and Implications for Heart Failure Management",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13449074": "Cardiovascular Outcomes With Tirzepatide Versus GLP\u20101 Receptor Agonists in Overweight or Obesity: A Systematic Review and Meta\u2010Analysis",
+    "https://consultqd.clevelandclinic.org/dual-agonist-incretin-therapy-outshines-glp-1-agonist": "Cardiorenal Outcomes With GLP-1 vs. GLP-1/GIP Agonists",
+    "https://emilyprogram.com/conditions-we-treat/glp-1-medications-and-eating-disorders": "GLP-1s and Eating Disorders: Ozempic, Wegovy, and Mounjaro",
+    "https://endo2026.endocrine.org/ajaxcalls/PresentationInfo.asp?PresentationID=1845150": "ENDO 2026"
+  },
+  "verdict": "fail",
+  "errors": [
+    "Not supported by its source (The snippet supports the 18% vs 4% discontinuation figures, but the sentence adds \"in a separate trial,\" which the snippet does not state.) In: \"In a separate trial, about 18% of patients on the 12 mg dose discontinued due to adverse events, versus 4% of placebo patients [6].\""
+  ],
+  "metrics": {
+    "citation_coverage": 0.71,
+    "support_rate": 0.6,
+    "sampled": 5,
+    "repaired_checked": 2,
+    "repaired_support_rate": 0.5
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 2,
+  "id": "q09",
+  "query": "What is known about the long-term effects and limitations of GLP-1 drugs for weight loss?",
+  "run_at": "2026-12-16 19:44",
+  "llm_cost_usd": 0.05674
+}

@@ -1,0 +1,64 @@
+{
+  "query": "How are mid-size banks using AI agents in fraud operations, and what are the main risks and limitations?",
+  "report": "# Research Report: AI Agents in Bank Fraud Operations\n\n## Summary\n\nBanks are adopting AI agents in fraud operations mainly to investigate alerts, not to make final decisions. The agents gather transaction histories, device signals, and cross-system activity, then prepare case narratives for human analysts. The motivation is that banks already have plenty of alerts, but reviews are slow and lack context. The same sources also warn that AI agents create new fraud vectors and that current controls and governance may not handle them. The search results are mostly vendor and industry blog posts. They say little about mid-size banks specifically, and they include no independent deployment data or outcome metrics.\n\n## Key Findings\n\n**Current use cases**\n- AI agents sit between alert generation and final decision-making. They investigate alerts, connect risk signals, and prepare cases for escalation (Dextra Labs).\n- Agents are meant to assist, not replace, fraud analysts. They do not override compliance workflows or make final decisions without human oversight (Dextra Labs).\n- The core problem they target is the gap between detecting fraud and stopping it. Flagged transactions are often reviewed too late, and decisions are made without the full picture (Azilen via Medium).\n\n**Operational problem being addressed**\n- Alert volume is the main burden. Fraud teams spend hours on manual evidence gathering and documentation before each decision (Dextra Labs).\n- Dextra Labs cites McKinsey for the claim that more than 90% of transaction monitoring alerts in most banks are false positives. This is a secondary citation, and I could not verify it against the original McKinsey source.\n\n**Risks from adversarial AI agents**\n- Agentic fraud can generate hyper-realistic deepfakes, run contextualized phishing, adapt to failed attempts, and impersonate customers in ways that bypass static rules (ACI Worldwide).\n- Agentic fraud exposes weaknesses in existing machine learning operating models, not just in rules. Many fraud teams already run advanced models but struggle to operationalize them (ACI Worldwide).\n\n**Risks from AI agents as actors**\n- A verified AI agent can still commit fraudulent actions. Banks need to know who authorized the agent, what it is permitted to do, and whether its actions are legitimate (Incognia).\n- Agent detection is incomplete. Some agents actively avoid detection, so transaction-level controls must work even when the bank cannot identify an AI agent (Incognia).\n\n**Limitations and gaps in the evidence**\n- Sources are predominantly vendor marketing content. Claims about ROI and effectiveness are unverified.\n- No sources address mid-size banks specifically. Findings may not transfer to institutions with smaller budgets, legacy systems, or thinner fraud teams.\n- No sources report measured outcomes such as false-positive reduction, loss prevention, or analyst productivity from live deployments.\n- Regulatory, model-risk, and explainability requirements are not covered in these results.\n\n## Sources\n\n1. Azilen Technologies (via Medium), \"How Can Banks Deploy and Maximize the ROI from Autonomous AI Agents in Fraud Operations?\" https://medium.com/azilen-technologies/how-can-banks-deploy-and-maximize-the-roi-from-autonomous-ai-agents-in-fraud-operations-10c47390f727\n2. ACI Worldwide, \"2026 Fraud trends banks must prepare for.\" https://www.aciworldwide.com/blog/2026-fraud-trends-banks-must-prepare-for\n3. Incognia, \"The AI Agent Is Verified. What Can Go Wrong?\" https://www.incognia.com/blog/the-ai-agent-is-verified.-what-can-go-wrong\n4. Dextra Labs, \"AI Agents for Fraud Detection in Banking: Full Guide [2026].\" https://dextralabs.com/blog/ai-agents-for-fraud-detection-banking\n5. Dextra Labs, \"AI Agents for Fraud Detection in Banking: Architecture, Use Cases and ROI.\" https://dextralabs.com?p=21120 (same title family as source 4; a separate URL with overlapping content)",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1245,
+      "output_tokens": 1574,
+      "total_tokens": 2819,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 8.4,
+  "search_results": [
+    {
+      "url": "https://medium.com/azilen-technologies/how-can-banks-deploy-and-maximize-the-roi-from-autonomous-ai-agents-in-fraud-operations-10c47390f727",
+      "title": "Medium",
+      "score": 0.6508002,
+      "content": "# How Can Banks Deploy and Maximize the ROI from Autonomous AI Agents in Fraud Operations?\nThe real issue is not the amount of data. Banks already have plenty of signals and alerts. The problem is speed (by the time someone reviews a flagged transaction, it is often too late) and context (decisions get made without the full picture). That gap between spotting fraud and actually stopping it is where banks keep losing. [...] \n## The Current State of Fraud Operations in Banking\nThe scale mismatch is staggering. A mid-sized bank generating 10 million daily transactions may flag 50,000 for review. With a team of 200 analysts, each reviewing 20 cases per hour, the math simply doesn\u2019t close. The result: prioritization by volume rather than risk, rising false positives that erode customer experience, and genuine fraud slipping through the cracks.\n\nPress enter or click to view image in full size",
+      "raw_content": null,
+      "id": "585520-00"
+    },
+    {
+      "url": "https://www.aciworldwide.com/blog/2026-fraud-trends-banks-must-prepare-for",
+      "title": "2026 Fraud trends banks must prepare for",
+      "score": 0.6091173,
+      "content": "# Agentic AI takes fraud automation to an unprecedented scale\nThese AI agents generate hyper-realistic deepfakes, conduct contextualized phishing, adapt their behavior based on failed attempts, and impersonate customers in ways that bypass static rules-based systems. One emerging challenge banks are encountering is that agentic fraud does not just outpace rules; it also exposes weaknesses in existing machine learning operating models. [...] Many fraud teams already run advanced models but struggle with delayed feedback loops, inconsistent labeling, and governance processes that were designed for slower\u2011moving threats.\n\nIn an agentic environment, model drift can occur in days rather than months, and explainability requirements can become a bottleneck rather than a safeguard if tooling is not designed for rapid iteration. As a result, some banks are finding that simply \u201cadding more AI\u201d does not automatically improve outcomes. [...] The differentiator is the ability to operationalize AI at machine speed without sacrificing transparency, auditability, or regulatory confidence. Traditional fraud strategies, including thresholds, rules, and siloed risk engines, can no longer keep up. Traditional fraud controls assume that automation equals threat. But in an agentic world, this mindset becomes commercially dangerous. Agent\u2011driven activity happens in milliseconds, placing new performance pressures on banking fraud systems.",
+      "raw_content": null,
+      "id": "10f590-01"
+    },
+    {
+      "url": "https://www.incognia.com/blog/the-ai-agent-is-verified.-what-can-go-wrong",
+      "title": "The AI Agent Is Verified. What Can Go Wrong?",
+      "score": 0.5898345,
+      "content": "# The AI Agent Is Verified. What Can Go Wrong?\n## Key Takeaways\n- A verified agent can still commit a fraudulent action. Banks need to understand who authorized the agent, what it's allowed to do, and whether its actions are legitimate.\n- Agent detection won't catch everything. Some agents actively try to avoid detection, so transaction-level fraud controls need to work even when the bank can't identify an AI agent. [...] \n## A verified AI agent can still commit fraud\nThese are questions banks need to consider even after an agent has been successfully verified.\n\n## Detecting AI agents is going to be an ongoing challenge\n\nBefore banks can verify an agent, they need to identify that an AI agent is accessing their systems in the first place.\n\nSome agents make that easier by identifying themselves through mechanisms such as Web Bot Auth, which allows them to sign requests cryptographically.\n\nOthers do the opposite. [...] This creates a challenge for financial institutions deciding whether to build or buy agent-detection technology.\n\nBuilding an initial detection capability may be manageable. Maintaining it as agents change and new ones emerge is much harder.\n\nAnd this leads to an important consideration for fraud teams: What happens when an AI agent goes undetected?\n\nIf your fraud controls depend on identifying the agent before assessing its activity, some transactions may not receive the scrutiny they need.",
+      "raw_content": null,
+      "id": "a856c7-02"
+    },
+    {
+      "url": "https://dextralabs.com/blog/ai-agents-for-fraud-detection-banking",
+      "title": "AI Agents for Fraud Detection in Banking: Full Guide [2026]",
+      "score": 0.5266167,
+      "content": "Most banks no longer have a fraud detection problem, but they\u2019re struggling to handle the overwhelming number of alerts generated every day.\n\nFraud teams still spend hours pulling transaction histories, reviewing device signals, cross-referencing customer activity across systems and documenting case narratives before a decision is made. According to McKinsey & Company, more than 90% of transaction monitoring alerts in most banks are false positives, creating a significant operational burden. [...] \n# What AI Agents Actually Do in Fraud Operations (And What They Don\u2019t)\nAI agents are more effective than standalone rules or ML models because they not only detect risk signals but also investigate, connect context across systems and prepare actionable case insights for analysts. However, they still assist fraud operations, rather than replace fraud analysts or risk teams. Fraud decisions carry regulatory, financial and customer consequences that still require human judgment and oversight. [...] \n## Why Fraud Investigation Is an Infrastructure Problem \u2013 Not Just a Model Problem\nInvestigation workflows often require teams to move across disconnected systems, including transaction monitoring platforms, device intelligence tools, customer databases, sanctions feeds, SAR systems and internal case management workflows. This fragmented process slows investigations, increases analyst workload and makes false positive reduction difficult at scale.",
+      "raw_content": null,
+      "id": "e2545d-03"
+    },
+    {
+      "url": "https://dextralabs.com?p=21120",
+      "title": "AI Agents for Fraud Detection in Banking: Full Guide [2026]",
+      "score": 0.51825666,
+      "content": "# AI Agents for Fraud Detection in Banking: Architecture, Use Cases and ROI\n## What AI Agents Actually Do in Fraud Operations (And What They Don\u2019t)\nAI agents for fraud detection operate between alert generation and final decision-making. They investigate alerts by gathering evidence, connecting risk signals and preparing case context before escalation. What they do not do is replace fraud analysts, override compliance workflows, or independently make final decisions without human oversight. [...] Fraud analysts still spend hours reviewing transaction histories, checking device intelligence signals, cross-referencing customer activity across systems and documenting investigation findings. In many institutions, false positives consume a major share of investigation capacity, even though most reviewed alerts never become confirmed fraud cases. [...] According to the 2025 transaction monitoring report from EY, traditional rule-based monitoring frameworks rely on fixed thresholds and conditions, making it difficult for them to adapt to constantly evolving financial crime strategies. As banks respond by adding more rules, alert volumes continue to grow while investigation teams remain overloaded.\n\nThis is where agentic AI-based fraud detection in banking steps in that evolves beyond trad",
+      "raw_content": null,
+      "id": "ea3009-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q01",
+  "run_at": "2026-12-16 19:35",
+  "llm_cost_usd": 0.00091
+}

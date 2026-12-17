@@ -1,0 +1,125 @@
+{
+  "report": "# AI Scribes and Clinician Documentation Time: Evidence and Concerns\n\n## Summary\n\nThe evidence points to modest documentation time savings from AI scribes, and the results vary widely. One review cites a figure as low as 34 seconds per note, while other studies report reductions of 10\u201328% [1][3]. Reports of errors, privacy and consent gaps, and legal liability have accompanied adoption [2][4][5][6]. Several sources here are secondary or vendor-linked, so the findings below carry different levels of confidence.\n\n## What the evidence shows on time savings\n\nA summary of the research says AI scribes modestly cut documentation time. It puts the reduction at about 10% in the largest study and 10\u201328% across four major studies [3]. The same source says scribes do not reliably reduce after-hours work or burnout [3].\n\nA 2026 multisite study of 8,581 clinicians across five academic health systems found that adoption was associated with 13.4 fewer minutes of total EHR time per eight scheduled patient hours [7]. The same study found 16 fewer minutes of documentation time per eight scheduled patient hours [7]. The study is described as an association, not a controlled trial result [7].\n\nAnother report found that one study saved only 34 seconds per note, with significant individual variability [1]. That is a much smaller effect than the multisite figures, though the sources use different units and the studies are not directly comparable [1][7].\n\n## Frequency of use matters\n\nSavings seem to depend on how often clinicians use the tool. Clinicians who used scribes in half or more of visits saved 21.3 minutes of total record time and 27.3 minutes of documentation time [8]. Only about 32% of adopters reached that level of use [8]. This suggests that average benefits may understate what heavy users get, and overstate what a typical adopter gets [8].\n\n## Productivity and revenue signals\n\nA 2026 JAMA Network Open study found a 5.8% increase in weekly relative value units among physicians with access to an ambient scribe [7]. It also found a 2.8% increase in weekly encounters, without an increase in claim denials [7]. A separate analysis put marginal revenue from additional visits at an average of USD 167.37 per clinician per month [8]. These findings suggest some of the time saved may be converted into more patient volume, not less workload [7][8]. The sources do not say whether clinicians preferred this outcome.\n\n## Concerns raised\n\n### Accuracy and patient safety\n\nIn a 2026 UC Davis pilot, physicians evaluated 356 AI-generated notes, and 94.7% were free from significant errors [2]. Among the errors that did occur, accidental omissions were most common (18%), followed by hallucinations (11.5%) and accidental inclusions (9.3%) [2]. About 5.3% of notes (19 of 356) contained errors rated as posing serious or imminent risk if left uncorrected [2].\n\nForbes' review of AI scribe research reports that across platforms, 71% to 83% of all errors involve missing information [1]. It also reports that 45% of those omissions carry moderate clinical significance [1]. Because this comes from a journalistic review and not a primary study, its figures should be treated cautiously [1].\n\nA vendor-authored source (Affine) lists four main problem categories. These are technical inaccuracies including transcription errors and hallucinations, privacy and security vulnerabilities, an inability to capture non-verbal cues and clinical context, and medicolegal liability [6]. Because this is a single vendor's view, it is weaker evidence than the studies above [6].\n\n### Privacy, consent and regulation\n\nAustralian health officials warned in 2026 that doctors' rapidly growing use of AI scribes may be outpacing privacy, consent and medical-device safeguards [4]. The warning followed Guardian Australia's acquisition of federal briefing documents [4]. The documents raised concerns about opaque vendors, offshore data handling and inconsistent patient consent [4].\n\nIn the United States, two pending California lawsuits allege that ambient AI scribes recorded patient exam-room conversations without adequate consent [5]. The cases are against Sutter Health and MemorialCare in federal court, and against Sharp HealthCare in San Diego Superior Court [5]. They invoke California's Confidentiality of Medical Information Act, its two-party consent wiretapping law, and the federal Wiretap Act [5]. These are allegations, and the sources do not report any outcomes [5].\n\n### Liability\n\nPhysicians remain ultimately responsible for the accuracy of all medical records, which creates medicolegal liability [6]. The UC Davis pilot found that some AI-generated notes contained errors rated as posing serious or imminent risk if left uncorrected [2]. Correcting such errors may offset some of the time savings, though the sources do not quantify this [2][3].\n\n## What we don't know\n\n- How much clinician review and correction time offsets the reported savings is not quantified in these sources [2][3].\n- The 34-seconds-per-note finding is reported without detail on setting or method, so it is unclear how it relates to the larger multisite figures [1][7].\n- The multisite findings are described as associations, so the sources do not establish that scribes caused the time reductions [7].\n- Whether the Forbes error percentages come from studies of comparable design is not stated [1].\n- Whether the UC Davis pilot's error rates generalize to other platforms or settings is unknown [2].\n- The outcomes of the California lawsuits and any resulting regulatory changes are not reported [5].\n- The sources do not say whether the Australian safeguard concerns have led to any policy response [4].\n- Whether time savings translate into lower burnout is uncertain, since one summary says scribes do not reliably reduce it [3].\n\n> **Verification: 1 issue(s) remain.**\n> - Not supported by its source (Snippets report error rates and time savings separately, but nothing says correcting errors may offset time savings; the claim that the sources do not quantify this is an inference not stated in the snippets, so the sentence's core claim is unsupported.) In: \"Correcting such errors may offset some of the time savings, though the sources do not quantify this [2][3].\"\n\n## Sources\n\n1. AI Scribe Technology: Benefits, Limitations & Best Uses (2026) - <https://medicalscribe.us/ai-scribe-technology>\n2. AI Scribe for Nurses: Benefits, Use Cases, Limitations - <https://www.hostalky.com/resources-hub/ai-in-healthcare/ai-scribe-for-nurses-benefits-use-cases-limitations>\n3. AI Scribe vs Manual Documentation: What Studies Show - <https://www.hostalky.com/resources-hub/ai-in-healthcare/ai-scribe-vs-manual-test>\n4. Australia Warns AI Medical Scribes Raise Privacy, Consent, and Safety Gaps | Windows Forum - <https://windowsforum.com/threads/australia-warns-ai-medical-scribes-raise-privacy-consent-and-safety-gaps.434770/post-996484>\n5. Using AI Scribes? What Patient Consent Requires - <https://reliccare.com/long-term-care/ai-scribe-consent-requirements>\n6. The Critical Limitations of AI Scribes Physicians Must Know | AFFiNE - <https://affine.pro/blog/limitations-of-ai-scribes>\n7. Ambient AI in Healthcare Is Scaling. Now Comes the ROI Test - The Healthcare Digest - <https://www.thehealthcaredigest.com/ambient-ai-in-healthcare-roi>\n8. Ambient AI Scribes Outlook 2026\u20132033 | Meticulous Next - <https://www.meticulousresearch.com/meticulous-next/ambient-ai-scribes-outlook-2026-2033>",
+  "seconds": 34.8,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 30094,
+      "output_tokens": 5811,
+      "total_tokens": 35905
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 352
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 5089,
+      "output_tokens": 2392,
+      "total_tokens": 7481
+    }
+  },
+  "searches": 5,
+  "findings": [
+    {
+      "sub_question": "Criticisms, failures, limitations, or counter-evidence on AI scribes, including documentation errors, hallucinations, omissions, lack of time savings, or cases where time savings did not materialize",
+      "claim": "Across AI scribe platforms, 71% to 83% of AI scribe errors involve missing information, and 45% of those omissions carry moderate clinical significance, according to Forbes' review of AI scribe research.",
+      "url": "https://medicalscribe.us/ai-scribe-technology",
+      "snippet": "Across platforms, 71% to 83% of all AI scribe errors involve missing information, and 45% of those omissions carry moderate clinical significance, according to Forbes\u2019 review of AI scribe research."
+    },
+    {
+      "sub_question": "Criticisms, failures, limitations, or counter-evidence on AI scribes, including documentation errors, hallucinations, omissions, lack of time savings, or cases where time savings did not materialize",
+      "claim": "One study found AI scribes saved only 34 seconds per note, with significant individual variability.",
+      "url": "https://medicalscribe.us/ai-scribe-technology",
+      "snippet": "One study found AI scribes saved only 34 seconds per note, with significant individual variability."
+    },
+    {
+      "sub_question": "Criticisms, failures, limitations, or counter-evidence on AI scribes, including documentation errors, hallucinations, omissions, lack of time savings, or cases where time savings did not materialize",
+      "claim": "In a 2026 UC Davis pilot, physicians evaluated 356 AI-generated notes, and 5.3% of notes (19 of 356) contained errors rated as posing serious or imminent risk if left uncorrected.",
+      "url": "https://www.hostalky.com/resources-hub/ai-in-healthcare/ai-scribe-for-nurses-benefits-use-cases-limitations",
+      "snippet": "in a 2026 UC Davis pilot, physicians evaluated 356 AI-generated notes, and 94.7% were free from significant errors. Among the errors that did occur, accidental omissions were most common (18%), followed by hallucinations (11.5%) and accidental inclusions (9.3%). About 5.3% of notes (19 of 356) contained errors rated as posing serious or imminent risk if left uncorrected."
+    },
+    {
+      "sub_question": "Criticisms, failures, limitations, or counter-evidence on AI scribes, including documentation errors, hallucinations, omissions, lack of time savings, or cases where time savings did not materialize",
+      "claim": "AI scribes modestly cut documentation time, about 10% in the largest study and 10\u201328% across four major studies, but don't reliably reduce after-hours work or burnout.",
+      "url": "https://www.hostalky.com/resources-hub/ai-in-healthcare/ai-scribe-vs-manual-test",
+      "snippet": "AI scribes modestly cut documentation time, about 10% in the largest study and 10\u201328% across four major studies, but don't reliably reduce after-hours work or burnout."
+    },
+    {
+      "sub_question": "Recent concerns about AI scribes regarding patient privacy, consent, data security, and regulatory or liability issues",
+      "claim": "Australian health officials warned in 2026 that doctors' growing use of AI scribes may be outpacing privacy, consent, and medical-device safeguards, citing opaque vendors, offshore data handling, and inconsistent patient consent.",
+      "url": "https://windowsforum.com/threads/australia-warns-ai-medical-scribes-raise-privacy-consent-and-safety-gaps.434770/post-996484",
+      "snippet": "Australian health officials have warned in 2026 that doctors\u2019 rapidly growing use of AI scribes may be outpacing privacy, consent, and medical-device safeguards, after Guardian Australia obtained federal briefing documents raising concerns about opaque vendors, offshore data handling, and inconsistent patient consent."
+    },
+    {
+      "sub_question": "Recent concerns about AI scribes regarding patient privacy, consent, data security, and regulatory or liability issues",
+      "claim": "Two pending California lawsuits allege that ambient AI scribes recorded patient exam-room conversations without adequate consent, invoking the CMIA, CIPA, and the federal Wiretap Act.",
+      "url": "https://reliccare.com/long-term-care/ai-scribe-consent-requirements",
+      "snippet": "Two pending California lawsuits \u2014 against Sutter Health and MemorialCare in federal court, and against Sharp HealthCare in San Diego Superior Court \u2014 show exactly what happens when a facility doesn\u2019t have a real consent workflow: allegations that ambient AI scribes recorded patient exam-room conversations without adequate consent, triggering California\u2019s Confidentiality of Medical Information Act (CMIA), its two-party consent wiretapping law (CIPA), and the federal Wiretap Act."
+    },
+    {
+      "sub_question": "Recent concerns about AI scribes regarding patient privacy, consent, data security, and regulatory or liability issues",
+      "claim": "Affine reports that AI scribes pose serious privacy and security vulnerabilities for patient data and HIPAA compliance, and that physicians remain ultimately responsible for the accuracy of medical records, which creates medicolegal liability.",
+      "url": "https://affine.pro/blog/limitations-of-ai-scribes",
+      "snippet": "The core problems with AI scribes fall into four main categories: technical inaccuracies, including transcription errors and AI 'hallucinations'; serious privacy and security vulnerabilities concerning patient data and HIPAA compliance; a critical inability to capture non-verbal cues and clinical context; and substantial medicolegal liability, as physicians remain ultimately responsible for the accuracy of all medical records."
+    },
+    {
+      "sub_question": "Recent cost-effectiveness analyses and reported financial return on investment of ambient AI scribes for health systems",
+      "claim": "A 2026 multisite study of 8,581 clinicians across five academic health systems found AI scribe adoption was associated with 13.4 fewer minutes of total EHR time and 16 fewer minutes of documentation time per eight scheduled patient hours.",
+      "url": "https://www.thehealthcaredigest.com/ambient-ai-in-healthcare-roi",
+      "snippet": "A 2026 multisite study of 8,581 clinicians spanning five academic health systems found that AI scribe adoption was associated with 13.4 fewer minutes of total EHR time and 16 fewer minutes of documentation time per eight scheduled patient hours."
+    },
+    {
+      "sub_question": "Recent cost-effectiveness analyses and reported financial return on investment of ambient AI scribes for health systems",
+      "claim": "A 2026 JAMA Network Open study found a 5.8% increase in weekly relative value units and a 2.8% increase in weekly encounters among physicians with access to an ambient scribe, without an increase in claim denials.",
+      "url": "https://www.thehealthcaredigest.com/ambient-ai-in-healthcare-roi",
+      "snippet": "A 2026 JAMA Network Open study found a 5.8% increase in weekly relative value units and a 2.8% increase in weekly encounters among physicians with access to an ambient scribe, without an increase in claim denials."
+    },
+    {
+      "sub_question": "Recent cost-effectiveness analyses and reported financial return on investment of ambient AI scribes for health systems",
+      "claim": "Clinicians who used scribes in half or more of visits saved 21.3 minutes of total record time and 27.3 minutes of documentation time, yet only about 32% of adopters reached that level, and marginal revenue from additional visits averaged USD 167.37 per clinician per month.",
+      "url": "https://www.meticulousresearch.com/meticulous-next/ambient-ai-scribes-outlook-2026-2033",
+      "snippet": "Clinicians who used scribes in half or more of visits saved 21.3 minutes of total record time and 27.3 minutes of documentation time, yet only about 32% of adopters reached that level, and marginal revenue from additional visits averaged USD 167.37 per clinician per month."
+    }
+  ],
+  "sources": {
+    "https://medicalscribe.us/ai-scribe-technology": "AI Scribe Technology: Benefits, Limitations & Best Uses (2026)",
+    "https://www.hostalky.com/resources-hub/ai-in-healthcare/ai-scribe-for-nurses-benefits-use-cases-limitations": "AI Scribe for Nurses: Benefits, Use Cases, Limitations",
+    "https://www.hostalky.com/resources-hub/ai-in-healthcare/ai-scribe-vs-manual-test": "AI Scribe vs Manual Documentation: What Studies Show",
+    "https://windowsforum.com/threads/australia-warns-ai-medical-scribes-raise-privacy-consent-and-safety-gaps.434770/post-996484": "Australia Warns AI Medical Scribes Raise Privacy, Consent, and Safety Gaps | Windows Forum",
+    "https://reliccare.com/long-term-care/ai-scribe-consent-requirements": "Using AI Scribes? What Patient Consent Requires",
+    "https://affine.pro/blog/limitations-of-ai-scribes": "The Critical Limitations of AI Scribes Physicians Must Know | AFFiNE",
+    "https://www.thehealthcaredigest.com/ambient-ai-in-healthcare-roi": "Ambient AI in Healthcare Is Scaling. Now Comes the ROI Test - The Healthcare Digest",
+    "https://www.meticulousresearch.com/meticulous-next/ambient-ai-scribes-outlook-2026-2033": "Ambient AI Scribes Outlook 2026\u20132033 | Meticulous Next"
+  },
+  "verdict": "fail",
+  "errors": [
+    "Not supported by its source (Snippets report error rates and time savings separately, but nothing says correcting errors may offset time savings; the claim that the sources do not quantify this is an inference not stated in the snippets, so the sentence's core claim is unsupported.) In: \"Correcting such errors may offset some of the time savings, though the sources do not quantify this [2][3].\""
+  ],
+  "metrics": {
+    "citation_coverage": 0.85,
+    "support_rate": 0.6,
+    "sampled": 5,
+    "repaired_checked": 3,
+    "repaired_support_rate": 0.67
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q06",
+  "query": "What does current evidence show about AI scribes reducing clinician documentation time, and what concerns have been raised?",
+  "run_at": "2026-12-16 19:41",
+  "llm_cost_usd": 0.04001
+}

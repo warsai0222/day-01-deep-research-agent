@@ -16,7 +16,8 @@ Status
 - [ ] Step 10 demo video (user records)
 - [x] Block E prep: evals/questions.json (15; q01/q06/q11 seen in development), cost tracking (src/deep_research/cost.py)
 - [x] After first q02 run: claim check per branch, sentence repair (editor.py, replaces rewrite), 1000-word trim. Flow: docs/updated-flow.pdf. q02 is now seen in development
-- [ ] Block E: run all 15; 20 judge labels done (2026-12-16); user does blind ratings, manual timing (q03/q08/q12)
+- [x] Block E machine metrics: all 15 run on both agents, evals/results/metrics.md (code frozen at 28ad13b)
+- [ ] Block E: user does manual timing (q03/q08/q12) then blind ratings in evals/ratings/; rerun evals/metrics.py
 - [ ] Blocks F-G: README, LinkedIn post
 
 Checks: `uv run pytest`; `uv run python evals/{planner,research,report}_check.py` (real API calls, saved to evals/results/).

@@ -1,0 +1,113 @@
+{
+  "report": "# Organizational Readiness for Post-Quantum Cryptography: A Research Brief\n\n## Summary\n\nThe evidence points to partial readiness. In one vendor survey, 44% of organizations have a PQC transition plan and 44% have a cryptographic inventory [1]. Post-quantum support is shipping but uneven, and most options remain opt-in and require explicit configuration [2]. Government deadlines are arriving [4][5][6], while cost and skills constraints may slow migration [7][8]. The evidence is thin and comes mostly from single sources, so it does not support a firm overall verdict.\n\n## Where organizations stand\n\nThe only direct readiness measure here is a DigiCert survey. It found that 44% of organizations have a PQC transition plan and 44% have created a cryptographic inventory [1]. This is one vendor's survey, and the snippet does not say how many organizations were surveyed, who they were, or how \"plan\" and \"inventory\" were defined. Readers should therefore be careful about generalizing from it.\n\n## Technology availability\n\nStandards are in place. NIST finalized ML-KEM (FIPS 203), ML-DSA (FIPS 204), and SLH-DSA (FIPS 205) in August 2024 [2].\n\nProduct support exists but is uneven. Windows Server 2025 AD CS, AWS KMS, Google Cloud KMS, OpenSSH 10.0, Android 17, and Sigstore now ship post-quantum or hybrid options. Most of these remain opt-in and require explicit configuration [2]. Organizations therefore cannot assume they are protected by default. Someone has to choose to enable and configure these options.\n\nImplementation quality is also a concern. One source reports that Dilithium (now ML-DSA) implementations shipped with timing side-channels that leaked information about private keys under specific CPU conditions [3]. The snippet does not say which implementations were affected or whether they have been fixed.\n\n## Regulatory and procurement pressure\n\nSeveral government timelines are converging on 2027 and 2028:\n\n- **OMB Memorandum M-26-15** (June 24, 2026), \"Execution of the Migration to Post-Quantum Cryptography,\" sets five migration phases and requires plans within 120 days [4].\n- **NSA:** The agency expects new national-security purchases to meet CNSA 2.0 starting January 1, 2027 [5].\n- **NIAP Policy Letter #33:** There will be no new evaluations for products below CNSA 1.0 from January 1, 2027, or below CNSA 2.0 from January 1, 2028 [6].\n\n## Cost and capacity constraints\n\nAnalyst estimates for tier-1 financial services PQC migration range from $5M to $50M over 18 to 36 months [7]. That is a wide range, and the snippet does not name the analysts or explain their method. It also covers only large financial institutions, so smaller organizations or other sectors may differ.\n\nPeople are another constraint. One study reports a global shortage of cryptography experts familiar with post-quantum algorithms. It says engineers, developers, and security staff need specialized training to implement and operate new crypto systems [8]. The same study warns that personnel constraints will extend migration timelines by years in many cases [8]. This is a warning from a single study, not a measured outcome.\n\n## Assessment\n\nOn the available evidence, readiness looks mixed:\n\n- **Positive signs:** Standards are final [2]. Multiple major platforms offer PQ or hybrid options [2]. In one survey, 44% of organizations report having a PQC transition plan and 44% report having a cryptographic inventory, though the evidence does not say whether these are the same organizations [1].\n- **Concerns:** The majority of surveyed organizations did not report having a plan or an inventory, since 44% means that more than half did not [1]. Support is mostly opt-in [2]. Implementation flaws have occurred [3]. Migration is costly and slow for large firms [7], and staff expertise is scarce [8].\n- **External pressure:** Deadlines starting January 1, 2027 raise the stakes for organizations that sell to or operate within national-security and federal environments [4][5][6].\n\n## What we don't know\n\n- How representative the DigiCert survey is, including its sample size, composition, and definitions [1].\n- Whether organizations with a plan also have an inventory, and how far along either is [1].\n- How many organizations have actually enabled the opt-in PQ or hybrid features in shipping products [2].\n- Whether the timing side-channel issues in ML-DSA implementations have been fixed, and how widespread they were [3].\n- Whether federal agencies met the 120-day planning requirement in M-26-15 [4].\n- How the cost estimates apply outside tier-1 financial services, and what they are based on [7].\n- How large the expertise shortage is, and how it varies by region or sector [8].\n\n> **Verification: 1 issue(s) remain.**\n> - Not supported by its source (The snippet supports both 44% figures (PQC transition plan and cryptographic inventory), but it does not state that the survey covered \"organizations\" in general or say anything about whether the same organizations overlap; the hedge about overlap is an inference, and the sentence's claim that the evidence \"does not say\" overlap is only implied, not shown, by the truncated snippet.) In: \"In one survey, 44% of organizations report having a PQC transition plan and 44% report having a cryptographic inventory, though the evidence does not say whether these are the same organizations [1].\"\n\n## Sources\n\n1. Post-Quantum Cryptography Statistics 2026 | CyberReviewed - <https://cyberreviewed.com/research/post-quantum-cryptography-statistics-2026>\n2. Internal Crypto Defaults and Post\u2011Quantum Adoption 2026 \u2014 Parallect AI Research - <https://parallect.ai/reports/internal-crypto-defaults-post-quantum-2026-35e371>\n3. Quantum Cryptography Failures 2026: Lessons from Deployments - <https://rasec.app/blog/quantum-cryptography-failures-2026-lessons>\n4. PQC Migration Deadlines: NIST IR 8547, CNSA 2.0, EU, UK | MLQ.ai - <https://mlq.ai/academy/post-quantum-cryptography/the-migration-deadlines-cnsa-2-0-nist-ir-8547-and-eu>\n5. Post-Quantum Cryptography: NIST 2035 vs NSA 2027 vs BSI - <https://shattered.io/post-quantum-cryptography-deadlines-nist-vs-nsa-vs-bsi-dec-10>\n6. Post-Quantum Compliance Deadlines 2026: US, EU, UK and More - <https://guptadeepak.com/post-quantum-compliance-deadlines-2026>\n7. PQC Migration Cost Benchmarks Enterprise 2026 | QSECDEF | Quantum Security Defence - <https://quantumsecuritydefence.com/insights/pqc-migration-cost-benchmarks-enterprise>\n8. Enterprise PQC Migration: New Study Predicts 5\u201315+ Year Timelines - <https://postquantum.com/security-pqc/enterprise-pqc-migration-study>",
+  "seconds": 32.9,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 27872,
+      "output_tokens": 5060,
+      "total_tokens": 32932
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 3987,
+      "output_tokens": 1945,
+      "total_tokens": 5932
+    }
+  },
+  "searches": 5,
+  "findings": [
+    {
+      "sub_question": "Recent surveys measuring organizational readiness for post-quantum cryptography migration, including percentage of organizations with PQC plans or inventories",
+      "claim": "In DigiCert's survey, 44% of organizations have a PQC transition plan and 44% have created a cryptographic inventory.",
+      "url": "https://cyberreviewed.com/research/post-quantum-cryptography-statistics-2026",
+      "snippet": "Have a PQC transition plan | 44% | [...] | Have created a cryptographic inventory | 44% |"
+    },
+    {
+      "sub_question": "Current adoption status of NIST-standardized post-quantum algorithms (ML-KEM, ML-DSA, SLH-DSA) in major browsers, cloud providers, and enterprise software",
+      "claim": "Post-quantum support is shipping but uneven, and most options remain opt-in and require explicit configuration.",
+      "url": "https://parallect.ai/reports/internal-crypto-defaults-post-quantum-2026-35e371",
+      "snippet": "Post-quantum support is shipping but uneven: NIST finalized ML-KEM (FIPS 203), ML-DSA (FIPS 204), and SLH-DSA (FIPS 205) in August 2024 \\[1, 2]; Windows Server 2025 AD CS, AWS KMS, Google Cloud KMS, OpenSSH 10.0, Android 17, and Sigstore now ship PQ or hybrid options, but most remain opt-in and require explicit configuration."
+    },
+    {
+      "sub_question": "Recent criticism, implementation failures, or limitations of post-quantum cryptography migration, including performance problems, side-channel vulnerabilities, or cryptographic agility challenges",
+      "claim": "Dilithium (now ML-DSA) implementations shipped with timing side-channels that leaked information about private keys under specific CPU conditions.",
+      "url": "https://rasec.app/blog/quantum-cryptography-failures-2026-lessons",
+      "snippet": "Dilithium (now ML-DSA) implementations shipped with timing side-channels that leaked information about private keys under specific CPU conditions."
+    },
+    {
+      "sub_question": "Government mandates and deadlines for post-quantum cryptography migration, such as US NSA CNSA 2.0, NIST IR 8547, and EU roadmap timelines, and how organizations are tracking compliance",
+      "claim": "OMB Memorandum M-26-15 (June 24, 2026) sets five migration phases and requires plans within 120 days.",
+      "url": "https://mlq.ai/academy/post-quantum-cryptography/the-migration-deadlines-cnsa-2-0-nist-ir-8547-and-eu",
+      "snippet": "June 24, 2026 | OMB Memorandum M-26-15, \"Execution of the Migration to Post-Quantum Cryptography\" | Five migration phases; plans due in 120 days"
+    },
+    {
+      "sub_question": "Government mandates and deadlines for post-quantum cryptography migration, such as US NSA CNSA 2.0, NIST IR 8547, and EU roadmap timelines, and how organizations are tracking compliance",
+      "claim": "The NSA expects new national-security purchases to meet CNSA 2.0 starting January 1, 2027.",
+      "url": "https://shattered.io/post-quantum-cryptography-deadlines-nist-vs-nsa-vs-bsi-dec-10",
+      "snippet": "The NSA expects new national-security purchases to meet CNSA 2.0 starting January 1, 2027."
+    },
+    {
+      "sub_question": "Government mandates and deadlines for post-quantum cryptography migration, such as US NSA CNSA 2.0, NIST IR 8547, and EU roadmap timelines, and how organizations are tracking compliance",
+      "claim": "NIAP Policy Letter #33 sets no new evaluations for products below CNSA 1.0 from January 1, 2027, and below CNSA 2.0 from January 1, 2028.",
+      "url": "https://guptadeepak.com/post-quantum-compliance-deadlines-2026",
+      "snippet": "No new evaluations for products below CNSA 1.0 from Jan 1, 2027, or below CNSA 2.0 from Jan 1, 2028"
+    },
+    {
+      "sub_question": "Recent expert estimates of the cost, time, and skills shortage involved in migrating enterprise systems to post-quantum cryptography",
+      "claim": "Analyst estimates for tier-1 financial services PQC migration range from $5M to $50M over 18 to 36 months.",
+      "url": "https://quantumsecuritydefence.com/insights/pqc-migration-cost-benchmarks-enterprise",
+      "snippet": "Analyst estimates for tier-1 financial services PQC migration range from $5M to $50M over 18 to 36 months."
+    },
+    {
+      "sub_question": "Recent expert estimates of the cost, time, and skills shortage involved in migrating enterprise systems to post-quantum cryptography",
+      "claim": "There is a global shortage of cryptography experts familiar with post-quantum algorithms, and the study warns that personnel constraints will extend migration timelines by years in many cases.",
+      "url": "https://postquantum.com/security-pqc/enterprise-pqc-migration-study",
+      "snippet": "There is a global shortage of cryptography experts familiar with post-quantum algorithms, and specialized training is required for engineers, developers, and security staff to properly implement and operate new crypto systems. The study warns that personnel constraints will extend migration timelines by years in many cases."
+    }
+  ],
+  "sources": {
+    "https://cyberreviewed.com/research/post-quantum-cryptography-statistics-2026": "Post-Quantum Cryptography Statistics 2026 | CyberReviewed",
+    "https://parallect.ai/reports/internal-crypto-defaults-post-quantum-2026-35e371": "Internal Crypto Defaults and Post\u2011Quantum Adoption 2026 \u2014 Parallect AI Research",
+    "https://rasec.app/blog/quantum-cryptography-failures-2026-lessons": "Quantum Cryptography Failures 2026: Lessons from Deployments",
+    "https://mlq.ai/academy/post-quantum-cryptography/the-migration-deadlines-cnsa-2-0-nist-ir-8547-and-eu": "PQC Migration Deadlines: NIST IR 8547, CNSA 2.0, EU, UK | MLQ.ai",
+    "https://shattered.io/post-quantum-cryptography-deadlines-nist-vs-nsa-vs-bsi-dec-10": "Post-Quantum Cryptography: NIST 2035 vs NSA 2027 vs BSI",
+    "https://guptadeepak.com/post-quantum-compliance-deadlines-2026": "Post-Quantum Compliance Deadlines 2026: US, EU, UK and More",
+    "https://quantumsecuritydefence.com/insights/pqc-migration-cost-benchmarks-enterprise": "PQC Migration Cost Benchmarks Enterprise 2026 | QSECDEF | Quantum Security Defence",
+    "https://postquantum.com/security-pqc/enterprise-pqc-migration-study": "Enterprise PQC Migration: New Study Predicts 5\u201315+ Year Timelines"
+  },
+  "verdict": "fail",
+  "errors": [
+    "Not supported by its source (The snippet supports both 44% figures (PQC transition plan and cryptographic inventory), but it does not state that the survey covered \"organizations\" in general or say anything about whether the same organizations overlap; the hedge about overlap is an inference, and the sentence's claim that the evidence \"does not say\" overlap is only implied, not shown, by the truncated snippet.) In: \"In one survey, 44% of organizations report having a PQC transition plan and 44% report having a cryptographic inventory, though the evidence does not say whether these are the same organizations [1].\""
+  ],
+  "metrics": {
+    "citation_coverage": 0.56,
+    "support_rate": 0.6,
+    "sampled": 5,
+    "repaired_checked": 2,
+    "repaired_support_rate": 0.5
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q14",
+  "query": "How ready are organizations for the move to post-quantum cryptography?",
+  "run_at": "2026-12-16 19:48",
+  "llm_cost_usd": 0.03274
+}

@@ -1,0 +1,64 @@
+{
+  "query": "How have real-time payment systems affected fraud, and how are institutions responding?",
+  "report": "# Real-Time Payments, Fraud, and Institutional Response\n\n## Summary\n\nReal-time payments (RTP) have compressed the window for fraud detection from days to seconds. Because settlement is final and fast, fraudsters can move stolen funds before traditional review processes act, and recovery is harder. Institutions are responding by shifting from after-the-fact, rules-based monitoring toward in-flight, risk-scoring systems that can intervene before a payment clears. Some banks are also limiting exposure by launching receive-only functionality first. The sources are mostly industry analysis and vendor content, and the excerpts are partial, so the quantitative claims below should be checked against the full originals.\n\n## Key Findings\n\n**How RTP has changed the fraud problem**\n- **Shrinking detection window:** Fiserv notes that ACH once allowed up to three days for transaction review. With next-day and real-time P2P services such as Zelle, detection and mitigation must happen in seconds.\n- **Faster laundering:** Finextra reports that fraudsters exploit instant payments because they reduce recovery time, increase pressure on victims, and let stolen funds be layered quickly across accounts, institutions, and jurisdictions.\n- **Operational mismatch:** Banks can move money in milliseconds, but fraud investigations, customer claims, mule-account reviews, and cross-bank information requests still take hours, days, or weeks. Finextra describes this gap as a central challenge for financial crime operations.\n- **Authorized push payment (APP) risk:** Fears around authorized sender fraud, particularly on Zelle, have drawn regulatory attention and are shaping how institutions roll out services.\n\n**How institutions are responding**\n- **Shift to real-time, proactive defense:** Payrillium reports that banks are moving away from rigid rules that flag issues after the fact toward dynamic systems that assess risk at the moment of payment. It also says patterns that once needed manual review can now be handled automatically.\n- **In-flight intervention:** Medium (Flagright) describes capabilities to decline an authorization, hold a transfer, or freeze a withdrawal before funds leave the ecosystem. Its example is a suspicious $10,000 wire that trips a rule and is held for review. This is a vendor-authored illustration rather than an empirical finding.\n- **Receive-only launches to limit exposure:** According to the 2025 Faster Payments Barometer (as cited by PYMNTS), 78% of surveyed organizations planned to start implementation with receive-only capabilities. Such launches reduce outbound fraud exposure while institutions build controls.\n- **Investment in fraud infrastructure:** Several sources frame the pressure as a catalyst for investment in advanced, proactive defenses rather than only a cost burden.\n- **Counterpoint on opting out:** PYMNTS argues that opting out of instant payments serves no one and that many fears have been disproven. The implication is that institutions should build controls rather than avoid RTP.\n\n## Gaps and Caveats\n- Excerpts are truncated, so the PYMNTS and Finextra statistics and claims may lack context.\n- Payrillium, Fiserv, and Flagright are commercial vendors with an interest in promoting fraud solutions.\n- The sources do not provide measured fraud loss figures before and after RTP adoption, so the overall impact on fraud rates remains unquantified here.\n- Regional regulatory details (e.g., specific APP reimbursement rules) are not covered in these excerpts.\n\n## Sources\n\n1. Payrillium, \"How real-time payments are forcing banks to rethink their fraud models.\" https://payrillium.com/how-real-time-payments-are-forcing-banks-to-rethink-their-fraud-models\n2. PYMNTS, \"Reality Check: Fact vs. Fiction in Real-Time Payments Fraud\" (citing the 2025 Faster Payments Barometer). https://www.pymnts.com/tracker_posts/reality-check-fact-vs-fiction-in-real-time-payments-fraud\n3. Flagright (via Medium), \"What Happens When Fraud Gets Caught in Real Time.\" https://medium.com@medium.com/@Flagright/what-happens-when-fraud-gets-caught-in-real-time-8cfa237f9135\n4. Fiserv, \"Fraud mitigation in an age of real-time payments.\" https://www.fiserv.com/en/insights/articles-and-blogs/fraud-mitigation-in-an-age-of-real-time-payments.html\n5. Finextra, \"Why Financial Crime Operations Are Breaking Under Real-Time Payments\" (Rajeew Vishvakarma). https://www.finextra.com/blogposting/31795/why-financial-crime-operations-are-breaking-under-real-time-payments",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1307,
+      "output_tokens": 1888,
+      "total_tokens": 3195,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 9.3,
+  "search_results": [
+    {
+      "url": "https://payrillium.com/how-real-time-payments-are-forcing-banks-to-rethink-their-fraud-models",
+      "title": "How real-time payments are forcing banks to rethink their fraud models. - Payrillium",
+      "score": 0.7627777,
+      "content": "# How real-time payments are forcing banks to rethink their fraud models.\nRather than viewing this as a setback, many banks see it as a catalyst for positive change. The pressure to act before a transaction clears is driving investment in advanced, proactive defenses. Institutions are moving away from rigid, rules-based alerts that flag issues after the fact and toward dynamic systems capable of assessing risk in the moment. [...] Patterns that once required manual review, such as unusual transaction velocity or unexpected recipient details, can now be spotted instantly. Behavioral analytics add another layer, creating individualized profiles that consider how a user typically interacts with their accounts, including typing rhythms, device usage, location patterns, and spending habits. When something deviates from the norm, the system can pause or challenge the transaction with minimal disruption to the user. [...] These cases, involving organized groups using sophisticated tactics to bypass delayed checks, underscored the urgent need for pre-authorization intelligence and prompted banks to accelerate their adoption of behavioral and contextual analytics.\n\nThese examples, both successful modern defenses and cautionary large-scale events, demonstrate how the rethinking of fraud models turns potential weaknesses into strengths, allowing speed and security to coexist.",
+      "raw_content": null,
+      "id": "3d3f9b-00"
+    },
+    {
+      "url": "https://www.pymnts.com/tracker_posts/reality-check-fact-vs-fiction-in-real-time-payments-fraud",
+      "title": "Real-Time Payments Fraud Fears Linger, Though Disproven",
+      "score": 0.7306744,
+      "content": "# Reality Check: Fact vs. Fiction in Real-Time Payments Fraud\n## 85%\n### Opting out of instant payments serves no one.\nFears tied to authorized sender fraud\u2014especially on platforms like Zelle, where it has drawn regulators\u2019 attention\u2014are shaping real-world choices, with many banks adopting receive-only functionality to reduce exposure. According to the 2025 Faster Payments Barometer, 78% of all surveyed organizations planned to begin their implementations with receive-only capabilities, whereas just 22% intended to launch full send-and-receive services. [...] The assumption behind these decisions? \u201cFaster payments equal faster fraud.\u201d That myth still shapes how institutions act, even as today\u2019s rails tell a different story. FIs that limit engagement due to a lack of confidence in their defenses only create a bottleneck that constricts adoption across the banking ecosystem. [...] \n## Fraud on the RTP\u00ae Network and FedNow\u00ae Remains Rare\n### Checks still dominate payments despite high fraud exposure.\nChecks remain widely used, despite persistent fraud risks. Although nearly two in three institutions experienced check fraud in 2024 and nearly one in four incidents involved stolen mail, 75% of firms still plan to keep using checks over the next two years. Instant payments are often better protected, but that advantage still hasn\u2019t revolutionized institutional behavior.",
+      "raw_content": null,
+      "id": "89a33a-01"
+    },
+    {
+      "url": "https://medium.com@medium.com/@Flagright/what-happens-when-fraud-gets-caught-in-real-time-8cfa237f9135",
+      "title": "Medium",
+      "score": 0.72661966,
+      "content": "# What Happens When Fraud Gets Caught in Real Time\n## Operational Workflow Transformation with Real-Time Detection\n- Immediate Fund Blocking & Transaction Intervention: A critical operational change is the ability to intercept transactions in flight. When fraud is caught in real-time, the institution can decline an authorization, hold a funds transfer, or freeze a withdrawal before money leaves the ecosystem. For example, if a $10,000 wire transfer looks suspicious (maybe it trips a rule for an unusual new payee and high amount), a real-time system might suspend the transaction pending review. Contrast this ",
+      "raw_content": null,
+      "id": "a7a772-02"
+    },
+    {
+      "url": "https://www.fiserv.com/en/insights/articles-and-blogs/fraud-mitigation-in-an-age-of-real-time-payments.html",
+      "title": "Fraud mitigation in an age of real-time payments | Fiserv",
+      "score": 0.7247729,
+      "content": "In the early days of ACH, an institution had up to three days to review transactions before completion. But with the advent of next-day payments, and now real-time person-to-person (P2P) payments services such as Zelle\u00ae, fraud detection and mitigation should take place in seconds.\n\nHow can financial institutions do this more effectively? The question is especially pertinent because fraud attacks are becoming more sophisticated.\n\nThe cutting edge of fraud [...] With the torrent of real-time payments, every financial institution\u2019s goal is to respond quickly to fraud events with minimal human intervention. Leveraging robotic process automation helps achieve this goal. There are several processes, such as suspension of fraudulent sender and mule receiver accounts or profiles, that could be triggered automatically because of a fraud chargeback, to stop further migration of fraud across your various products and the wider financial network.",
+      "raw_content": null,
+      "id": "0b07e4-03"
+    },
+    {
+      "url": "https://www.finextra.com/blogposting/31795/why-financial-crime-operations-are-breaking-under-real-time-payments",
+      "title": "Why Financial Crime Operations Are Breaking Under Real-Time Payments: By Rajeew Vishvakarma",
+      "score": 0.70871687,
+      "content": "This mismatch is becoming one of the most important financial crime challenges in banking. Fraudsters have learned that instant payments reduce recovery time, increase victim pressure, and allow stolen funds to be layered quickly across accounts, institutions, and jurisdictions. Banks can move money in milliseconds, but many fraud investigations, customer claims, mule account reviews, and cross-bank information requests still operate in hours, days, or weeks. [...] This is the central problem: real-time payments require real-time financial-crime operations. However, the industry is not there yet.\n\nTraditional fraud controls are built around friction. Card authorization, batch clearing, delayed settlement, manual reviews, suspicious activity monitoring, account holds, and back-office investigation cycles gave institutions time to assess the risk. Even when fraud occurs, recovery efforts often have a practical window. [...] Many institutions still treat fraudulent operations as queues. Alerts are generated, cases are triaged, analysts investigate, customers are contacted, and outcomes are recorded. This model works poorly when payment finality arrives faster than human review.",
+      "raw_content": null,
+      "id": "c6ac71-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q04",
+  "run_at": "2026-12-16 19:39",
+  "llm_cost_usd": 0.00107
+}

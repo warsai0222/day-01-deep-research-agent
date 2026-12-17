@@ -1,0 +1,64 @@
+{
+  "query": "What is the evidence that robo-advisors improve outcomes for retail investors?",
+  "report": "# Research Report: Do Robo-Advisors Improve Outcomes for Retail Investors?\n\n## Summary\n\nThe search results offer suggestive but limited evidence that robo-advisors can improve retail investor outcomes. The strongest result comes from a large account-level study of Belgian investors, which finds that algorithm-managed versions of investors' own holdings earned higher gross returns. A study using data from Ant Group suggests robo-advising may also build investor financial sophistication, and it uses a randomized design. Other sources are abstracts, summaries, or behavioral surveys that describe benefits without reporting measurable effect sizes. None of the results directly measures net-of-fee returns for commercial robo-advisory products, and the evidence base is thin for claims about the broader retail market. The findings should be treated as promising rather than conclusive.\n\n## Key Findings\n\n- **Largest quantitative result (CXO Advisory):** Machine-learning-augmented mean-variance robo-advisors outperformed matched retail investors by 3.0%\u20133.4% annually in median gross returns. The sample covers 20,622 Belgian accounts from January 2003 to March 2012, with quarterly rebalancing of investor-selected stocks and ETFs.\n  - *Caveat:* The robo-advisor managed holdings the investors had already chosen, so this measures a rebalancing and allocation overlay, not a full replacement for investor decision-making.\n  - *Caveat:* Returns are gross of fees, and the sample period includes a severe market crash, which may affect the results.\n  - *Caveat:* The study compares matched investors rather than randomly assigned ones, so unobserved differences could account for part of the gap.\n- **Financial sophistication (Hao et al., Ant Group data):** Robo-advising has a positive spillover effect on investors' financial sophistication. The study uses a randomized advertising program as its identification strategy, which is a methodological strength. The full abstract is cut off, so the specific sophistication measures and effect sizes are not available here.\n- **Risk tolerance and portfolio performance (ecohumanism.co.uk; Scribd summary of a 2025 study):** Retail investors with different risk tolerances can significantly improve portfolio outcomes with robo-advisors, provided they combine automated and manual strategies. The study identifies cost efficiency, reduced behavioral biases, and better diversification as benefits, and algorithmic rigidity as a limitation. The \"significant\" claim is not supported by reported statistics in the excerpts.\n- **Behavioral mechanisms (Taylor & Francis, 2025):** AI-powered robo-advisors, through perceived interactivity, personalization, autonomy, and structural assurance, are associated with reduced loss aversion and overconfidence, which may increase robo-advisor usage. This evidence concerns perceptions and biases as reported by respondents, not realized investment returns.\n\n## Gaps and Limitations\n\n1. **Net-of-fee outcomes are missing.** The main return result is gross of fees. Whether robo-advisors beat comparable low-cost alternatives after fees remains unclear from these sources.\n2. **Few randomized outcome studies.** Only the Ant Group paper uses randomization, and its outcome is sophistication rather than returns.\n3. **Mostly dated or non-representative samples.** The Belgian data end in 2012, and the Ant Group data come from one platform in one country.\n4. **Mechanism over outcome.** Several sources describe why robo-advisors might help (cost, bias reduction, personalization) without measuring whether these mechanisms improve investor results.\n5. **Source quality varies.** Some items are abstracts or secondary summaries (e.g., a Scribd document), and the excerpts do not show full methods or statistics.\n\n## Sources\n\n1. CXO Advisory, \"Investors vs. Matched Robo-investors.\" https://www.cxoadvisory.com/investing-expertise/investors-vs-matched-robo-investors\n2. Hao, R., Hu, C., Xu, X., & Zhang, Y., \"Does Robo-advising improve retail investors' financial sophistication?\" SSRN. https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4230191\n3. \"The Impact of Robo-Advisors and Risk Tolerance on Retail Investor Portfolio Performance.\" https://ecohumanism.co.uk/joe/ecohumanism/article/download/5977/6048/14771\n4. \"The role of robo-advisors in behavioural finance, shaping investment decisions.\" *Cogent Economics & Finance* (Taylor & Francis), 2025. https://www.tandfonline.com/doi/pdf/10.1080/23322039.2025.2571403\n5. \"Robo-Advisors and Risk Tolerance Impact\" (summary document, Scribd, 2025). https://www.scribd.com/document/845121228/",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1396,
+      "output_tokens": 2123,
+      "total_tokens": 3519,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 11.2,
+  "search_results": [
+    {
+      "url": "https://www.cxoadvisory.com/investing-expertise/investors-vs-matched-robo-investors",
+      "title": "Investors vs. Matched Robo-investors \u2013 CXO Advisory",
+      "score": 0.84619683,
+      "content": "# Investors vs. Matched Robo-investors\nSteve LeCompte | Posted in: Investing Expertise\n\nMachine learning-augmented mean-variance robo-advisors outperformed matched retail investors by 3.0%-3.4% annually (median gross returns; Jan 2003\u2013Mar 2012; quarterly rebalancing of investor-selected stocks/ETFs; 20,622 Belgian accounts).\n\nWould retail investors improve portfolio performance by using robo-advisors to manage holdings they have selected? [...] \n- The presence of a severe crash in the sample may be critical to robo-investor outperformance.\n- Machine learning usefully augments mean-variance optimization.\nactual investors vs robo advisors cumulatives\n\nIn summary, evidence suggests that sophisticated robo-advisors may help retail investors largely by suppressing portfolio drawdowns.\n\nCautions regarding findings include: [...] \n## Frequently Asked Questions\n### Do robo-advisors outperform individual retail investors?\nMachine learning-augmented mean-variance robo-advisors outperformed matched retail investors by 3.0%-3.4% per year in median gross returns, using 20,622 Belgian brokerage accounts from January 2003 to March 2012. Straightforward mean-variance optimization outperformed by only 0.58% per year, while equal weighting underperformed by 0.54% per year. The evidence suggests the benefit comes largely from suppressing portfolio drawdowns.",
+      "raw_content": null,
+      "id": "e715ab-00"
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4230191",
+      "title": "Does Robo-advising improve retail investors' financial sophistication? by Rubin Hao, Conghui Hu, Xin Xu, Yu Zhang :: SSRN",
+      "score": 0.82573026,
+      "content": "# Does Robo-advising improve retail investors' financial sophistication?\n48 Pages Posted: 30 Sep 2022 Last revised: 2 Jan 2026\n\nDate Written: September 26, 2022\n\n### Abstract\n\nUsing proprietary individual investor account-level data obtained from Ant Group, we find that robo-advising has a positive spillover effect on investors\u2019 financial sophistication. [...] Exploiting a randomized advertising program as the identification strategy, we find that after robo-advising adoption, investors display lower portfolio management bias and a higher style-adjusted Sharpe ratio in their self-directed accounts. We highlight two features that strengthen the effectiveness of the robo-advisor in changing investor behavior: the continuous interactions between the robo-advisor and its adopters, and the accessibility of easy-to-apply educational resources. [...] Taken together, our findings provide direct evidence on the financial education role of robo-advising and highlight the potential of digital advisory technologies to deliver scalable and effective investor education.\n\nKeywords: Robo-advising; household finance, financial education, financial inclusion, fintech, investor behavior, mutual fund sales.\n\nLicense Information\n\nThe copyright holder has granted SSRN a license. All rights reserved. No reuse allowed without permission.",
+      "raw_content": null,
+      "id": "6575ad-01"
+    },
+    {
+      "url": "https://ecohumanism.co.uk/joe/ecohumanism/article/download/5977/6048/14771",
+      "title": "The Impact of Robo-Advisors and Risk Tolerance on Retail Investor Portfolio Performance",
+      "content": "# The Impact of Robo-Advisors and Risk Tolerance on Retail Investor Portfolio Performance\n## Abstract\nFindings suggest that retail investors with varying degrees of risk tolerance can significantly improve portfolio outcomes by leveraging robo-advisors, provided they maintain a balanced approach to automated and manual investment strategies. The study concludes that the synergy between robo-advisors and personalized risk assessment serves as a crucial factor in driving optimal portfolio performance for retail investors. [...] \n## Effectiveness of Robo-Advisors in Portfolio Diversification\nThe main findings from various articles indicate that robo-advisors have a high capability to diversify retail investors' portfolios (Salinas, 2024). This provides small investors with the opportunity to have broader and more diversified portfolios at a lower cost compared to conventional investment managers. Such diversification helps reduce risk while enhancing potential returns. [...] \n## Conclusion\nAs demonstrated by various studies, robo-advisors enhance portfolio performance by automating asset allocation, reducing emotional biases, and ensuring consistent diversification. This technology enables retail investors to access sophisticated investment strategies that were previously exclusive to high-net-worth individuals.",
+      "score": 0.8159669,
+      "raw_content": null,
+      "id": "db16b9-02"
+    },
+    {
+      "url": "https://www.tandfonline.com/doi/pdf/10.1080/23322039.2025.2571403",
+      "title": "The role of robo-advisors in behavioural finance, shaping investment decisions",
+      "score": 0.75689703,
+      "content": "# The role of robo-advisors in behavioural finance, shaping investment decisions\nBased on heuristic and prospect theory, the researcher aims to examine how AI-powered financial robo-advisors (AIPFRA), through their perceived interactivity, personalisation, autonomy, algorithm interpretation and structural assurance, influence retail investors\u2019 loss aversion and overconfidence biases, ultimately enhancing robo-advisor usage in investment decision-making. [...] Using purposive sampling, data from 461 retail investors were col- lected and analysed through structural equation modelling using SmartPLS 4.0. The results indicate that, except for structural assurance, robo-advisors\u2019 perceived personalisation, interactivity, autonomy and algorithm transparency substantially mitigated investors\u2019 overconfidence and loss-aversion biases, enhancing robo-advisor usage for investment decision-making. [...] The goal of financial robo-advisors is to help investors make the best choices on how to invest their money by taking into account their emotional and cognitive biases and weighing the risks and rewards (Hong et al.,\n\n2023). Nonetheless, the current literature has yet to explore a mechanism that incorporates behavioural biases into a system to assess their impact on retail investing intentions. Second, behavioural biases rep- resent a significant issue in retail financial investments.",
+      "raw_content": null,
+      "id": "2fffcb-03"
+    },
+    {
+      "url": "https://www.scribd.com/document/845121228/The-Impact-of-RoboAdvisors-and-Risk-Tolerance-on-Retail-Investor-Portfolio-Performance-2025-Creative-Publishing-House",
+      "title": "Robo-Advisors and Risk Tolerance Impact | PDF | Financial Risk | Risk",
+      "content": "This study examines the influence of robo-advisors and individual risk tolerance on the portfolio performance of retail investors, highlighting how these tools can enhance diversification and optimize asset allocation. It identifies key benefits of robo-advisors, such as cost efficiency and reduced biases, while also acknowledging limitations like algorithmic rigidity. [...] The findings suggest that aligning robo-advisor strategies with investors' risk profiles can significantly improve investment outcomes.\n\nRobo-Advisors and Risk Tolerance Impact",
+      "score": 0.72233117,
+      "raw_content": null,
+      "id": "9a6f48-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q03",
+  "run_at": "2026-12-16 19:38",
+  "llm_cost_usd": 0.0012
+}

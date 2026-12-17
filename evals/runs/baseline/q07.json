@@ -1,0 +1,64 @@
+{
+  "query": "How well do AI tools for reading medical images perform in real clinical use, compared with trial results?",
+  "report": "# Research Report: Real-World Performance of AI Medical Image Readers vs. Trial Results\n\n## Summary\n\nEvidence suggests AI tools for reading medical images can match human readers in controlled comparisons, and a large randomized trial in mammography supports AI-assisted screening in practice. However, the evidence base is uneven. Head-to-head comparisons are few, many studies are retrospective, and at least one independent real-world validation of an FDA-cleared mammography tool found lower specificity and cancer detection than radiologists. The sources do not provide a systematic comparison of trial results against real-world deployment performance, so the gap between the two can only be partly inferred.\n\n## Key Findings\n\n- **Pooled accuracy looks comparable to clinicians, but the evidence is thin.** A 2019 meta-analysis in *The Lancet Digital Health* (cited secondhand by AionX) found deep-learning models reading medical images had a pooled sensitivity of 87.0%, versus 86.4% for healthcare professionals. Only 14 studies allowed a head-to-head comparison on the same images.\n- **Systematic reviews find heterogeneous results.** A recent Cureus systematic review included 21 studies: 11 compared standalone AI with human readers, 6 compared AI-assisted with unassisted readers, and 4 reported both. Of these, 18 evaluated task-specific image-analysis AI and 3 evaluated generative AI. The authors could not pool results because no subgroup was homogeneous enough, so they synthesized findings narratively, stratified by comparison type, modality, and study quality.\n- **A large prospective trial supports AI in mammography screening.** A Swedish randomized trial of more than 80,000 women found that AI-supported mammography reading detected more cancers while cutting radiologist screen-reading workload by about 44%. An MDPI review also describes a prospective trial showing AI alone was non-inferior to double reading by two radiologists in screening mammography.\n- **Real-world validation shows a possible performance gap.** A retrospective independent validation of an FDA-cleared AI mammography tool from DeepHealth, tested in a real-world population screening setting, found lower specificity than radiologists and a lower cancer identification rate. The available excerpt is truncated, so the exact figures are not reported here.\n- **Trial conditions and routine practice differ.** Trials are often prospective and tightly controlled, while many validation studies use retrospective or curated datasets. Performance can shift with patient populations, scanner types, workflow, and how alerts or AI outputs are used.\n\n## Limitations of the Evidence\n\n- The 2019 meta-analysis figures come from a commercial website (AionX) rather than the original journal, and the excerpt does not report study quality.\n- The Acibadem source is a hospital blog, and its sepsis figures concern a non-imaging tool, so they are outside the scope of this query.\n- The DeepHealth excerpt is incomplete, and the sources do not quantify how far real-world performance falls short of trial results across modalities.\n- No source provided here directly measures trial-versus-deployment performance across multiple tools, so conclusions about the size of the gap are tentative.\n\n## Sources\n\n1. AionX, \"Best AI for Doctors: Diagnosis Tool Reliability.\" https://aionx.co/ai-for-healthcare/best-ai-doctors (secondary citation of a 2019 *Lancet Digital Health* meta-analysis)\n2. Cureus, \"Artificial Intelligence Versus Human Interpretation in Diagnostic Radiology: A Systematic Review of Diagnostic Accuracy and Operational Efficiency.\" https://www.cureus.com/articles/543554-artificial-intelligence-versus-human-interpretation-in-diagnostic-radiology-a-systematic-review-of-diagnostic-accuracy-and-operational-efficiency.pdf\n3. MDPI, \"The Evolution of Artificial Intelligence in Medical Imaging: From Computer Science to Machine and Deep Learning,\" *Cancers* 16(21), 3702. https://www.mdpi.com/2072-6694/16/21/3702\n4. Acibadem International, \"AI in Healthcare: What It Already Does in Hospitals, and Where It Falls Short.\" https://acibademinternational.com/blog/ai-in-healthcare-what-it-already-does-in-hospitals-and-where-it-falls-short\n5. Alcimed, \"How AI in medical imaging is transforming healthcare?\" https://www.alcimed.com/en/insights/ai-medical-imaging",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1292,
+      "output_tokens": 2290,
+      "total_tokens": 3582,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 11.7,
+  "search_results": [
+    {
+      "url": "https://aionx.co/ai-for-healthcare/best-ai-doctors",
+      "title": "Best AI for Doctors: Diagnosis Tool Reliability | AionX",
+      "score": 0.6918097,
+      "content": "# What Makes an AI Doctor Reliable in 2026?\nAI medical diagnosis tools have evolved rapidly, but understanding what makes them reliable requires looking beyond marketing claims. In a 2019 systematic review and meta-analysis in The Lancet Digital Health, deep-learning models that read medical images reached a pooled sensitivity of 87.0%, versus 86.4% for health-care professionals tested on the same images (only 14 studies allowed that head-to-head comparison). However, this performance varies dramatically by application and context. [...] Key Takeaways:\n- AI excels at pattern recognition in imaging (94% accuracy for lung nodules vs 65% for radiologists) but struggles with complex clinical reasoning\n- Real-world AI performance often drops 15-30% from benchmark testing due to population shifts and integration challenges\n- Human-AI collaboration produces the most reliable outcomes, not AI alone",
+      "raw_content": null,
+      "id": "47f919-00"
+    },
+    {
+      "url": "https://www.cureus.com/articles/543554-artificial-intelligence-versus-human-interpretation-in-diagnostic-radiology-a-systematic-review-of-diagnostic-accuracy-and-operational-efficiency.pdf?email=",
+      "title": "Artificial Intelligence Versus Human Interpretation in Diagnostic Radiology: A",
+      "score": 0.62452257,
+      "content": "# Systematic Review of Diagnostic Accuracy and\n## Abstract\nTwenty-one studies were included: 11 compared standalone AI with human readers, six compared AI-assisted with unassisted readers, and four reported both; 18 evaluated task-specific image-analysis AI and three evaluated generative AI models. Because no subgroup was homogeneous enough to pool, we synthesised results narratively and stratified them by comparison type, AI category, imaging modality, and study quality. [...] Standalone image-analysis AI achieved high sensitivity for fractures and selected chest findings but performed less well on subtle findings and lower-quality images, and in one computed tomography-referenced comparison a radiologist outperformed AI. AI assistance improved reader performance more consistently, particularly among less experienced readers. Generative models did not reach specialist performance on complex tasks. [...] Efficiency gains were concentrated in normal studies, and the only randomised trial found lower mammography screen-reading workload with similar early screening performance. No study assessed patient outcomes, and 18 of 21 studies were retrospective. This evidence supports AI only as a supervised, complementary tool; improvements in diagnostic accuracy should not be equated with clinical benefit.",
+      "raw_content": null,
+      "id": "4914e2-01"
+    },
+    {
+      "url": "https://www.mdpi.com/2072-6694/16/21/3702",
+      "title": "The Evolution of Artificial Intelligence in Medical Imaging: From Computer Science to Machine and Deep Learning",
+      "score": 0.6139312,
+      "content": "# Abstract\nAI soon began to be applied in medicine, first through expert systems designed to support the clinician\u2019s decision and later with neural networks for the detection, classification, or segmentation of malignant lesions in medical images. A recent prospective clinical trial demonstrated the non-inferiority of AI alone compared with a double reading by two radiologists on screening mammography.",
+      "raw_content": null,
+      "id": "959f04-02"
+    },
+    {
+      "url": "https://acibademinternational.com/blog/ai-in-healthcare-what-it-already-does-in-hospitals-and-where-it-falls-short",
+      "title": "AI in Healthcare: What Hospitals Use Now and Its Limits",
+      "score": 0.6084196,
+      "content": "# AI in Healthcare: What It Already Does in Hospitals, and Where It Falls Short\n## Key Takeaways\n- A Swedish randomized trial of more than 80,000 women found AI-supported mammography reading detected more cancers while cutting radiologist screen-reading workload by about 44 percent.\n- A sepsis early-warning system studied across roughly 590,000 patient encounters detected about 82 percent of cases and was associated with an 18.7 percent relative reduction in deaths when alerts were acted on within three hours. [...] \nAI in healthcare currently helps hospitals read medical images, flag patients at risk of deterioration such as sepsis, draft clinical notes from recorded visits, and handle scheduling and coding tasks. The evidence is strongest for narrow imaging tools tested in randomized trials and weakest for general-purpose chatbots. These systems support clinicians rather than replace them, and every AI output still requires review by a licensed professional. [...] \n## How is AI used in healthcare right now? Start with the scans\nThe most rigorous test so far comes from Sweden. In a randomized trial of more than 80,000 women attending routine breast screening, half had their mammograms read by one radiologist plus an AI system, and half had the standard two-radiologist double reading. The AI-supported arm detected more cancers, including more small invasive tumors, without increasing false positives, and it cut the radiologists\u2019 screen-reading workload by roughly 44 percent.",
+      "raw_content": null,
+      "id": "799135-03"
+    },
+    {
+      "url": "https://www.alcimed.com/en/insights/ai-medical-imaging",
+      "title": "How AI in medical imaging is transforming healthcare?",
+      "score": 0.6040486,
+      "content": "# AI in medical imaging, a revolution in medical diagnosis and patient care\n## How is AI used in medical imaging?\n### AI for breast cancer screening\nIn a retrospective independent validation study of an FDA-cleared AI tool from DeepHealth, AI reading of digital mammograms is compared with human readings in a real-world, population breast cancer screening setting. In this study, artificial intelligence reading showed lower specificity compared with radiologists and lower cancer identification rates.",
+      "raw_content": null,
+      "id": "ff3e82-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q07",
+  "run_at": "2026-12-16 19:41",
+  "llm_cost_usd": 0.00127
+}

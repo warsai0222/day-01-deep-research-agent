@@ -1,0 +1,143 @@
+{
+  "report": "# Do Robo-Advisors Improve Outcomes for Retail Investors? A Brief Evidence Review\n\n## Summary\n\nThe evidence is generally favorable on portfolio behavior. Studies report more diversification, more index-fund holding and less home bias after investors adopt robo-advice [1][8]. One study using Ant Group data also reports a benefit in investors' own accounts [7]. The evidence is thinner on long-run returns and on behavior in market stress. Regulatory findings from the UK flag problems with disclosure and suitability [4][5]. Most of the evidence concerns how portfolios change, not whether investors end up wealthier.\n\n## Evidence of improved portfolio behavior\n\nOne study finds that after joining a robo-advising service, clients take more financial risk and hold more diversified portfolios with a larger share of index funds. They also show lower home bias and less trend chasing, and they increase their buy turnover [1]. Higher turnover is not clearly a benefit, so the findings are mixed.\n\nA second analysis reports a large shift in the average investor's holdings after signing up for advice. The share of wealth in index funds rose from 47% to 83%, and international exposure rose from 10% to 32% [8]. The snippet does not say whether this advice was fully automated, so the finding applies to robo-advice only if that is the setting.\n\n## Evidence of skill spillovers\n\nProprietary account-level data from Ant Group show that robo-advising had a positive spillover effect on investors' financial sophistication [7]. A randomized advertising program was used to identify the effect. After adoption, investors showed lower portfolio management bias and a higher style-adjusted Sharpe ratio in their self-directed accounts [7]. This is one study from one platform, though the randomized design strengthens its causal claim.\n\n## Cost and comparison with human advice\n\nOne source states that multiple studies show robo-advisors often match or outperform typical retail human-managed accounts after fees. It attributes this mainly to low robo fees and to the higher AUM fees many human advisors charge [6]. The snippet cites no specific studies, so this claim is secondary and unverified here.\n\n## The market-timing debate\n\nCritics argue that robo-advisors cannot stop investors from timing the market. They say the damage from poor timing swamps any benefit the platforms provide [2]. A Yale senior essay argues these claims are overblown and that the value of a human advisor who \"holds one's hand\" in market stress may be overstated [2]. That is a student essay, not a large empirical test, so it should not be treated as settling the question.\n\nA separate concern is that some robo-advisor algorithms have historically cut equity exposure aggressively in volatile periods to keep risk within limits. In doing so they missed the subsequent rebound [3]. The snippet gives no figures or named products, so the scale of this problem is unclear.\n\n## Regulatory concerns\n\nThe UK's Financial Conduct Authority (FCA) reviewed seven firms offering online discretionary investment management and three giving automated advice [4]. It found that service and fee disclosures at most of the online discretionary firms in its sample were unclear [4]. Coverage of the same review describes serious flaws in the \"disclosures and suitability processes\" of the 10 targeted firms [5]. The sample is small, and the review covered the UK online advice sector, so it cannot be generalized to all robo-advisors. It does show that quality varied across firms and that retail investors may struggle to understand what they are buying and what it costs.\n\n## Fit and limits of use\n\nRobo-advisors can help investors judge whether they are on track to meet a retirement goal by a target date. If they are at risk of missing it, the tools can recommend ways to get back on track [9]. A FINRA official, Steve Polansky, said robo-advisors suit investors who are accumulating wealth better than those in the \"decumulation\" stage, when they are withdrawing money from retirement accounts [10]. This is one expert's view, not a tested finding. It suggests the benefits may not apply equally across life stages.\n\n## Assessment\n\nThree points stand out:\n\n- **Behavioral evidence is the strongest.** More index-fund holdings, more diversification, less home bias and a reported improvement in self-directed accounts all point the same way [1][7][8].\n- **Cost advantages are asserted more than demonstrated here.** The claim that robos match or beat human-managed accounts after fees rests on an unspecified body of studies [6].\n- **Risks remain.** These include algorithmic de-risking that misses rebounds [3], weak disclosure and suitability practices at some UK firms [4][5], and a limited fit for retirees drawing down assets [10].\n\n## What we don't know\n\n- Whether robo-advice raises net investment returns over a full market cycle, since the evidence cited here mostly describes portfolio characteristics.\n- Whether the higher buy turnover seen after joining [1] helps or hurts outcomes.\n- Whether the findings from Ant Group's platform [7] and the other studies [1][8] hold across countries, providers and investor types.\n- Which specific studies underlie the claim that robos match or beat human advisors after fees [6].\n- How common and how costly the market-timing damage and the missed-rebound problem are [2][3].\n- Whether the FCA's disclosure and suitability findings [4][5] reflect the whole sector or only the small sample reviewed.\n- How robo-advice performs for investors in the withdrawal phase [10].\n\n## Sources\n\n1. [PDF] Robo-advisers and Investor Behavior - Alessandro Previtero - <https://www.aleprevitero.com/wp-content/uploads/2020/06/028_Previtero_WP_RoboAdvisers.pdf>\n2. [PDF] Robo-Advisors: A Portfolio Management Perspective - <https://economics.yale.edu/sites/default/files/2023-01/Jonathan_Lam_Senior%20Essay%20Revised.pdf>\n3. Assenagon: Robo-Advisors - <https://www.assenagon.com/en/news-events/knowledge/investment-knowledge/robo-advisors>\n4. Robo-rumble: Will FCA scrutiny stop digital services moving further towards advice? | Money Marketing - <https://www.moneymarketing.co.uk/analysis/robo-rumble-will-fca-scrutiny-stop-digital-services-moving-further-towards-advice>\n5. Cryptos, robos face regulatory fire - Investment News NZ - <https://investmentnews.co.nz/investment-news/cryptos-robos-face-regulatory-fire>\n6. Robo-Advisors vs Human Advisors: Can AI Improve Your... | StockAlpha.ai - <https://stockalpha.ai/alpha-learning/robo-advisors-vs-human-advisors-can-ai-improve-your-investment-returns>\n7. Does Robo-advising improve retail investors' financial sophistication? by Rubin Hao, Conghui Hu, Xin Xu, Yu Zhang :: SSRN - <https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4230191&mirid=1&type=2>\n8. [PDF] Who Benefits from Robo-advising? Evidence from Machine Learning - <https://gflec.org/wp-content/uploads/2020/09/Rossi-Albert-Draft_9_UTS.pdf>\n9. Is a Robo-Advisor Right for Your Retirement? | Charles Schwab - <https://www.schwab.com/learn/story/is-robo-advisor-right-for-your-retirement>\n10. The Rise of the Robo-advisor: How Fintech Is Disrupting Retirement - Knowledge at Wharton - <https://knowledge.wharton.upenn.edu/article/rise-robo-advisor-fintech-disrupting-retirement>",
+  "seconds": 41.0,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 39611,
+      "output_tokens": 7156,
+      "total_tokens": 46767
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 212
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 4656,
+      "output_tokens": 2057,
+      "total_tokens": 6713
+    }
+  },
+  "searches": 8,
+  "findings": [
+    {
+      "sub_question": "Evidence on robo-advisor effects on investor behavior such as trading frequency, diversification, rebalancing discipline, and avoidance of performance-chasing",
+      "claim": "After joining a robo-advising service, clients increase financial risk-taking, hold more diversified portfolios with a larger fraction of index funds, exhibit lower home bias and trend chasing, and increase their (buy) turnover.",
+      "url": "https://www.aleprevitero.com/wp-content/uploads/2020/06/028_Previtero_WP_RoboAdvisers.pdf",
+      "snippet": "We \ufb01nd that after joining a robo-advising service, clients increase \ufb01nancial risk-taking, hold more diversi\ufb01ed portfolios with a larger fraction of index funds, exhibit lower home bias and trend chasing, and increase their (buy) turnover."
+    },
+    {
+      "sub_question": "Criticisms, failures, and limitations of robo-advisors, including counter-evidence on fees, suitability, algorithm-driven losses during market stress, and lack of benefit for investors",
+      "claim": "Critics argue that robo-advisors cannot prevent investors from timing the markets, and that the damage from poor market timing swamps the benefits robo-advisors may provide.",
+      "url": "https://economics.yale.edu/sites/default/files/2023-01/Jonathan_Lam_Senior%20Essay%20Revised.pdf",
+      "snippet": "Critics of robo-advisors stress that these automated platforms cannot prevent investors from timing the markets and that the damage from such poor market timing behavior swamps all the benefits robo-advisors may provide."
+    },
+    {
+      "sub_question": "Criticisms, failures, and limitations of robo-advisors, including counter-evidence on fees, suitability, algorithm-driven losses during market stress, and lack of benefit for investors",
+      "claim": "A Yale senior essay argues that claims about market-timing damage are overblown and that the benefit of a human advisor to 'hold one's hand' during market stress may be overstated.",
+      "url": "https://economics.yale.edu/sites/default/files/2023-01/Jonathan_Lam_Senior%20Essay%20Revised.pdf",
+      "snippet": "This paper argues that such claims are overblown and that the benefit of having a human advisor to \u201chold one\u2019s hand\u201d during times of market stress may be overstated."
+    },
+    {
+      "sub_question": "Criticisms, failures, and limitations of robo-advisors, including counter-evidence on fees, suitability, algorithm-driven losses during market stress, and lack of benefit for investors",
+      "claim": "Some robo-advisor algorithms have historically reduced equity exposure aggressively during volatile periods to keep risk within limits, only to miss the subsequent rebound.",
+      "url": "https://www.assenagon.com/en/news-events/knowledge/investment-knowledge/robo-advisors",
+      "snippet": "Some algorithms, for instance, have historically reduced equity exposure aggressively during volatile periods to keep risk within limits \u2014 only to miss the subsequent rebound."
+    },
+    {
+      "sub_question": "Recent regulatory reviews or surveys (e.g., SEC, FCA, ESMA, OECD) on robo-advisor disclosure, costs, and consumer outcomes",
+      "claim": "The FCA reviewed seven firms offering online discretionary investment management services and three firms giving automated advice.",
+      "url": "https://www.moneymarketing.co.uk/analysis/robo-rumble-will-fca-scrutiny-stop-digital-services-moving-further-towards-advice",
+      "snippet": "The FCA reviewed seven firms offering online discretionary investment management services and three firms giving automated advice."
+    },
+    {
+      "sub_question": "Recent regulatory reviews or surveys (e.g., SEC, FCA, ESMA, OECD) on robo-advisor disclosure, costs, and consumer outcomes",
+      "claim": "The FCA review found that service and fee-related disclosures at most online discretionary investment management firms in its sample were unclear.",
+      "url": "https://www.moneymarketing.co.uk/analysis/robo-rumble-will-fca-scrutiny-stop-digital-services-moving-further-towards-advice",
+      "snippet": "It found service and fee-related disclosures at most online discretionary investment management firms in its sample were unclear."
+    },
+    {
+      "sub_question": "Recent regulatory reviews or surveys (e.g., SEC, FCA, ESMA, OECD) on robo-advisor disclosure, costs, and consumer outcomes",
+      "claim": "In its first review of the UK online advice sector, the FCA found serious flaws in \"disclosures and suitability processes\" of 10 targeted firms.",
+      "url": "https://investmentnews.co.nz/investment-news/cryptos-robos-face-regulatory-fire",
+      "snippet": "In its first review of the UK online advice sector published last week, the Financial Conduct Authority (FCA) found serious flaws in \u201cdisclosures and suitability processes\u201d of 10 targeted firms."
+    },
+    {
+      "sub_question": "Empirical studies comparing robo-advisor net returns or risk-adjusted performance versus human advisors or self-directed investors (e.g., fee-adjusted outcomes, after-fee returns)",
+      "claim": "Multiple studies show robo-advisors often match or outperform typical retail human-managed accounts after fees, mainly because robo fees are low and many human advisors charge higher AUM fees.",
+      "url": "https://stockalpha.ai/alpha-learning/robo-advisors-vs-human-advisors-can-ai-improve-your-investment-returns",
+      "snippet": "Multiple studies show robo-advisors often match or outperform typical retail human-managed accounts after fees, mainly because robo fees are low and many human advisors charge higher AUM fees."
+    },
+    {
+      "sub_question": "Evidence on robo-advisor effects on retail investor outcomes such as savings, wealth accumulation, or retirement/goal attainment over time",
+      "claim": "Using proprietary account-level data from Ant Group, robo-advising was found to have a positive spillover effect on investors' financial sophistication.",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4230191&mirid=1&type=2",
+      "snippet": "Using proprietary individual investor account-level data obtained from Ant Group, we find that robo-advising has a positive spillover effect on investors\u2019 financial sophistication."
+    },
+    {
+      "sub_question": "Evidence on robo-advisor effects on retail investor outcomes such as savings, wealth accumulation, or retirement/goal attainment over time",
+      "claim": "After robo-advising adoption, investors displayed lower portfolio management bias and a higher style-adjusted Sharpe ratio in their self-directed accounts, based on a randomized advertising program used for identification.",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4230191&mirid=1&type=2",
+      "snippet": "Exploiting a randomized advertising program as the identification strategy, we find that after robo-advising adoption, investors display lower portfolio management bias and a higher style-adjusted Sharpe ratio in their self-directed accounts."
+    },
+    {
+      "sub_question": "Evidence on robo-advisor effects on retail investor outcomes such as savings, wealth accumulation, or retirement/goal attainment over time",
+      "claim": "After signing up for advice, the average investor's share of wealth in index funds rose from 47% to 83%, and international exposure rose from 10% to 32%.",
+      "url": "https://gflec.org/wp-content/uploads/2020/09/Rossi-Albert-Draft_9_UTS.pdf",
+      "snippet": "Before advice, the average investor has 47% of their wealth in index funds. This increases to 83% after signing up for advice. We \ufb01nd a similar e\ufb00ect for investor\u2019s exposure to international markets, that increases from 10% to 32%."
+    },
+    {
+      "sub_question": "Robo-advisor effects on retail savings, wealth accumulation, or retirement and goal attainment over time (longitudinal outcomes beyond portfolio composition)",
+      "claim": "A robo-advisor can help investors assess whether they are on track to reach their retirement goals by a target date, and if at risk of missing the goal, it can recommend ways to get back on track.",
+      "url": "https://www.schwab.com/learn/story/is-robo-advisor-right-for-your-retirement",
+      "snippet": "Factoring in your responses and some assumptions about various asset-class returns, the robo-advisor can help you assess whether or not you're on track to reach your retirement goals by your target date. If you're at risk of missing your goal, it can also recommend ways you might get back on track."
+    },
+    {
+      "sub_question": "Robo-advisor effects on retail savings, wealth accumulation, or retirement and goal attainment over time (longitudinal outcomes beyond portfolio composition)",
+      "claim": "Robo-advisors are better suited to investors accumulating wealth than to those in the decumulation stage of withdrawing money from retirement accounts, according to FINRA's Steve Polansky.",
+      "url": "https://knowledge.wharton.upenn.edu/article/rise-robo-advisor-fintech-disrupting-retirement",
+      "snippet": "Robos also are better for investors who are in the process of accumulating wealth than those in the \u201cdecumulation\u201d stage when they are withdrawing money from retirement accounts, said Steve Polansky, senior director of special initiatives and shared services at the Financial Industry Regulatory Authority (FINRA)."
+    }
+  ],
+  "sources": {
+    "https://www.aleprevitero.com/wp-content/uploads/2020/06/028_Previtero_WP_RoboAdvisers.pdf": "[PDF] Robo-advisers and Investor Behavior - Alessandro Previtero",
+    "https://economics.yale.edu/sites/default/files/2023-01/Jonathan_Lam_Senior%20Essay%20Revised.pdf": "[PDF] Robo-Advisors: A Portfolio Management Perspective",
+    "https://www.assenagon.com/en/news-events/knowledge/investment-knowledge/robo-advisors": "Assenagon: Robo-Advisors",
+    "https://www.moneymarketing.co.uk/analysis/robo-rumble-will-fca-scrutiny-stop-digital-services-moving-further-towards-advice": "Robo-rumble: Will FCA scrutiny stop digital services moving further towards advice? | Money Marketing",
+    "https://investmentnews.co.nz/investment-news/cryptos-robos-face-regulatory-fire": "Cryptos, robos face regulatory fire - Investment News NZ",
+    "https://stockalpha.ai/alpha-learning/robo-advisors-vs-human-advisors-can-ai-improve-your-investment-returns": "Robo-Advisors vs Human Advisors: Can AI Improve Your... | StockAlpha.ai",
+    "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4230191&mirid=1&type=2": "Does Robo-advising improve retail investors' financial sophistication? by Rubin Hao, Conghui Hu, Xin Xu, Yu Zhang :: SSRN",
+    "https://gflec.org/wp-content/uploads/2020/09/Rossi-Albert-Draft_9_UTS.pdf": "[PDF] Who Benefits from Robo-advising? Evidence from Machine Learning",
+    "https://www.schwab.com/learn/story/is-robo-advisor-right-for-your-retirement": "Is a Robo-Advisor Right for Your Retirement? | Charles Schwab",
+    "https://knowledge.wharton.upenn.edu/article/rise-robo-advisor-fintech-disrupting-retirement": "The Rise of the Robo-advisor: How Fintech Is Disrupting Retirement - Knowledge at Wharton"
+  },
+  "verdict": "pass",
+  "errors": [],
+  "metrics": {
+    "citation_coverage": 0.49,
+    "support_rate": 0.8,
+    "sampled": 5,
+    "repaired_checked": 0,
+    "repaired_support_rate": null
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 2,
+  "id": "q03",
+  "query": "What is the evidence that robo-advisors improve outcomes for retail investors?",
+  "run_at": "2026-12-16 19:39",
+  "llm_cost_usd": 0.03742
+}

@@ -1,0 +1,64 @@
+{
+  "query": "What are companies learning from moving workloads from the cloud back to their own servers?",
+  "report": "# Research Report: Lessons from Cloud Repatriation\n\n## Summary\n\nSeveral companies have moved workloads from public cloud platforms back to their own servers, dedicated hardware, or colocated bare-metal infrastructure. The reported results center on lower costs, especially for stable, predictable workloads. The most-cited examples are Dropbox, which reportedly saved about $75 million over two years, and 37signals (Basecamp and HEY), which reported large hosting cost reductions. The evidence also points to a more nuanced lesson: repatriation tends to work best for steady workloads, and many companies are adopting hybrid models rather than leaving the cloud entirely. Most of the available material is from blogs, LinkedIn posts, and commentary, and some of it comes from providers that sell dedicated servers, so the savings figures should be treated as company-reported and unaudited.\n\n## Key Findings\n\n- **Cost savings are the primary driver.** Public cloud pricing is often described as a premium on infrastructure that becomes costly at scale. One commentary frames cloud gross margins as the hyperscaler's margin paid as operating expense, which makes owning infrastructure a capital allocation question at large scale.\n- **Dropbox is the flagship example.** It moved the majority of its storage off AWS to custom infrastructure and reportedly saved nearly $75 million over two years. Sources also note improved performance.\n- **37signals reported major savings.** Basecamp and HEY exited the cloud, with reported annual savings of about $1 million and a 60% reduction in hosting costs (announced in 2023). Its stack moved to colocated bare-metal servers, and the company built its own deployment tooling (Kamal).\n- **Workload type determines suitability.** Stable, predictable workloads benefit most from bare-metal economics. Bursty, seasonal, or experimental workloads often remain in the cloud, where elasticity has value.\n- **Hybrid is becoming the common model.** Salesforce is expanding local infrastructure while emphasizing a hybrid approach rather than full cloud reliance, which suggests repatriation is often partial.\n- **Operational complexity is a real trade-off.** Cloud bills reaching millions and growing complexity drove some decisions, but moving on-premises shifts responsibility for hardware, deployment, and operations to the company itself. Companies that succeeded typically built or adapted their own tooling.\n- **Motivation is framed as strategic, not nostalgic.** Commentators argue that repatriating companies are making deliberate financial and architectural decisions, not reverting to older practices.\n\n## Caveats\n\n- Savings figures are company-reported or secondhand (cited across multiple aggregator articles) and were not independently verified here.\n- The CTC Servers article comes from a dedicated server vendor with a commercial interest in the trend.\n- Some sources cite the same examples (Dropbox, 37signals), so the evidence base is narrower than the number of sources suggests.\n- The results do not cover failed or reversed migrations, so the picture may be incomplete.\n\n## Sources\n\n1. CTC Servers, \"Cloud Repatriation 2026: The Move to Dedicated Servers.\" https://www.ctcservers.com/blogs/cloud-repatriation\n2. YouTube, \"The Cloud Repatriation Reckoning - Why the Smartest Companies Are Moving Back to Their Own Servers.\" https://www.youtube.com/watch?v=dR-kevAp7t8\n3. LinkedIn (Saini), \"Why Companies Are Moving from AWS & Cloud Back to Bare-Metal: Detailed Case Studies.\" https://www.linkedin.com/pulse/why-companies-moving-from-aws-cloud-back-bare-metal-detailed-saini-aqpoc\n4. LinkedIn (Seaman), \"Escaping the Cloud: Why More Companies Are Moving Workloads Back On-Premises.\" https://www.linkedin.com/pulse/escaping-cloud-why-more-companies-moving-workloads-back-seaman-ifggc\n5. NetworkTigers, \"The cloud repatriation trend explained.\" https://news.networktigers.com/cloud-chronicles/the-cloud-repatriation-trend-explained",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1374,
+      "output_tokens": 1670,
+      "total_tokens": 3044,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 8.8,
+  "search_results": [
+    {
+      "url": "https://www.ctcservers.com/blogs/cloud-repatriation",
+      "title": "Cloud Repatriation 2026: The Move to Dedicated Servers",
+      "score": 0.8020909,
+      "content": "# Why US Businesses Are Repatriating from Cloud to Dedicated Servers in 2026\n## Companies That Profited After Moving Back to Dedicated Servers\nSeveral well-known companies have publicly shared how shifting workloads from public cloud platforms to dedicated infrastructure boosted their profits and reduced expenses. For example, Dropbox moved the majority of its storage off Amazon Web Services (AWS) to its own custom infrastructure and reported nearly $75\u202fmillion in savings over two years, helping increase its profit margins significantly. [...] Similarly, 37signals the creator of Basecamp and HEY transitioned away from AWS and cut its hosting costs by about 60\u202fpercent, which translated into roughly $2\u202fmillion in annual savings and an estimated $10\u202fmillion in savings over five years. And large insurer GEICO began repatriating workloads after finding public cloud costs were more than twice as much as expected, choosing private infrastructure to improve cost control and reliability. [...] These examples show that for certain businesses with predictable, heavy workloads, dedicated servers and private infrastructure can be more profitable than relying solely on public cloud services.",
+      "raw_content": null,
+      "id": "c222d6-00"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=dR-kevAp7t8",
+      "title": "The Cloud Repatriation Reckoning - Why the Smartest Companies Are Moving Back to Their Own Servers",
+      "score": 0.783823,
+      "content": "# The Cloud Repatriation Reckoning - Why the Smartest Companies Are Moving Back to Their Own Servers\nHere is the reframe most CIOs still have not made. Cloud-first was never a strategy optimized for your balance sheet. It was optimized for someone else's. The hyperscaler's gross margin is your operating expense, and at scale the line between renting and owning stops being a convenience question and becomes a capital allocation decision. The companies repatriating right now are not nostalgic. They did the math, and the math changed.\nThe Paradox Andreessen Horowitz Put on the Record [...] Their headline case was Dropbox. The company saved nearly $75 million over two years by moving most workloads off public cloud onto custom-built infrastructure in leased colocation facilities. The result showed up where it matters most: Dropbox gross margins climbed from 33% to 67% between 2015 and 2017, an improvement the company attributed primarily to infrastructure optimization. a16z's blunt estimate was that repatriation can cut a heavy cloud bill by roughly half. [...] \n## Transcript\nThe company saved nearly $75 million over two years by moving most workloads off public cloud [music] onto customuilt infrastructure in leased collocation facilities. The result showed up where it matters most. Dropbox gross margins climbed from 33% to 67% between 2015 [music] and 2017. An improvement the company attributed primarily to [music] infrastructure optimization. A6Z's blunt estimate was that repatriation can cut a heavy cloud bill by roughly half. This is not fringe.",
+      "raw_content": null,
+      "id": "1e7cd5-01"
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/why-companies-moving-from-aws-cloud-back-bare-metal-detailed-saini-aqpoc",
+      "title": "Why Companies Are Moving from AWS & Cloud Back to Bare-Metal: Detailed Case Studies",
+      "score": 0.7523766,
+      "content": "# Why Companies Are Moving from AWS & Cloud Back to Bare-Metal: Detailed Case Studies\n## 1. Basecamp (37signals) \u2013 \u201cLeaving the Cloud\u201d\n### \ud83d\udcda Company Case Studies\n\n- Background: Basecamp (and its HEY email product) ran heavily on AWS/GCP.\n- Challenge: Cloud bills reaching millions; complexity increasing.\n- Migration: Moved workloads to colocated bare-metal servers. Built their own deployment stack (Kamal).\n- Results:\n- Lesson: Stable workloads save massively on bare-metal compared to cloud. [...] \n\n## 2. Ahrefs \u2013 \u201c$400M Saved in 3 Years\u201d\n- Background: Ahrefs runs one of the largest SEO crawling/indexing platforms.\n- Challenge: Cloud equivalents cost 11\u00d7 more per server; egress/storage pricing unsustainable.\n- Migration: Invested in colocated servers (850+ deployed in 2.5 years).\n- Results:\n- Lesson: For data-heavy workloads, cloud pricing breaks down at scale. Hybrid (cloud at edge, bare-metal for core) is optimal. [...] \n## Recommended by LinkedIn\n### 5. Dukaan \u2013 Escaping $80K/Month AWS Bills\n- Background: Indian e-commerce platform struggling with cloud bills of ~$80K/month.\n- Challenge: Profitability threatened by AWS costs.\n- Migration: Shifted workloads to Hetzner bare-metal servers using k3s Kubernetes. Migrated region by region with the Strangler Fig pattern.\n- Results:\n- Lesson: Even startups can migrate successfully if done carefully.",
+      "raw_content": null,
+      "id": "03d6f5-02"
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/escaping-cloud-why-more-companies-moving-workloads-back-seaman-ifggc",
+      "title": "Escaping the Cloud: Why More Companies Are Moving Workloads Back On-Premises",
+      "score": 0.7305783,
+      "content": "# Escaping the Cloud: Why More Companies Are Moving Workloads Back On-Premises\n## Patrick Seaman\n* 37signals (Basecamp, HEY email) exited the cloud, citing $1M in annual savings. (Wikipedia: )\n* Dropbox built its own infrastructure, reducing reliance on AWS and improving performance. (Cloud9Data:  )\n* Salesforce is expanding local infrastructure, emphasizing a hybrid model instead of full cloud reliance. (Reuters: )",
+      "raw_content": null,
+      "id": "d39720-03"
+    },
+    {
+      "url": "https://news.networktigers.com/cloud-chronicles/the-cloud-repatriation-trend-explained",
+      "title": "The cloud repatriation trend explained ~ NetworkTigers",
+      "score": 0.7128323,
+      "content": "# What workloads are moving?\nBy contrast, bursty, seasonal, or experimental workloads often remain in the cloud.\n\n## Real-world examples\n\nOne of the most cited examples is Dropbox, which migrated out of AWS and onto its own custom infrastructure, reportedly saving nearly $75 million over two years.\n\nSimilarly, 37signals (the company behind Basecamp and HEY) announced in 2023 that it had reduced hosting costs by 60% through repatriation.",
+      "raw_content": null,
+      "id": "8c8d3c-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q13",
+  "run_at": "2026-12-16 19:46",
+  "llm_cost_usd": 0.00097
+}

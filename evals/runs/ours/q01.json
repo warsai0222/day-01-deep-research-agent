@@ -1,0 +1,218 @@
+{
+  "report": "# AI Agents in Bank Fraud Operations: Mid-Size Bank Uses, Risks and Limits\n\n## Summary\n\nThe evidence describes AI agents mainly as investigation and triage tools that keep humans in charge of final decisions [1]. Most performance figures come from vendors, a single analyst estimate, or unattributed web claims. Adoption figures conflict, with one survey reporting widespread use and a regulator reporting mostly pilots [6][12]. Regulatory treatment of agentic AI is unsettled in the US [10][13]. Little of the evidence is specific to mid-size banks.\n\n## How agents are being used\n\n**Alert triage and case preparation.** Agents triage alert volume automatically, discarding low-risk noise and escalating genuine threats. They also compile documented case narratives, so analysts can focus on judgment calls [1].\n\n**Faster investigations.** One source says investigations that once took an analyst two hours of data gathering now finish in under five minutes, with a full audit trail of the agent's reasoning [2]. A vendor-linked description of the FIS Financial Crimes AI Agent, built on Anthropic's Claude, says it compresses hours of AML investigative work into minutes. Its first deployments were at BMO and Amalgamated Bank [18]. These are promotional-style claims, not independent measurements.\n\n**Integration into bank systems.** At one regional bank, Intellectyx integrated real-time fraud agents with core banking, treasury and SWIFT systems, enabling cash visibility and fraud monitoring simultaneously [19]. In another example, Abrigo's AI helped Texas National Bank prevent $377,000 in check fraud within two months [19]. Both are vendor-reported single cases.\n\n**Human-in-the-loop design.** One source says virtually every serious US bank deployment keeps a human in the loop. Agents investigate, connect signals and prepare recommendations. They do not independently make final account-freezing or law-enforcement-referral decisions [1].\n\n## Adoption: conflicting signals\n\nOne source puts full AI integration at roughly 75\u201380% for Tier 1 banks, 50\u201360% for mid-tier banks and about 30\u201340% for regional banks [3]. That figure covers AI integration generally, not agentic fraud agents specifically, and the snippet gives no methodology [3].\n\nA Capgemini survey of 1,100 financial institution executives reported that 84 percent of financial institutions are using agentic AI for fraud detection [12]. By contrast, another source said agentic AI \"remains largely at the pilot or planning stage\" [6]. That source also said banks are taking a \"measured approach\" to generative and agentic AI, limited to specific use cases with guardrails and human-in-the-loop accountability [6]. The two sets of findings differ in geography, respondents and definitions, so they should not be treated as directly comparable. The snippets do not explain the gap.\n\n## Reported performance\n\nGartner estimates that banks deploying agentic AI for fraud detection reduce false positive rates by 60% while catching 35% more genuine fraud than rule-based systems [4]. This is an estimate, not a measured result from a named deployment. Mastercard's deployment data shows AI scoring cut unnecessary declines by approximately 30% for issuing bank partners using Decision Intelligence, while increasing true fraud catch rates [5]. That is vendor data about a scoring product, not necessarily about agents.\n\n## Main risks and limitations\n\n**Explainability and drift.** Euro area banks cite autonomy, model drift and limited explainability among their key concerns [6]. The OCC said lack of explainability makes governance essential before use expands to material financial decisions [6]. An AI governance analysis lists insufficient explainability as a failure cause, where an investigator receives an alert but cannot understand the principal factors behind it [14].\n\n**Automation bias.** The same analysis warns that weak human oversight can let automation bias develop, with investigators accepting AI recommendations without sufficient challenge [14]. This sits in tension with human-in-the-loop designs, which only help if the human review is real [1][14].\n\n**Regulatory gap.** The Federal Reserve, OCC and FDIC issued SR 26-2 on April 17, 2026. It replaces SR 11-7 and SR 21-8 and calls generative and agentic AI models \"novel and rapidly evolving,\" placing them outside its scope [10]. OCC Bulletin 2026-13 likewise excludes them [13]. One commentary says this does not mean they are ungoverned. It argues banks need an AI governance framework outside traditional model risk management, covering use-case intake, inventory, data controls, privacy, cybersecurity, third-party risk management, human oversight, monitoring and incident escalation [11]. Other commentators argue the supervision gap is largest in the reasoning layer. In the SR 11-7 sense, they say, an agent is software making operational decisions without deterministic control flow, not a \"model\" [9].\n\n**Operating-model weaknesses.** ACI Worldwide says agentic fraud does not just outpace rules but also exposes weaknesses in existing machine learning operating models [8]. This is a vendor observation.\n\n**Project failure risk.** Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027. Inadequate risk controls are one of the three reasons it gives [7].\n\n**Attacker-side pressure.** Incode, a vendor, says generative AI-driven fraud accounts for more than 60% of the fraud attempts it detects, up from roughly 8% before 2022 [17]. This suggests banks face rising pressure from the threat side.\n\n## What we don't know\n\n- **Mid-size specifics.** The evidence offers no data on how mid-size banks specifically deploy fraud agents. The only tier figure is for AI integration in general [3].\n- **Adoption reality.** Nothing here reconciles the 84% survey figure with the ECB's pilot-stage finding [6][12].\n- **Independent validation.** The speed, false-positive and catch-rate claims come from Gartner estimates, vendors or unattributed sources. None is an independent audit [2][4][5][18].\n- **Cost and failure data.** The evidence gives no deployment costs, error rates or incident data from live agent systems.\n- **Supervisory expectations.** It is unclear how US examiners will treat agentic fraud systems now that they fall outside SR 26-2 [10][11][13].\n- **Oversight quality.** The evidence does not show how often human review of agent recommendations is substantive rather than rubber-stamping [1][14].\n\n## Sources\n\n1. How US Banks Are Using AI Agents to Fight Fraud in 2026 - The Silicon Savvy - <https://thesiliconsavvy.com/how-us-banks-are-using-ai-agents-to-fight-fraud>\n2. Agentic AI in Banking: Real-Time Fraud Prevention in 2026 - <https://editorialge.com/agentic-ai-in-banking>\n3. AI in Banking 2026: The $34.58B Revolution Banks Aren\u2019t Ready For - <https://www.allaboutai.com/resources/ai-statistics/ai-in-banking>\n4. Real-Time AI Agents for Banking Fraud Detection and Prevention - <https://callsphere.ai/blog/agentic-ai-banking-fraud-detection-prevention>\n5. AI Fraud Detection Statistics 2026: Savings | Stealth Agents - <https://stealthagents.com/research/ai-fraud-detection-statistics-2026>\n6. What Regulators Say About AI Agents in Banking (2026) | BankingNewsAI - <https://www.bankingnewsai.com/agentic-banking/regulation>\n7. Agentic AI Governance for Fraud Case Management in Banking - <https://opustechglobal.com/blog/agentic-ai-governance-fraud-case-management>\n8. 2026 Fraud trends banks must prepare for - <https://www.aciworldwide.com/blog/2026-fraud-trends-banks-must-prepare-for#heading-1>\n9. The agentic AI carve-out: why US and EU regulators are writing rules neither can enforce \u00b7 Tarry Singh - <https://www.tarrysingh.com/blog/the-agentic-ai-carve-out-why-us-and>\n10. Regulators have made AI agent governance part of your job. Get certified for free in 90 minutes | Elliptic - <https://elliptic.co/insights/ai-agent-governance>\n11. On April 17, 2026, the Federal Reserve, OCC, and FDIC issued revised interagency guidance on model risk management: SR 26-2 / OCC Bulletin 2026-13. - <https://www.linkedin.com/posts/abedini_modelriskmanagement-banking-riskmanagement-activity-7451782984766074880-8eqq>\n12. How Does Agentic AI Improve Banking Fraud and Underwriting? - <https://www.linkedin.com/pulse/beyond-ai-alerts-how-agentic-reshaping-banking-fraud-detection-tijuf>\n13. Does SR 26-2 cover generative AI and agentic AI? | Inference Systems - <https://inferensys.com/ai-governance/frameworks/financial-services-ai-rules/us-model-risk-guidance-sr-26-2/generative-and-agentic-ai-scope>\n14. AI Governance in Core Banking: Turning Fraud Detection from Risk into Trust - <https://www.linkedin.com/pulse/ai-governance-core-banking-turning-fraud-detection-nagaraju-raju-lxvlf>\n15. Candidate Fraud Statistics 2026: Validated Data and Sources - <https://brighthire.com/blog/candidate-fraud-statistics-2026>\n16. Gartner Survey Reveals 6% of Candidates Admit to Interview Fraud | Incode posted on the topic | LinkedIn - <https://www.linkedin.com/posts/incodetech_incode-identityverification-hiringfraud-activity-7511516856575352832-0kQH>\n17. What does it take to be named a... - Incode Technologies - <https://www.facebook.com/incodetechnologies/posts/what-does-it-take-to-be-named-a-leader-in-the-gartner-magic-quadrant-for-identit/1649520057176231>\n18. Why 94% of Banks Are Piloting AI and Only 9.5% Are Ready | Thinklytics - <https://thinklytics.com/insights/why-94-percent-banks-piloting-ai-9-percent-ready>\n19. Real AI Case Studies in Banking & Financial Services (2026) - <https://www.intellectyx.ai/blog/real-ai-case-studies-banking-financial-services>",
+  "seconds": 180.4,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 54075,
+      "output_tokens": 10232,
+      "total_tokens": 64307
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 980
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 8570,
+      "output_tokens": 3392,
+      "total_tokens": 11962
+    }
+  },
+  "searches": 11,
+  "findings": [
+    {
+      "sub_question": "How are mid-size regional banks deploying AI agents for fraud detection and investigation operations?",
+      "claim": "Agents now triage fraud alert volume automatically, discarding low-risk noise, escalating genuine threats, and compiling documented case narratives, freeing analysts to focus on judgment calls.",
+      "url": "https://thesiliconsavvy.com/how-us-banks-are-using-ai-agents-to-fight-fraud",
+      "snippet": "Agents now triage that volume automatically, discarding low-risk noise, escalating genuine threats, and compiling documented case narratives, freeing analysts to focus on judgment calls rather than data-gathering."
+    },
+    {
+      "sub_question": "How are mid-size regional banks deploying AI agents for fraud detection and investigation operations?",
+      "claim": "Investigations that once took a human analyst two hours of data gathering now finish in less than five minutes, with the AI agent providing a full audit trail of its reasoning.",
+      "url": "https://editorialge.com/agentic-ai-in-banking",
+      "snippet": "Investigations that once took a human analyst two hours of data gathering now finish in less than five minutes, with the AI agent providing a full audit trail of its reasoning."
+    },
+    {
+      "sub_question": "How are mid-size regional banks deploying AI agents for fraud detection and investigation operations?",
+      "claim": "Tier 1 banks show roughly 75\u201380% full AI integration, mid-tier banks reach 50\u201360%, while regional banks lag at about 30\u201340%.",
+      "url": "https://www.allaboutai.com/resources/ai-statistics/ai-in-banking",
+      "snippet": "Tier 1 banks (>$100B assets) show roughly 75\u201380% full AI integration, mid-tier banks reach 50\u201360%, while regional banks lag at about 30\u201340%, widening the AI capability gap."
+    },
+    {
+      "sub_question": "What measurable results (fraud loss reduction, false positive rates, analyst productivity) have mid-size banks reported from agentic AI in fraud operations?",
+      "claim": "Gartner estimates that banks deploying agentic AI for fraud detection reduce false positive rates by 60% while catching 35% more genuine fraud compared to rule-based systems.",
+      "url": "https://callsphere.ai/blog/agentic-ai-banking-fraud-detection-prevention",
+      "snippet": "Gartner estimates that banks deploying agentic AI for fraud detection reduce false positive rates by 60% while catching 35% more genuine fraud compared to rule-based systems."
+    },
+    {
+      "sub_question": "What measurable results (fraud loss reduction, false positive rates, analyst productivity) have mid-size banks reported from agentic AI in fraud operations?",
+      "claim": "AI scoring reduced unnecessary declines by approximately 30% for issuing bank partners using Mastercard's Decision Intelligence, while increasing true fraud catch rates.",
+      "url": "https://stealthagents.com/research/ai-fraud-detection-statistics-2026",
+      "snippet": "Mastercard's deployment data shows that AI scoring reduced their unnecessary declines (transactions declined due to suspected fraud that were actually legitimate) by approximately 30% for issuing bank partners using Decision Intelligence, while simultaneously increasing true fraud catch rates."
+    },
+    {
+      "sub_question": "What are the main risks of using AI agents in bank fraud operations, including model risk, explainability, and regulatory compliance concerns?",
+      "claim": "The ECB's November 2026 Financial Stability Review reported that agentic AI in euro area banks 'remains largely at the pilot or planning stage', and that banks cite autonomy, model drift and limited explainability among their key concerns.",
+      "url": "https://www.bankingnewsai.com/agentic-banking/regulation",
+      "snippet": "agentic AI 'remains largely at the pilot or planning stage'; banks cite autonomy, model drift and limited explainability among their key concerns"
+    },
+    {
+      "sub_question": "What are the main risks of using AI agents in bank fraud operations, including model risk, explainability, and regulatory compliance concerns?",
+      "claim": "The OCC's Spring 2026 Semiannual Risk Perspective said banks are taking a 'measured approach' to generative and agentic AI, and that lack of explainability makes governance essential before use expands to material financial decisions.",
+      "url": "https://www.bankingnewsai.com/agentic-banking/regulation",
+      "snippet": "Banks are taking a 'measured approach' to generative and agentic AI, limited to specific use cases with guardrails and human-in-the-loop accountability; lack of explainability makes governance essential before use expands to material financial decisions."
+    },
+    {
+      "sub_question": "What are the main risks of using AI agents in bank fraud operations, including model risk, explainability, and regulatory compliance concerns?",
+      "claim": "Virtually every serious US bank deployment of AI agents for fraud keeps a human-in-the-loop structure, because agents do not independently make final account-freezing or law-enforcement-referral decisions.",
+      "url": "https://thesiliconsavvy.com/how-us-banks-are-using-ai-agents-to-fight-fraud",
+      "snippet": "virtually every serious deployment maintains a human-in-the-loop structure. AI agents investigate, connect signals, and prepare recommendations, but they don\u2019t override compliance workflows or independently make final account-freezing or law-enforcement-referral decisions."
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations of agentic AI in banking fraud prevention have been documented by regulators, vendors, or independent researchers?",
+      "claim": "Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027, and gives inadequate risk controls as one of three reasons.",
+      "url": "https://opustechglobal.com/blog/agentic-ai-governance-fraud-case-management",
+      "snippet": "Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027, and inadequate risk controls are one of the three reasons it gives."
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations of agentic AI in banking fraud prevention have been documented by regulators, vendors, or independent researchers?",
+      "claim": "Agentic fraud does not just outpace rules; it also exposes weaknesses in existing machine learning operating models, according to ACI Worldwide.",
+      "url": "https://www.aciworldwide.com/blog/2026-fraud-trends-banks-must-prepare-for#heading-1",
+      "snippet": "One emerging challenge banks are encountering is that agentic fraud does not just outpace rules; it also exposes weaknesses in existing machine learning operating models."
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations of agentic AI in banking fraud prevention have been documented by regulators, vendors, or independent researchers?",
+      "claim": "Commentators warn that the supervision gap is largest in the reasoning layer of agentic fraud-detection systems, and that in the SR 11-7 sense an agent is software making operational decisions without deterministic control flow rather than a 'model'.",
+      "url": "https://www.tarrysingh.com/blog/the-agentic-ai-carve-out-why-us-and",
+      "snippet": "In the SR 11-7 sense that is not a 'model' at all, but software that makes operational decisions without deterministic control flow.   The supervision gap is largest in the reasoning layer."
+    },
+    {
+      "sub_question": "What guidance have regulators such as the OCC, Federal Reserve, or FDIC issued on governance and oversight of AI agents used in fraud and AML operations?",
+      "claim": "The Federal Reserve, OCC and FDIC issued SR 26-2 on April 17, 2026, replacing SR 11-7 and SR 21-8, and the guidance places generative and agentic AI models outside its scope, calling them \"novel and rapidly evolving.\"",
+      "url": "https://elliptic.co/insights/ai-agent-governance",
+      "snippet": "The Federal Reserve, the Office of the Comptroller of the Currency (OCC) and the Federal Deposit Insurance Corporation (FDIC) issued SR 26-2 on April 17, 2026. It replaces SR 11-7 and SR 21-8, the 2021 interagency statement on model risk management for Bank Secrecy Act and anti-money laundering (AML) systems. The guidance calls generative and agentic AI models \"novel and rapidly evolving\" and places them outside its scope."
+    },
+    {
+      "sub_question": "What guidance have regulators such as the OCC, Federal Reserve, or FDIC issued on governance and oversight of AI agents used in fraud and AML operations?",
+      "claim": "Generative and agentic AI are not within the formal scope of SR 26-2, but banks still need a clear AI governance framework outside traditional model risk management, including human oversight, monitoring, and incident escalation.",
+      "url": "https://www.linkedin.com/posts/abedini_modelriskmanagement-banking-riskmanagement-activity-7451782984766074880-8eqq",
+      "snippet": "Generative AI and agentic AI are not within the formal scope of this guidance. That does not mean they are ungoverned. [...] It means banks need a clear AI governance framework outside traditional MRM where appropriate, including use-case intake, inventory, data controls, privacy, cybersecurity, third-party risk management, human oversight, monitoring, and incident escalation."
+    },
+    {
+      "sub_question": "Independent evidence on mid-size or regional bank adoption of agentic AI in fraud operations, including named institutions and deployment scope",
+      "claim": "84 percent of financial institutions are using agentic AI for their fraud detection, according to a global survey of 1,100 financial institution executives by Capgemini.",
+      "url": "https://www.linkedin.com/pulse/beyond-ai-alerts-how-agentic-reshaping-banking-fraud-detection-tijuf",
+      "snippet": "84 percent of financial institutions are using agentic AI for their fraud detection while two-thirds are implementing it for loan processing and onboarding, according to a global survey of 1,100 financial institution executives by Capgemini."
+    },
+    {
+      "sub_question": "Verification of the regulatory guidance claims: primary text of SR 26-2 and its treatment of generative and agentic AI, plus the ECB Financial Stability Review and OCC Semiannual Risk Perspective statements",
+      "claim": "SR 26-2 and OCC Bulletin 2026-13 exclude generative AI and agentic AI models from the guidance's scope.",
+      "url": "https://inferensys.com/ai-governance/frameworks/financial-services-ai-rules/us-model-risk-guidance-sr-26-2/generative-and-agentic-ai-scope",
+      "snippet": "SR 26-2 and OCC Bulletin 2026-13 do not cover generative AI or agentic AI models."
+    },
+    {
+      "sub_question": "Verification of the regulatory guidance claims: primary text of SR 26-2 and its treatment of generative and agentic AI, plus the ECB Financial Stability Review and OCC Semiannual Risk Perspective statements",
+      "claim": "The OCC bulletin excludes generative and agentic AI models because they are described as \"novel and rapidly evolving.\"",
+      "url": "https://inferensys.com/ai-governance/frameworks/financial-services-ai-rules/us-model-risk-guidance-sr-26-2/generative-and-agentic-ai-scope",
+      "snippet": "OCC Bulletin 2026-13 excludes generative AI and agentic AI models from the guidance because they are \"novel and rapidly evolving,\""
+    },
+    {
+      "sub_question": "Documented failures, incidents, or independent research criticizing AI agents in bank fraud or AML operations, such as false-negative cases, explainability failures, or adversarial attacks on agents",
+      "claim": "An AI governance analysis of core banking fraud detection lists insufficient explainability as a cause of failure, where an investigator receives an alert but cannot understand the principal factors behind it.",
+      "url": "https://www.linkedin.com/pulse/ai-governance-core-banking-turning-fraud-detection-nagaraju-raju-lxvlf",
+      "snippet": "An investigator receives an alert but cannot understand the principal factors behind it."
+    },
+    {
+      "sub_question": "Documented failures, incidents, or independent research criticizing AI agents in bank fraud or AML operations, such as false-negative cases, explainability failures, or adversarial attacks on agents",
+      "claim": "The same analysis warns that weak human oversight can lead to automation bias, with investigators accepting AI recommendations without sufficient challenge.",
+      "url": "https://www.linkedin.com/pulse/ai-governance-core-banking-turning-fraud-detection-nagaraju-raju-lxvlf",
+      "snippet": "Automation bias develops, with investigators accepting AI recommendations without sufficient challenge."
+    },
+    {
+      "sub_question": "Independent verification of the Capgemini 84% and Gartner 60% false-positive/35% fraud-catch statistics, with original source",
+      "claim": "By 2028, 1 in 4 candidate profiles worldwide could be fake, according to a July 2025 report from Gartner.",
+      "url": "https://brighthire.com/blog/candidate-fraud-statistics-2026",
+      "snippet": "By 2028, 1 in 4 candidate profiles worldwide could be fake, according to a July 2025 report from Gartner."
+    },
+    {
+      "sub_question": "Independent verification of the Capgemini 84% and Gartner 60% false-positive/35% fraud-catch statistics, with original source",
+      "claim": "A Gartner survey of 3,000 job candidates found that 6% admitted to interview fraud, having either posed as someone else or had someone else pose as them.",
+      "url": "https://www.linkedin.com/posts/incodetech_incode-identityverification-hiringfraud-activity-7511516856575352832-0kQH",
+      "snippet": "In a Gartner survey of 3,000 job candidates, 6% admitted to interview fraud. They had either posed as someone else or had someone else pose as them."
+    },
+    {
+      "sub_question": "Independent verification of the Capgemini 84% and Gartner 60% false-positive/35% fraud-catch statistics, with original source",
+      "claim": "Generative AI-driven fraud accounts for more than 60% of the fraud attempts Incode detects, up from roughly 8% before 2022.",
+      "url": "https://www.facebook.com/incodetechnologies/posts/what-does-it-take-to-be-named-a-leader-in-the-gartner-magic-quadrant-for-identit/1649520057176231",
+      "snippet": "Generative AI-driven fraud now accounts for more than 60% of the fraud attempts Incode detects, up from roughly 8% before 2022."
+    },
+    {
+      "sub_question": "Named mid-size or regional US bank case studies of agentic AI in fraud or AML operations with deployment scope and reported outcomes",
+      "claim": "The FIS Financial Crimes AI Agent, built on Anthropic's Claude, had first deployments at BMO and Amalgamated Bank, and it takes hours of AML investigative work and compresses it into minutes.",
+      "url": "https://thinklytics.com/insights/why-94-percent-banks-piloting-ai-9-percent-ready",
+      "snippet": "The newest FS AI agent in market, the FIS Financial Crimes AI Agent built on Anthropic's Claude with first deployments at BMO and Amalgamated Bank, takes hours of AML investigative work and compresses it into minutes"
+    },
+    {
+      "sub_question": "Named mid-size or regional US bank case studies of agentic AI in fraud or AML operations with deployment scope and reported outcomes",
+      "claim": "Abrigo's AI helped Texas National Bank prevent $377,000 in check fraud within two months.",
+      "url": "https://www.intellectyx.ai/blog/real-ai-case-studies-banking-financial-services",
+      "snippet": "Abrigo's AI helped Texas National Bank prevent $377,000 in check fraud within two months."
+    },
+    {
+      "sub_question": "Named mid-size or regional US bank case studies of agentic AI in fraud or AML operations with deployment scope and reported outcomes",
+      "claim": "A regional bank had Intellectyx integrate real-time fraud agents with core banking, treasury, and SWIFT systems, enabling cash visibility and fraud monitoring simultaneously.",
+      "url": "https://www.intellectyx.ai/blog/real-ai-case-studies-banking-financial-services",
+      "snippet": "At a regional bank, Intellectyx integrated real-time fraud agents with core banking, treasury, and SWIFT systems enabling cash visibility and fraud monitoring simultaneously."
+    }
+  ],
+  "sources": {
+    "https://editorialge.com/agentic-ai-in-banking": "Agentic AI in Banking: Real-Time Fraud Prevention in 2026",
+    "https://thesiliconsavvy.com/how-us-banks-are-using-ai-agents-to-fight-fraud": "How US Banks Are Using AI Agents to Fight Fraud in 2026 - The Silicon Savvy",
+    "https://www.allaboutai.com/resources/ai-statistics/ai-in-banking": "AI in Banking 2026: The $34.58B Revolution Banks Aren\u2019t Ready For",
+    "https://stealthagents.com/research/ai-fraud-detection-statistics-2026": "AI Fraud Detection Statistics 2026: Savings | Stealth Agents",
+    "https://callsphere.ai/blog/agentic-ai-banking-fraud-detection-prevention": "Real-Time AI Agents for Banking Fraud Detection and Prevention",
+    "https://www.bankingnewsai.com/agentic-banking/regulation": "What Regulators Say About AI Agents in Banking (2026) | BankingNewsAI",
+    "https://opustechglobal.com/blog/agentic-ai-governance-fraud-case-management": "Agentic AI Governance for Fraud Case Management in Banking",
+    "https://www.aciworldwide.com/blog/2026-fraud-trends-banks-must-prepare-for#heading-1": "2026 Fraud trends banks must prepare for",
+    "https://www.tarrysingh.com/blog/the-agentic-ai-carve-out-why-us-and": "The agentic AI carve-out: why US and EU regulators are writing rules neither can enforce \u00b7 Tarry Singh",
+    "https://elliptic.co/insights/ai-agent-governance": "Regulators have made AI agent governance part of your job. Get certified for free in 90 minutes | Elliptic",
+    "https://www.linkedin.com/posts/abedini_modelriskmanagement-banking-riskmanagement-activity-7451782984766074880-8eqq": "On April 17, 2026, the Federal Reserve, OCC, and FDIC issued revised interagency guidance on model risk management: SR 26-2 / OCC Bulletin 2026-13.",
+    "https://www.linkedin.com/pulse/beyond-ai-alerts-how-agentic-reshaping-banking-fraud-detection-tijuf": "How Does Agentic AI Improve Banking Fraud and Underwriting?",
+    "https://inferensys.com/ai-governance/frameworks/financial-services-ai-rules/us-model-risk-guidance-sr-26-2/generative-and-agentic-ai-scope": "Does SR 26-2 cover generative AI and agentic AI? | Inference Systems",
+    "https://www.linkedin.com/pulse/ai-governance-core-banking-turning-fraud-detection-nagaraju-raju-lxvlf": "AI Governance in Core Banking: Turning Fraud Detection from Risk into Trust",
+    "https://brighthire.com/blog/candidate-fraud-statistics-2026": "Candidate Fraud Statistics 2026: Validated Data and Sources",
+    "https://www.facebook.com/incodetechnologies/posts/what-does-it-take-to-be-named-a-leader-in-the-gartner-magic-quadrant-for-identit/1649520057176231": "What does it take to be named a... - Incode Technologies",
+    "https://www.linkedin.com/posts/incodetech_incode-identityverification-hiringfraud-activity-7511516856575352832-0kQH": "Gartner Survey Reveals 6% of Candidates Admit to Interview Fraud | Incode posted on the topic | LinkedIn",
+    "https://www.intellectyx.ai/blog/real-ai-case-studies-banking-financial-services": "Real AI Case Studies in Banking & Financial Services (2026)",
+    "https://thinklytics.com/insights/why-94-percent-banks-piloting-ai-9-percent-ready": "Why 94% of Banks Are Piloting AI and Only 9.5% Are Ready | Thinklytics"
+  },
+  "verdict": "pass",
+  "errors": [],
+  "metrics": {
+    "citation_coverage": 0.64,
+    "support_rate": 0.4,
+    "sampled": 5,
+    "repaired_checked": 2,
+    "repaired_support_rate": 1.0
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 2,
+  "id": "q01",
+  "query": "How are mid-size banks using AI agents in fraud operations, and what are the main risks and limitations?",
+  "run_at": "2026-12-16 19:38",
+  "llm_cost_usd": 0.06158
+}

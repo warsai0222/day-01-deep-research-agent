@@ -1,0 +1,147 @@
+{
+  "report": "# Real-Time Payments and Fraud: Effects and Institutional Responses\n\n## Summary\n\nSeveral sources say instant payment rails raise fraud exposure, mainly because funds move before anyone can intervene. The evidence is mostly industry commentary, with a few figures: an EBA warning, UK APP fraud data, and a PYMNTS survey. Institutions are responding with real-time controls, payee verification and proposed liability rules. One source reports that adoption of adapted controls is limited [11]. One vendor, Volt Active Data, claims a 50% or greater reduction in fraud losses on real-time rails versus first-generation implementations [3].\n\n## How real-time rails have changed the fraud picture\n\nThe EBA warns that fraud risk can run up to 10 times higher on instant rails than on standard transfers [1]. The snippet gives no basis for that comparison, so it should be read as a regulator's warning rather than a measured outcome.\n\nBanks report increases in authorised push payment (APP) fraud, social engineering scams, and account takeovers that exploit real-time settlement [2]. Another source says APP fraud, account takeover, and synthetic identity fraud are all amplified by instant rails. Funds can move through multiple accounts and jurisdictions before the victim or their institution can react [4].\n\nThe UK figures show how large APP fraud has become. It rose by 40% between 2020 and 2021, with losses of GBP 583 million, almost half of the GBP 1.3 billion lost to fraud overall. It also exceeded card fraud in both 2021 and 2022 [6]. The snippet does not attribute this growth specifically to real-time rails.\n\n## Why speed is the core problem\n\nTwo mechanisms recur in the sources:\n\n- **Irrevocability.** Traditional post-transaction monitoring becomes ineffective when funds move instantly and cannot be recalled [2]. Batch or delayed scoring caught fraud later but let money leave the account before controls triggered [12].\n- **Rapid dispersal.** Once funds are transferred, they are quickly spread through mule accounts. These are often newly opened or lightly vetted accounts that receive and forward scam proceeds. The funds are often routed across borders and jurisdictions within minutes [7].\n\nAccount takeover follows a recognisable pattern. Attackers use stolen or phished credentials, SIM swaps, or malware to gain control. They then typically add new payees, adjust limits, and push out high-value RTP or FedNow payments to external accounts they control [5].\n\n## How institutions and regulators are responding\n\n**Payee verification.** Several jurisdictions are moving payee checks into everyday bank operations. These include Australia's $100 million Confirmation of Payee rollout, Singapore's expanded scam-account restriction powers, and the European Payments Council's Verification of Payee rulebook 1.1, effective 20 September 2026. One source describes this as moving payee checks out of a policy overlay and into day-to-day operations [8].\n\n**Liability and monitoring requirements.** A proposed payment-services regulation would make payment service providers liable for customer losses if they fail to put adequate fraud prevention in place. It also addresses refunds for bank-impersonation fraud and calls for stronger transaction monitoring. Other measures include broader fraud-data sharing and the use of AI where it helps detect risk [9]. This is a proposal, not an enacted rule, according to the snippet's wording.\n\n**Real-time decisioning.** Volt Active Data claims a 50% or greater reduction in fraud losses on real-time rails versus first-generation implementations. It attributes this to richer real-time state at the point of the fraud decision and to deploying new rule logic within hours of identifying an attack pattern [3]. This is a single vendor's claim, and the snippet does not describe how it was measured.\n\n## Gaps between risk and readiness\n\nAdoption of adapted controls appears limited. A PYMNTS Intelligence report found that just 24% of firms have adapted their fraud controls for real-time payments, although 57% say fraud attempts have risen over the past year [11]. The snippet does not describe the survey's sample.\n\nOne author argues that institutions are deploying fraud controls designed for ACH timelines on FedNow transactions. In this view, calling that \"integration\" is misleading: it is the same control running at the wrong speed, producing the illusion of coverage [10]. This is an opinion piece, not measured evidence. It is, however, consistent with a survey finding that just 24% of firms have adapted their fraud controls for real-time payments [11] and with the point that batch or delayed scoring let money leave the account before controls triggered [12].\n\n## What the evidence supports\n\n- Real-time rails compress the time available to stop fraud, and the sources consistently link this to APP fraud, social engineering, and account takeover [2][4].\n- Regulators are moving toward payee verification and possibly toward shifting liability to providers [8][9].\n- Controls built for slower payment timelines are described as inadequate on instant rails [2][10][12].\n\n## What we don't know\n\n- How much of the rise in fraud is caused by real-time rails, as opposed to broader fraud trends. The UK APP figures do not isolate that effect [6].\n- What the EBA's \"up to 10 times higher\" comparison is based on, and whether it holds across markets [1].\n- Whether the vendor-reported 50% reduction in fraud losses is reproducible or independently verified [3].\n- How the PYMNTS survey was designed, and whether its 24% and 57% figures generalise [11].\n- Whether payee verification schemes, liability proposals, and data-sharing measures will reduce losses. The sources describe their rollout or proposal, not their results [8][9].\n- Whether the proposed liability regime will be adopted in its current form [9].\n\n> **Verification: 1 issue(s) remain.**\n> - Not supported by its source (The snippet states the 50%+ fraud-loss reduction claim and the real-time rails versus first-generation comparison, but never names Volt Active Data or attributes the claim to a vendor, so the \"One vendor, Volt Active Data, claims\" part is unsupported.) In: \"One vendor, Volt Active Data, claims a 50% or greater reduction in fraud losses on real-time rails versus first-generation implementations [3].\"\n\n## Sources\n\n1. Pix & CoDi fraud: How instant payment scams evolve - <https://www.acoru.com/en/blog/pix-codi-and-the-evolution-of-instant-payment-fraud>\n2. The Future of Real-Time Payments: What Banks Need to Fix Before 2026: By Muhammad Qasim - <https://www.finextra.com/blogposting/30793/the-future-of-real-time-payments-what-banks-need-to-fix-before-2026>\n3. Real-Time Rails: FedNow, SEPA Instant, RTP, Pix, UPI - <https://www.voltactivedata.com/wp-content/uploads/2026/06/Volt_Real_Time_Rails_Industry-Brief.pdf>\n4. Mule Networks, Instant Payments, and the New Frontline of Payments Fraud in 2026 - <https://www.trustsphere.ai/post/mule-networks-instant-payments-and-the-new-frontline-of-payments-fraud-in-2026>\n5. RTP Fraud Prevention: Best Practices for Real-Time Payments Branch - <https://www.branch.io/resources/blog/rtp-fraud-prevention-best-practices-for-real-time-payments>\n6. Visa Lipis Advisors Real-Time Payments Whitepaper - <https://www.visa.com/vcom-assets/content/dam/VCOM/corporate/products/documents/visa-b2b-rtp-whitepaper.pdf>\n7. Authorized Push Payment (APP) Fraud in Modern Banking - <https://www.fingerprint.com/blog/authorized-push-payment-fraud>\n8. Payee Verification Goes Live, Fraud Controls Go In-Session, and AI Governance Moves Into the Control Plane \u00b7 RegTech & FraudTech | Drip - <https://joindrip.ai/industries/regtech-fraudtech/briefs/week-of-2026-11-16>\n9. Who Pays for Fraud? Regulators Are Rewriting the Rules. - <https://www.bottomline.com/resources/blog/who-pays-fraud-regulators-are-rewriting-rules>\n10. Fraud and Payments Are One System | The Instant Edge - <https://instantpaymentsmaven.substack.com/p/fraud-and-payments-are-one-system>\n11. Only 24% Have Real-Time Fraud Controls, PYMNTS Finds - Merchant Fraud Journal - <https://www.merchantfraudjournal.com/only-24-of-firms-have-adapted-fraud-controls-for-real-time-payments>\n12. When Fraud Controls Fail: Real-World Lessons - <https://knowledgeridge.com/expert-views/when-fraud-controls-fail-real-world-lessons>",
+  "seconds": 28.9,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 23781,
+      "output_tokens": 4938,
+      "total_tokens": 28719
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 236
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 5566,
+      "output_tokens": 2281,
+      "total_tokens": 7847
+    }
+  },
+  "searches": 4,
+  "findings": [
+    {
+      "sub_question": "How has the adoption of real-time payment systems (such as FedNow, Pix, UPI, and SEPA Instant) been linked to changes in payment fraud rates and fraud losses in recent reports?",
+      "claim": "The EBA warns fraud risk can run up to 10 times higher on instant rails than on standard transfers.",
+      "url": "https://www.acoru.com/en/blog/pix-codi-and-the-evolution-of-instant-payment-fraud",
+      "snippet": "EBA warns fraud risk can run up to 10 times higher on instant rails than on standard transfers"
+    },
+    {
+      "sub_question": "How has the adoption of real-time payment systems (such as FedNow, Pix, UPI, and SEPA Instant) been linked to changes in payment fraud rates and fraud losses in recent reports?",
+      "claim": "Banks are seeing increases in authorised push payment (APP) fraud, social engineering scams, and account takeovers exploiting real-time settlement.",
+      "url": "https://www.finextra.com/blogposting/30793/the-future-of-real-time-payments-what-banks-need-to-fix-before-2026",
+      "snippet": "Banks are seeing increases in:\n\nAuthorised push payment (APP) fraud\n\nSocial engineering scams\n\nAccount takeovers exploiting real-time settlement"
+    },
+    {
+      "sub_question": "How has the adoption of real-time payment systems (such as FedNow, Pix, UPI, and SEPA Instant) been linked to changes in payment fraud rates and fraud losses in recent reports?",
+      "claim": "Traditional post-transaction monitoring becomes ineffective when funds move instantly and cannot be recalled.",
+      "url": "https://www.finextra.com/blogposting/30793/the-future-of-real-time-payments-what-banks-need-to-fix-before-2026",
+      "snippet": "Traditional post-transaction monitoring becomes ineffective when funds move instantly and cannot be recalled."
+    },
+    {
+      "sub_question": "How has the adoption of real-time payment systems (such as FedNow, Pix, UPI, and SEPA Instant) been linked to changes in payment fraud rates and fraud losses in recent reports?",
+      "claim": "Volt Active Data claims a 50% or greater reduction in fraud losses on real-time rails versus first-generation implementations, attributed to richer real-time state at the point of the fraud decision and rule deployment within hours.",
+      "url": "https://www.voltactivedata.com/wp-content/uploads/2026/06/Volt_Real_Time_Rails_Industry-Brief.pdf",
+      "snippet": "50% or greater reduction in fraud losses on real-time rails versus first-generation implementations. The improvement comes from richer real-time state available at the point of the fraud decision and from the ability to deploy new rule logic within hours of a new attack pattern being identified."
+    },
+    {
+      "sub_question": "What types of scams and fraud, such as authorized push payment scams, account takeover, and mule account activity, have become more common on instant payment rails in recent years?",
+      "claim": "Authorized push payment fraud, account takeover, and synthetic identity fraud are all amplified by instant payment rails, where funds can be moved through multiple accounts and jurisdictions before the victim or their institution can react.",
+      "url": "https://www.trustsphere.ai/post/mule-networks-instant-payments-and-the-new-frontline-of-payments-fraud-in-2026",
+      "snippet": "Authorised push payment fraud, account takeover, and synthetic identity fraud are all amplified by instant payment rails, where funds can be moved through multiple accounts and jurisdictions before the victim or their institution can react."
+    },
+    {
+      "sub_question": "What types of scams and fraud, such as authorized push payment scams, account takeover, and mule account activity, have become more common on instant payment rails in recent years?",
+      "claim": "Account takeover attacks use stolen or phished credentials, SIM swaps, or malware to gain control of customer accounts and initiate instant transfers, after which attackers add new payees, adjust limits, and push out high-value RTP or FedNow payments to external accounts they control.",
+      "url": "https://www.branch.io/resources/blog/rtp-fraud-prevention-best-practices-for-real-time-payments",
+      "snippet": "Account takeover (ATO) attacks use stolen or phished credentials, subscriber identity module (SIM) swaps, or malware to gain control of customer accounts and initiate instant transfers. Once in, attackers typically add new payees, adjust limits, and push out high-value RTP or FedNow payments to external accounts they control."
+    },
+    {
+      "sub_question": "What types of scams and fraud, such as authorized push payment scams, account takeover, and mule account activity, have become more common on instant payment rails in recent years?",
+      "claim": "Authorized push payment fraud in the UK rose by 40% between 2020 and 2021, resulting in losses of GBP 583 million, and exceeded card fraud in both 2021 and 2022.",
+      "url": "https://www.visa.com/vcom-assets/content/dam/VCOM/corporate/products/documents/visa-b2b-rtp-whitepaper.pdf",
+      "snippet": "Authorized push payment fraud in the United Kingdom (UK) rose by 40% between 2020 and 2021, resulting in losses of GBP 583 million (USD 706 million).\u00b9 This was almost half of the total GBP 1.3 billion (USD 1.57 billion) lost to fraud. Furthermore, authorized push payment fraud exceeded card fraud in both 2021 and 2022."
+    },
+    {
+      "sub_question": "What types of scams and fraud, such as authorized push payment scams, account takeover, and mule account activity, have become more common on instant payment rails in recent years?",
+      "claim": "Once funds are transferred, they are rapidly dispersed through mule accounts, which are often newly opened or lightly vetted accounts used to receive and forward scam proceeds, and are often routed across borders and jurisdictions within minutes.",
+      "url": "https://www.fingerprint.com/blog/authorized-push-payment-fraud",
+      "snippet": "Once funds are transferred, they\u2019re rapidly dispersed through mule accounts, which are often newly opened or lightly vetted accounts used to receive and forward scam proceeds. Often, the scammed funds are routed across borders and jurisdictions within minutes."
+    },
+    {
+      "sub_question": "What measures are banks, payment operators, and regulators deploying in recent years to detect and prevent fraud on real-time payments, including confirmation of payee, AI-based monitoring, and transaction limits?",
+      "claim": "Australia's $100 million Confirmation of Payee rollout, Singapore's expanded scam-account restriction powers, and the European Payments Council's Verification of Payee rulebook 1.1, effective 20 September 2026, are pushing payee checks into day-to-day bank operations.",
+      "url": "https://joindrip.ai/industries/regtech-fraudtech/briefs/week-of-2026-11-16",
+      "snippet": "Australia\u2019s $100 million Confirmation of Payee rollout, Singapore\u2019s expanded scam-account restriction powers, and the European Payments Council\u2019s Verification of Payee rulebook 1.1, effective 20 September 2026, are pushing payee checks into day-to-day bank operations rather than leaving them as a policy overlay."
+    },
+    {
+      "sub_question": "What measures are banks, payment operators, and regulators deploying in recent years to detect and prevent fraud on real-time payments, including confirmation of payee, AI-based monitoring, and transaction limits?",
+      "claim": "A proposed payment-services regulation would make payment service providers liable for customer losses if they fail to put adequate fraud prevention in place, and calls for stronger transaction monitoring and the use of AI where it helps detect risk.",
+      "url": "https://www.bottomline.com/resources/blog/who-pays-fraud-regulators-are-rewriting-rules",
+      "snippet": "Under the proposal, payment service providers could be liable for customer losses if they fail to put adequate fraud prevention in place. It also addresses refunds for bank-impersonation fraud and calls for stronger transaction monitoring. Other measures include broader fraud-data sharing and the use of AI where it helps detect risk."
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations have been reported about fraud controls on real-time payment systems, such as reimbursement gaps, low effectiveness of protections, or evidence that fraud losses did not fall?",
+      "claim": "Institutions are deploying fraud controls designed for ACH timelines on FedNow transactions, and the author argues this produces the illusion of coverage rather than real integration.",
+      "url": "https://instantpaymentsmaven.substack.com/p/fraud-and-payments-are-one-system",
+      "snippet": "Institutions are deploying fraud controls designed for ACH timelines on FedNow transactions. They are calling it integration. It is not integration. It is the same control, running at the wrong speed, producing the illusion of coverage."
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations have been reported about fraud controls on real-time payment systems, such as reimbursement gaps, low effectiveness of protections, or evidence that fraud losses did not fall?",
+      "claim": "A PYMNTS Intelligence report found that just 24% of firms have adapted their fraud controls for real-time payments, even though 57% say fraud attempts have risen over the past year.",
+      "url": "https://www.merchantfraudjournal.com/only-24-of-firms-have-adapted-fraud-controls-for-real-time-payments",
+      "snippet": "A new PYMNTS Intelligence report finds that just 24% of firms have adapted their fraud controls for real-time payments, even though 57% say fraud attempts have risen over the past year."
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations have been reported about fraud controls on real-time payment systems, such as reimbursement gaps, low effectiveness of protections, or evidence that fraud losses did not fall?",
+      "claim": "Batch or delayed fraud scoring caught fraud later, but allowed money to leave the account before controls triggered.",
+      "url": "https://knowledgeridge.com/expert-views/when-fraud-controls-fail-real-world-lessons",
+      "snippet": "Batch or delayed scoring caught fraud later, but allowed money to leave the account before controls triggered."
+    }
+  ],
+  "sources": {
+    "https://www.acoru.com/en/blog/pix-codi-and-the-evolution-of-instant-payment-fraud": "Pix & CoDi fraud: How instant payment scams evolve",
+    "https://www.finextra.com/blogposting/30793/the-future-of-real-time-payments-what-banks-need-to-fix-before-2026": "The Future of Real-Time Payments: What Banks Need to Fix Before 2026: By Muhammad Qasim",
+    "https://www.voltactivedata.com/wp-content/uploads/2026/06/Volt_Real_Time_Rails_Industry-Brief.pdf": "Real-Time Rails: FedNow, SEPA Instant, RTP, Pix, UPI",
+    "https://www.fingerprint.com/blog/authorized-push-payment-fraud": "Authorized Push Payment (APP) Fraud in Modern Banking",
+    "https://www.trustsphere.ai/post/mule-networks-instant-payments-and-the-new-frontline-of-payments-fraud-in-2026": "Mule Networks, Instant Payments, and the New Frontline of Payments Fraud in 2026",
+    "https://www.branch.io/resources/blog/rtp-fraud-prevention-best-practices-for-real-time-payments": "RTP Fraud Prevention: Best Practices for Real-Time Payments Branch",
+    "https://www.visa.com/vcom-assets/content/dam/VCOM/corporate/products/documents/visa-b2b-rtp-whitepaper.pdf": "Visa Lipis Advisors Real-Time Payments Whitepaper",
+    "https://www.bottomline.com/resources/blog/who-pays-fraud-regulators-are-rewriting-rules": "Who Pays for Fraud? Regulators Are Rewriting the Rules.",
+    "https://joindrip.ai/industries/regtech-fraudtech/briefs/week-of-2026-11-16": "Payee Verification Goes Live, Fraud Controls Go In-Session, and AI Governance Moves Into the Control Plane \u00b7 RegTech & FraudTech | Drip",
+    "https://instantpaymentsmaven.substack.com/p/fraud-and-payments-are-one-system": "Fraud and Payments Are One System | The Instant Edge",
+    "https://www.merchantfraudjournal.com/only-24-of-firms-have-adapted-fraud-controls-for-real-time-payments": "Only 24% Have Real-Time Fraud Controls, PYMNTS Finds - Merchant Fraud Journal",
+    "https://knowledgeridge.com/expert-views/when-fraud-controls-fail-real-world-lessons": "When Fraud Controls Fail: Real-World Lessons"
+  },
+  "verdict": "fail",
+  "errors": [
+    "Not supported by its source (The snippet states the 50%+ fraud-loss reduction claim and the real-time rails versus first-generation comparison, but never names Volt Active Data or attributes the claim to a vendor, so the \"One vendor, Volt Active Data, claims\" part is unsupported.) In: \"One vendor, Volt Active Data, claims a 50% or greater reduction in fraud losses on real-time rails versus first-generation implementations [3].\""
+  ],
+  "metrics": {
+    "citation_coverage": 0.45,
+    "support_rate": 0.6,
+    "sampled": 5,
+    "repaired_checked": 2,
+    "repaired_support_rate": 0.5
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q04",
+  "query": "How have real-time payment systems affected fraud, and how are institutions responding?",
+  "run_at": "2026-12-16 19:39",
+  "llm_cost_usd": 0.03879
+}

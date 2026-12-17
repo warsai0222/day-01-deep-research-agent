@@ -1,0 +1,123 @@
+{
+  "report": "# Do AI Coding Assistants Make Developers More Productive?\n\n## Summary\n\nThe evidence is mixed and leans skeptical on net productivity, though it is thin and mostly secondary. Adoption is very high: one study reports 92.6% of surveyed developers use an AI coding assistant at least monthly [1]. Speed gains appear for junior developers in one cited study [6]. Other sources report no throughput improvement [5], more issues in AI-assisted code [7][8], and no measurable productivity return on a large corporate AI spend [3]. Most items here are snippets from summaries or commentary, not primary papers, so the conclusions below are tentative.\n\n## Adoption is widespread\n\nDX Research's February 2026 study covered 121,000 developers at more than 450 companies. It found that 92.6% use an AI coding assistant at least once a month [1]. This shows the tools are common. It does not show they make developers more productive. One source describes a \"dependency that resists the data,\" which suggests usage may continue regardless of measured outcomes [4].\n\n## Evidence for speed gains\n\nThe clearest positive finding concerns task speed and depends on experience. In the Microsoft/Accenture study, junior developers saw speed improvements of 35-39%, while senior developers saw gains of only 8-16% [6]. The source also says AI excels at boilerplate code, documentation, and test generation, but struggles with complex architectural decisions [6]. Together these suggest the benefit is concentrated in routine work and in less experienced developers. The figures come through a secondary source, so we cannot check how the studies measured speed.\n\n## Evidence for no gain or slower delivery\n\nSeveral sources point the other way:\n\n- A study by Uplevel found no meaningful improvements in pull request cycle time or throughput for developers using GitHub's Copilot over a three-month period [5].\n- One commentary argues that across experienced developers working on their own mature codebases, the net effect from mid-2025 through 2026 has been slower deliveries, more defects, and a dependency that resists the data [4]. This is a broad claim, and the snippet gives no study design or numbers.\n- Uber reportedly exhausted its entire 2026 AI budget within the first four months of the year. Its COO said publicly that the spending had not produced a measurable increase in projects or productivity [3]. This is a single company's account, and it is reported rather than confirmed.\n\nThese results do not contradict the junior-developer finding outright. The sources measure different things (task speed, pull request throughput, company-level output) in different populations. The sources that report gains are about junior developers [6], while the strongest negative claim is about experienced developers on mature codebases [4].\n\n## Code quality and security\n\nQuality findings complicate any speed gain. Liu (2026) analyzed 304,362 AI-authored commits from 6,275 GitHub repositories. The analysis found AI tools were a net positive for surface-level code quality but a net negative for bugs and security vulnerabilities [7]. On security, the analysis counted 24,607 issues introduced against 13,487 fixed, a net increase of 11,120. The source describes this as AI introducing 1.82 times as many security vulnerabilities as it resolves [7].\n\nCodeRabbit's December 2025 report examined 470 open-source GitHub pull requests, 320 AI-co-authored and 150 human-only. It found 10.83 issues per PR in the AI group against 6.45 in the human group [8]. This is a small sample of open-source projects, and the snippet does not say how issues were defined or whether the two groups were comparable.\n\nAnother source states that 2026 studies show AI-generated code is functionally correct but often algorithmically naive. It says this leads to more bug-fix cycles and higher long-term maintenance costs [2]. That source does not name the studies in the snippet we have, so we treat it as a general claim, not a measured result.\n\n## How to read this\n\nIf productivity means how fast a developer finishes a task, the Microsoft/Accenture study reported speed improvements of 35-39% for junior developers, compared with 8-16% for senior developers [6]. If instead it means delivered, maintainable software, the evidence is less favorable. Throughput showed no meaningful change in one study [5], and two analyses found more issues in AI-assisted code [7][8]. A further source argues that maintenance costs may rise later [2]. Extra bugs and bug-fix cycles could offset early speed gains, but none of the sources here tests that directly. Organization-level reports, such as Uber's, add that spending has not translated into measurable output [3].\n\n## What we don't know\n\n- Whether the Microsoft/Accenture speed gains hold up outside the conditions of that study. We only have a secondary summary of its results [6].\n- Whether the extra issues in AI-assisted code [7][8] outweigh any speed benefit once review, rework, and maintenance are counted. No source here measures that end to end.\n- How much of the quality gap reflects the tools and how much reflects which tasks or projects people use them on. The CodeRabbit snippet does not say whether the compared pull requests were similar [8].\n- Whether the Uplevel result, from a three-month window, would change over a longer period or with more experienced users [5].\n- Whether Uber's experience is typical. The report is of one company, and the snippet gives no detail on how productivity was measured [3].\n- Whether the broad claim of slower deliveries for experienced developers on mature codebases rests on rigorous data. The snippet cites no study design or figures [4].\n- How adoption relates to benefit. The 92.6% usage figure does not tell us whether developers who use the tools more are more productive [1].\n\n## Sources\n\n1. The AI Productivity Paradox: 93% Adoption, 10% Gains | sdlcnext.com - <https://www.sdlcnext.com/blog/ai-productivity-paradox>\n2. Will AI Coding Tools Make Developers Ignore Performance Optimization? - DEV Community - <https://dev.to/ail_akram_dcc5063c428734b/will-ai-coding-tools-make-developers-ignore-performance-optimization-3254>\n3. Will AI Coding Tools Kill Performance Optimization? - <https://www.hustletoai.com/blog/ai-coding-6/ai-coding-tools-performance-optimization-98>\n4. The AI Developer Productivity Paradox | Answer | Studio Global AI - <https://www.studioglobal.ai/discover/answers/what-does-recent-research-reveal-about-the-6a1b9e101229ebf8620fff2d>\n5. What is AI Coding Assistants? Roles, Risks & Reality in 2026 - <https://nlocoding.com/en/blog/what-is-ai-coding-assistants>\n6. Do AI Coding Assistants Really Save Time, Money and Effort? - <https://www.faros.ai/blog/are-ai-coding-assistants-really-saving>\n7. Technical Debt in AI-Generated Code: Liu (2026) | Anthony West - <https://anthonywest.co.uk/explainers/folders/ai-engineering/2026-04-24_liu_ai-code-technical-debt_explainer>\n8. AI Coding Statistics 2026: Adoption, Productivity, Quality - <https://www.you-source.com/blogs/ai-coding-statistics-2026>",
+  "seconds": 39.4,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 27221,
+      "output_tokens": 5044,
+      "total_tokens": 32265
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 554
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 3909,
+      "output_tokens": 2503,
+      "total_tokens": 6412
+    }
+  },
+  "searches": 5,
+  "findings": [
+    {
+      "sub_question": "What do recent field studies and industry surveys report about AI coding assistant adoption and self-reported developer productivity gains?",
+      "claim": "Across 121,000 developers at 450+ companies, 92.6% use an AI coding assistant at least once a month, according to DX Research's February 2026 study.",
+      "url": "https://www.sdlcnext.com/blog/ai-productivity-paradox",
+      "snippet": "Across 121,000 developers at 450+ companies, 92.6% use an AI coding assistant at least once a month."
+    },
+    {
+      "sub_question": "What criticism, failures, or counter-evidence exist showing AI coding assistants fail to improve developer productivity or introduce hidden costs such as bugs, rework, or slower review?",
+      "claim": "Studies in 2026 show AI-generated code is functionally correct but often algorithmically naive, leading to more bug-fix cycles and higher long-term maintenance costs.",
+      "url": "https://dev.to/ail_akram_dcc5063c428734b/will-ai-coding-tools-make-developers-ignore-performance-optimization-3254",
+      "snippet": "Studies in 2026 show AI-generated code is functionally correct but often algorithmically naive, leading to more bug-fix cycles and higher long-term maintenance costs."
+    },
+    {
+      "sub_question": "What criticism, failures, or counter-evidence exist showing AI coding assistants fail to improve developer productivity or introduce hidden costs such as bugs, rework, or slower review?",
+      "claim": "Uber reportedly exhausted its 2026 AI budget within the first four months, and its COO said the spending hadn't produced a measurable increase in projects or productivity.",
+      "url": "https://www.hustletoai.com/blog/ai-coding-6/ai-coding-tools-performance-optimization-98",
+      "snippet": "Uber reportedly blew through its entire 2026 AI budget within the first four months of the year, and COO Andrew Macdonald said publicly that the spending hadn't produced a measurable increase in projects or productivity."
+    },
+    {
+      "sub_question": "What criticism, failures, or counter-evidence exist showing AI coding assistants fail to improve developer productivity or introduce hidden costs such as bugs, rework, or slower review?",
+      "claim": "Across the broader population of experienced developers working on their own mature codebases, the net effect in mid-2025 through 2026 has been slower deliveries, more defects, and a dependency that resists the data.",
+      "url": "https://www.studioglobal.ai/discover/answers/what-does-recent-research-reveal-about-the-6a1b9e101229ebf8620fff2d",
+      "snippet": "But across the broader population of experienced developers working on their own mature codebases, the net effect in mid-2025 through 2026 has been slower deliveries, more defects, and a dependency that resists the data."
+    },
+    {
+      "sub_question": "What criticism, failures, or counter-evidence exist showing AI coding assistants fail to improve developer productivity or introduce hidden costs such as bugs, rework, or slower review?",
+      "claim": "A study by Uplevel found no meaningful improvements in pull request cycle time or throughput for developers using GitHub's Copilot over a three-month period.",
+      "url": "https://nlocoding.com/en/blog/what-is-ai-coding-assistants",
+      "snippet": "A study by Uplevel found no meaningful improvements in pull request cycle time or throughput for developers using GitHub\u2019s Copilot over a three-month period (techspot.com)."
+    },
+    {
+      "sub_question": "How do AI coding assistant effects on developer productivity vary by experience level, task type, or codebase complexity?",
+      "claim": "Junior developers in the Microsoft/Accenture study saw 35-39% speed improvements, while senior developers saw only 8-16% gains.",
+      "url": "https://www.faros.ai/blog/are-ai-coding-assistants-really-saving",
+      "snippet": "junior developers in the Microsoft/Accenture study saw 35-39% speed improvements, while senior developers saw only 8-16% gains."
+    },
+    {
+      "sub_question": "How do AI coding assistant effects on developer productivity vary by experience level, task type, or codebase complexity?",
+      "claim": "AI excels at boilerplate code, documentation, and test generation but struggles with complex architectural decisions.",
+      "url": "https://www.faros.ai/blog/are-ai-coding-assistants-really-saving",
+      "snippet": "AI excels at boilerplate code, documentation, and test generation but struggles with complex architectural decisions."
+    },
+    {
+      "sub_question": "What do recent studies measure about code quality, security vulnerabilities, or maintainability in code produced with AI coding assistants?",
+      "claim": "Liu (2026) analyzed 304,362 AI-authored commits from 6,275 GitHub repositories and found AI tools are a net positive for surface-level code quality but a net negative for bugs and security vulnerabilities.",
+      "url": "https://anthonywest.co.uk/explainers/folders/ai-engineering/2026-04-24_liu_ai-code-technical-debt_explainer",
+      "snippet": "Across 304,362 AI-authored commits from 6,275 GitHub repositories, AI tools are a net positive for surface-level code quality but a net negative for bugs and security vulnerabilities"
+    },
+    {
+      "sub_question": "What do recent studies measure about code quality, security vulnerabilities, or maintainability in code produced with AI coding assistants?",
+      "claim": "In the Liu (2026) analysis, AI introduced 24,607 security issues versus 13,487 fixed, which the source describes as AI introducing 1.82 times as many security vulnerabilities as it resolves.",
+      "url": "https://anthonywest.co.uk/explainers/folders/ai-engineering/2026-04-24_liu_ai-code-technical-debt_explainer",
+      "snippet": "For security issues, the gap is wider still: 24,607 introduced versus 13,487 fixed, a net increase of 11,120. AI introduces 1.82 times as many security vulnerabilities as it resolves."
+    },
+    {
+      "sub_question": "What do recent studies measure about code quality, security vulnerabilities, or maintainability in code produced with AI coding assistants?",
+      "claim": "CodeRabbit's December 2025 report examined 470 open-source GitHub pull requests and found 10.83 issues per PR in AI-co-authored PRs versus 6.45 in human-only PRs.",
+      "url": "https://www.you-source.com/blogs/ai-coding-statistics-2026",
+      "snippet": "CodeRabbit's December 2025 report examined 470 open-source GitHub pull requests, 320 AI-co-authored and 150 human-only, and found 10.83 issues per PR in the AI group against 6.45 in the human group"
+    }
+  ],
+  "sources": {
+    "https://www.sdlcnext.com/blog/ai-productivity-paradox": "The AI Productivity Paradox: 93% Adoption, 10% Gains | sdlcnext.com",
+    "https://dev.to/ail_akram_dcc5063c428734b/will-ai-coding-tools-make-developers-ignore-performance-optimization-3254": "Will AI Coding Tools Make Developers Ignore Performance Optimization? - DEV Community",
+    "https://www.hustletoai.com/blog/ai-coding-6/ai-coding-tools-performance-optimization-98": "Will AI Coding Tools Kill Performance Optimization?",
+    "https://www.studioglobal.ai/discover/answers/what-does-recent-research-reveal-about-the-6a1b9e101229ebf8620fff2d": "The AI Developer Productivity Paradox | Answer | Studio Global AI",
+    "https://nlocoding.com/en/blog/what-is-ai-coding-assistants": "What is AI Coding Assistants? Roles, Risks & Reality in 2026",
+    "https://www.faros.ai/blog/are-ai-coding-assistants-really-saving": "Do AI Coding Assistants Really Save Time, Money and Effort?",
+    "https://anthonywest.co.uk/explainers/folders/ai-engineering/2026-04-24_liu_ai-code-technical-debt_explainer": "Technical Debt in AI-Generated Code: Liu (2026) | Anthony West",
+    "https://www.you-source.com/blogs/ai-coding-statistics-2026": "AI Coding Statistics 2026: Adoption, Productivity, Quality"
+  },
+  "verdict": "pass",
+  "errors": [],
+  "metrics": {
+    "citation_coverage": 0.46,
+    "support_rate": 0.8,
+    "sampled": 5,
+    "repaired_checked": 1,
+    "repaired_support_rate": 1.0
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q12",
+  "query": "Do AI coding assistants make software developers more productive?",
+  "run_at": "2026-12-16 19:46",
+  "llm_cost_usd": 0.03809
+}

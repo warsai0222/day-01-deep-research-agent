@@ -1,0 +1,64 @@
+{
+  "query": "How much energy and water do AI data centers use, and how reliable are the estimates?",
+  "report": "# Research Report: Energy and Water Use of AI Data Centers\n\n## Summary\n\nAI data centers are a growing share of global electricity demand, but the numbers are less precise than headline figures suggest. Global totals come from the International Energy Agency (IEA), which models data centers as a whole rather than AI alone. Water estimates are more fragile: they depend on whether indirect water used by power plants is counted, on local cooling designs, and on assumptions about workloads. Per-query and per-training figures come from a small number of academic studies and are often extrapolated from limited data. The broad picture (rapid growth, with AI as the main driver) is well supported. Specific numbers, especially for water and individual AI queries, should be treated as order-of-magnitude estimates.\n\n## Key Findings\n\n**Electricity**\n- The IEA estimates all data centers used about **415 TWh** of electricity in 2024, roughly **1.5%** of global electricity demand.\n- A later IEA update reportedly puts 2025 use at about **485 TWh**, with a 2030 base case of about **945\u2013950 TWh**, or roughly 3% of global demand. The projections vary slightly across the IEA reports cited, which suggests the forecast has a range of uncertainty.\n- AI-focused data centers are projected to roughly triple within the total. AI is the main driver of growth, but it is not the only one, since cloud services and other digital demand also contribute.\n- Demand is geographically concentrated, which creates local grid pressures even when the global share is small.\n\n**Water**\n- Lawrence Berkeley National Laboratory (LBNL) estimates that U.S. data centers directly consumed about **66 billion liters** of water on-site in 2023.\n- Separately, LBNL estimates that the electricity these facilities used is linked to nearly **800 billion liters** of water consumption at power plants. These are two distinct modeled estimates, and summing them or comparing them without care can mislead.\n- A UC Riverside-linked study (as summarized by Layer3 Labs) estimates that 10\u201350 AI responses use about **half a liter** of water, counting both cooling and power-generation water. The same team estimated GPT-3 training in Microsoft's U.S. data centers used about **700,000 liters**. (The source snippet is truncated, so the exact figure should be checked against the original paper.)\n\n**Reliability and Caveats**\n- **Scope ambiguity:** Many global figures cover all data centers, not AI specifically. AI's share must be inferred from projections and assumptions.\n- **Direct vs. indirect water:** On-site cooling water and power-plant water can differ by orders of magnitude depending on the local electricity mix and cooling technology. Reports that mix the two can produce inconsistent headlines.\n- **Per-query estimates:** These rely on assumed hardware, utilization, model size, and data center efficiency. They vary widely across studies and are sensitive to these inputs.\n- **Corporate disclosure:** Companies report energy and water use unevenly, and many do not break out AI workloads. This limits independent verification.\n- **Secondary sourcing:** Several figures reach the public through blogs and explainers. Where possible, verify against primary sources (IEA reports, LBNL reports, peer-reviewed papers).\n- **Forecast uncertainty:** Projections for 2030 depend on chip efficiency gains, adoption rates, and policy, and they have been revised in past reports.\n\n## Sources\n\n1. Bytegrams, \"The AI Water Use Problem: Data Centres, Water and Evidence.\" https://bytegrams.com/blog/ai-water-use-problem-data-centers\n2. CTAIO, \"AI Data Center Power Demand and Water Usage (2026).\" https://www.ctaio.dev/en/ai-infrastructure/ai-data-center-power-and-water\n3. Horus Valley, \"Why AI Data Centers Use So Much Electricity and Water.\" https://www.horusvalley.com/en/why-ai-data-centers-use-so-much-electricity-and-water\n4. YouTube, \"How Much Water Do AI Data Centers Actually Use?\" (citing Lawrence Berkeley National Laboratory). https://www.youtube.com/watch?v=Z_eZxfsmeBk\n5. Layer3 Labs, \"How Much Energy Does AI Use? The Real 2026 Numbers.\" https://www.layer3labs.io/guides/how-much-energy-does-ai-use\n\n**Primary sources referenced but not directly consulted:** IEA, *Energy and AI* (2025) and *Key Questions on Energy and AI* (2026 update); LBNL, U.S. data center energy and water report (2024); UC Riverside-linked study on AI water footprints (Li et al., \"Making AI Less 'Thirsty'\").",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1298,
+      "output_tokens": 2132,
+      "total_tokens": 3430,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 11.5,
+  "search_results": [
+    {
+      "url": "https://bytegrams.com/blog/ai-water-use-problem-data-centers",
+      "title": "The AI Water Use Problem: Data Centres, Water and Evidence",
+      "score": 0.77814394,
+      "content": "# The AI Water Use Problem: What Data Centres Consume, What the Numbers Miss, and What Should Change\n## The scale: electricity is the first clue\nThe International Energy Agency (IEA) estimates that data centres used about 415 terawatt-hours (TWh) of electricity globally in 2024 \u2014 roughly 1.5% of world electricity demand. Its base case projects about 945 TWh in 2030. That more-than-doubling is driven by AI alongside cloud services and other digital demand. The IEA also stresses concentration: nearly half of United States data-centre capacity sits in five regional clusters. [...] US data make the acceleration tangible. Lawrence Berkeley National Laboratory (LBNL) estimates that US data centres consumed 176 TWh in 2023, or 4.4% of US electricity consumption. Its 2028 scenarios span 325\u2013580 TWh \u2014 a wide interval that reflects real uncertainty about GPU shipments, utilisation and cooling. This is a useful corrective to claims of certainty: the infrastructure race is fast enough that responsible analysts should show ranges. [...] \n## What the evidence says \u2014 and what it does not\nLBNL estimates direct US data-centre water consumption rose from 21.2 billion litres in 2014 to 66 billion litres in 2023. It also estimates average site water-use effectiveness at just over 0.36 litres per kilowatt-hour through 2023, increasing to 0.45\u20130.48 L/kWh in its 2028 scenarios as hyperscale and liquid-cooled systems grow. Those are large aggregate figures, but they are not a universal conversion factor for ChatGPT, image generation or a Google search.",
+      "raw_content": null,
+      "id": "c7d2de-00"
+    },
+    {
+      "url": "https://www.ctaio.dev/en/ai-infrastructure/ai-data-center-power-and-water",
+      "title": "AI Data Center Power Demand and Water Usage (2026) | CTAIO",
+      "score": 0.7676898,
+      "content": "# AI data center power demand and water use: the numbers that hold up\n## Electricity: the global picture\nThe most-cited global source is the International Energy Agency. Its April 2026 update, Key Questions on Energy and AI, estimates that data centers used about 485 TWh of electricity in 2025, up from about 415 TWh in 2024, and projects about 950 TWh by 2030. That is around 3% of global electricity demand by 2030. Within the total, AI-focused data centers roughly triple.\n\nTwo things about that projection matter more than the headline. [...] \n## Per prompt: the number people ask about\nIt estimated the median Gemini Apps text prompt at about 0.24 Wh of energy and 0.26 mL of water, counting idle capacity and data center overhead, not only the accelerator. It also reported a 33-fold drop in energy per median prompt over one year. Two caveats: it is a median text prompt, not an image, a video or a long agentic coding session, and it is Google measuring Google. It is still more useful than estimates that divide a guessed total by a guessed number of queries. [...] \n## Frequently asked questions\n### How much power does AI use?\nThe IEA estimates all data centers used about 485 TWh of electricity in 2025 and projects about 950 TWh by 2030, with AI-focused data centers growing fastest. At the level of a single request, Google reported in August 2025 that the median Gemini Apps text prompt used about 0.24 Wh, including idle capacity and data center overhead. Training runs and long agentic sessions use far more per task.",
+      "raw_content": null,
+      "id": "4d4830-01"
+    },
+    {
+      "url": "https://www.horusvalley.com/en/why-ai-data-centers-use-so-much-electricity-and-water",
+      "title": "Why AI Data Centers Use So Much Electricity and Water",
+      "score": 0.7547343,
+      "content": "# Why AI Data Centers Use So Much Electricity and Water\n## What the latest global electricity numbers actually say\nThe International Energy Agency estimated that all data centers\u2014not AI alone\u2014consumed about 415 terawatt-hours (TWh) of electricity worldwide in 2024, around 1.5% of global electricity use. In its 2025 Energy and AI report, the IEA projected roughly 945 TWh by 2030 in a base case. The IEA's subsequent Key Questions on Energy and AI analysis updated its central outlook to around 950 TWh in 2030, from an estimated 485 TWh in 2025. These are scenario projections, not guaranteed outcomes. [...] \n## Why the United States is a useful case study\nData-center demand is geographically concentrated, so national and regional grids can experience pressure even when the global share remains modest. A June 2026 update from Lawrence Berkeley National Laboratory estimated U.S. data centers used 192 TWh in 2024, or about 4.7% of U.S. electricity. Its reference-case projection for 2028 was 464 TWh. The report estimated data centers could reach 11.8% of U.S. electricity by 2030 in its central scenario, with a range of 9.5% to 15.3%. [...] \n## Does every AI question use a bottle of water?\nNo universal per-prompt number can be treated as a reliable fact. Such estimates require assumptions about the model, response length, location, cooling technology, time of day, electricity mix, allocation of training costs, and whether indirect water use at power plants is counted. A short text answer on an efficient server is not equivalent to generating a long video or running a complex multi-step workflow.",
+      "raw_content": null,
+      "id": "ff3ca8-02"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Z_eZxfsmeBk",
+      "title": "How Much Water Do AI Data Centers Actually Use?",
+      "score": 0.74706274,
+      "content": "# How Much Water Do AI Data Centers Actually Use?\nFor all U.S. data centers in 2023 (not just AI ones), Lawrence Berkeley National Laboratory estimates about 66 billion liters of direct on-site consumption and nearly 800 billion liters linked to their electricity: two separate modeled estimates, not one total. [...] \n## Transcript\nLawrence Berkeley National Laboratory estimates [music] that in 2023 they directly consumed about 66 billion lers of water on site. [music] The electricity they used was linked to nearly 800 billion L consumed at power plants. Those are modeled estimates [music] and they are two separate meters, not one total. and per unit of computing work. [...] Now the national anchor Lawrence Berkeley National Laboratory or LBNL estimates that all US data centers directly consumed about 66 billion L on site in 2023 up from about 21.2 billion L in 2014. Same boundary [music] roughly tripled. Much of it comes from hypers scale facilities. the giant sites of large [music] cloud companies. But hypers scale doesn't mean AI only. These sites run many kinds of work.",
+      "raw_content": null,
+      "id": "afb23f-03"
+    },
+    {
+      "url": "https://www.layer3labs.io/guides/how-much-energy-does-ai-use",
+      "title": "How Much Energy Does AI Use? The Real 2026 Numbers",
+      "score": 0.7439129,
+      "content": "# How Much Energy Does AI Use?\n## The Water Side: How Much Water Does AI Use?\nAI also uses water, mainly to cool the servers and to generate the electricity they run on. This part gets far less attention than power.\n\nResearchers at UC Riverside estimate that a short set of 10 to 50 AI responses can use about half a liter of fresh water. That counts both cooling and power-plant water.\n\nTraining is thirstier still. The same team estimated GPT-3 training in Microsoft US data centers used about 700,000 liters of fresh water.",
+      "raw_content": null,
+      "id": "648d82-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q15",
+  "run_at": "2026-12-16 19:48",
+  "llm_cost_usd": 0.0012
+}

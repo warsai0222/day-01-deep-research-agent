@@ -1,0 +1,64 @@
+{
+  "query": "What are the most significant AI security risks that have emerged recently, such as prompt injection, agent hijacking and data leaks, and how are organizations responding?",
+  "report": "# AI Security Risks in 2026: Prompt Injection, Agent Hijacking, and Data Leaks\n\n## Summary\n\nSecurity risks from AI systems, especially autonomous AI agents, have grown quickly. Prompt injection is the most cited threat. It exploits the fact that language models process instructions and data in the same channel, so it cannot be fixed like a conventional software bug. Sources also point to over-privileged agents, malicious tool integrations (notably MCP servers), and sensitive data leakage as major concerns. Organizations are responding with identity-aware least-privilege access, input and output controls, runtime monitoring, human approval for high-impact actions, and new vendor products that protect at the agent execution layer. The sources are mostly vendor blogs and practitioner commentary, so they indicate direction more than measured prevalence.\n\n## Key Findings\n\n**Prompt injection is the leading risk**\n- Malicious instructions hidden in content an AI system reads can change its behavior. One source calls it \"the attack that needs no exploit code.\"\n- One source argues the risk is structural: transformer-based models do not cleanly separate instructions from data, so it cannot simply be patched out until architectures change.\n- Reported real-world cases include CVE-2025-53773, where hidden prompt injection in pull request descriptions enabled remote code execution in GitHub Copilot (CVSS 9.6), and EchoLeak, a zero-click prompt injection in Microsoft 365 Copilot that could silently exfiltrate enterprise data.\n\n**Agent hijacking and over-privileged agents**\n- Agents with live API keys and broad permissions become high-value targets. A hijacked agent can act with the access it already holds.\n- Malicious Model Context Protocol (MCP) servers are described as one of the fastest-growing attack vectors, creating a supply chain problem at the tool-integration layer.\n\n**Data leakage and exposure**\n- Sensitive data leakage, cross-tenant data leakage, and model data extraction are repeatedly named.\n- RAG (retrieval-augmented generation) poisoning, where attackers corrupt the documents an AI retrieves, is cited as a distinct threat.\n- Exposed AI APIs, identities, and \"shadow AI\" (unsanctioned AI tools used by employees) expand the attack surface.\n\n**Broader threat landscape**\n- Other risks include deepfake-driven social engineering and fraud, data poisoning, adversarial attacks, model supply chain compromise, and AI-generated or self-mutating malware.\n- Sources argue that traditional firewalls, DLP, and EDR tools catch bad files and logins but miss many AI-specific attacks.\n\n**Organizational and vendor responses**\n- **Vendors:** CrowdStrike and Cisco both moved in early 2026 to address these risks at the execution layer. Cisco's AI Defense expanded in February 2026 with runtime protections against tool abuse and MCP supply chain manipulation.\n- **Architectural controls:** least-privilege and identity-aware access for agents, so compromised agents have limited blast radius.\n- **Process controls:** input and output filtering, runtime monitoring, and human approval for high-impact actions.\n- **Governance:** treating AI systems as a distinct security domain rather than extending existing controls unchanged.\n\n**Limitations of the evidence**\n- Most sources are vendor or practitioner content, which may overstate urgency or favor particular products.\n- The sources don't provide independent data on how widely these controls are deployed or how effective they are.\n- CVE details should be verified against the National Vulnerability Database before being relied on.\n\n## Sources\n\n1. Owadokun, T. \"What Are the 4 Biggest AI Agent Security Risks in 2026?\" Substack. https://tosinowadokun.substack.com/p/what-are-the-4-biggest-ai-agent-security\n2. \"Top AI Security Threats in 2026 (And How to Defend Against Them).\" Practical DevSecOps. https://www.practical-devsecops.com/top-ai-security-threats-in-2026-and-how-to-defend-against-them\n3. \"Top AI Security Vulnerabilities in 2026.\" Cycode. https://cycode.com/blog/ai-security-vulnerabilities\n4. \"AI Security Risks: Top 10 and How to Defend Against Them.\" Upwind. https://www.upwind.io/glossary/ai-security-risks\n5. \"AI Agent Security Practices 2026: Prompt Injection, MCP Risks & Data Leaks.\" TechStoriess. https://www.techstoriess.com/ai-agent-security-practices-2026-prompt-injection-mcp-risks-data-leaks",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1395,
+      "output_tokens": 2126,
+      "total_tokens": 3521,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 11.3,
+  "search_results": [
+    {
+      "url": "https://tosinowadokun.substack.com/p/what-are-the-4-biggest-ai-agent-security",
+      "title": "What Are the 4 Biggest AI Agent Security Risks in 2026?",
+      "score": 0.7148271,
+      "content": "# What Are the 4 Biggest AI Agent Security Risks in 2026?\n## Risk 1: Prompt Injection \u2014 The Attack That Needs No Exploit Code\n> CrowdStrike and Cisco both moved in early 2026 to address this specifically at the execution layer. Cisco\u2019s AI Defense expanded in February 2026 to add runtime protections against tool abuse and supply chain manipulation at the MCP layer. This is not fringe vendor movement. This is core enterprise security infrastructure shifting because the existing stack does not cover this attack surface.\n\nWhat Actually Mitigates This [...] What Actually Mitigates This\n- Run agent outputs through an inspection layer before delivery \u2014 flag URL generation containing credential-like patterns before they reach a messaging platform\n- Instrument the full input-to-output chain so injected payloads are visible in traces even when they produce no obvious anomaly in tool call patterns [...] \nFull technical breakdown: 7 Fixes for the Indirect Prompt Injection Vulnerability That\u2019s Silently Leaking Agent Secrets\n\n## Risk 2: Over Permissioned Agents \u2014 The Blast Radius Problem\n\nThe average organisation now manages 37 deployed agents. That number grows every quarter as individual product and engineering teams spin up automation without central review. Each of those agents has credentials. Most of those credentials have more access than the agent\u2019s actual tasks require.",
+      "raw_content": null,
+      "id": "8ff726-00"
+    },
+    {
+      "url": "https://www.practical-devsecops.com/top-ai-security-threats-in-2026-and-how-to-defend-against-them",
+      "title": "Top AI Security Threats in 2026 (And How to Defend Against Them) - Practical DevSecOps",
+      "content": "That\u2019s the blind spot in 2026: deepfake social engineering, adversarial attacks, data poisoning, self-mutating malware, model data extraction, and fastest-growing of all, prompt injection through malicious MCP servers. Firewalls, DLP, and EDR catch bad files and logins, not this. AI needs identity-aware, least-privilege security built for it from the start, before a hijacked agent with live API keys becomes the way in. [...] \n# Emerging 2026 Risk: Agentic AI and MCP Supply Chain Attacks\n|  |  |  |\n|---|---|---|\n| Emerging risk | What it looks like | Why traditional tools miss it |\n| Prompt injection | Hidden instructions in a document, email, or webpage hijack an agent\u2019s behavior | DLP and firewalls read syntax, not semantic intent |\n| Excessive agent permissions | A compromised or manipulated agent has broad standing access | IAM was built for human logins, not autonomous agents |",
+      "score": 0.6970936,
+      "raw_content": null,
+      "id": "ab1385-01"
+    },
+    {
+      "url": "https://cycode.com/blog/ai-security-vulnerabilities",
+      "title": "Top AI Security Vulnerabilities in 2026 | Cycode",
+      "content": "# Top AI security vulnerabilities to watch out for in 2026\n## What Are AI Risks in Cybersecurity?\n### 1. Prompt Injection\nIn 2026, vulnerability CVE-2025-53773 revealed that hidden prompt injection in pull request descriptions enabled remote code execution with GitHub Copilot, with a CVSS score of 9.6. The EchoLeak vulnerability found in Microsoft 365 Copilot demonstrated that a zero-click prompt injection could access and silently exfiltrate enterprise data. When AI agents think independently and have access to full systems, prompt injection is no longer just a chatbot trick, but rather a tangible attack vector.",
+      "score": 0.68815416,
+      "raw_content": null,
+      "id": "59eafa-02"
+    },
+    {
+      "url": "https://www.upwind.io/glossary/ai-security-risks",
+      "title": "AI Security Risks: Top 10 and How to Defend Against Them",
+      "score": 0.6859495,
+      "content": "The top AI security risks in 2026 are prompt injection, over-privileged AI agents, sensitive data leakage, RAG poisoning, model supply chain compromise, shadow AI, exposed AI APIs and identities, cross-tenant data leakage, deepfake-driven fraud and AI-generated malware. Defending against them takes least privilege, input and output controls, runtime monitoring and human approval for high-impact actions. [...] \n- \u2713Prompt injection and over-privileged AI agents rank highest in 2026 because they are easy to attempt, hard to fully prevent and can turn a chatbot into a data exfiltration tool.\n- \u2713Many damaging AI attack paths run through ordinary cloud weaknesses, such as exposed endpoints, broad IAM roles and unmonitored APIs, rather than exotic model attacks.",
+      "raw_content": null,
+      "id": "fb643d-03"
+    },
+    {
+      "url": "https://www.techstoriess.com/ai-agent-security-practices-2026-prompt-injection-mcp-risks-data-leaks",
+      "title": "AI Agent Security Practices 2026: Prompt Injection, MCP Risks & Data Leaks - TechStoriess.com",
+      "score": 0.68320817,
+      "content": "# AI Agent Security Practices 2026: Prompt Injection, MCP Risks & Data Leaks\n## Prompt Injection: Still the Top Risk, Now at Production Scale\n### Why prompt injection cannot be patched\nThis is not a bug in a specific implementation; it is a property of how transformer-based language models process input. Until models develop more robust architectural separation between instruction and data contexts, this category of risk remains structural.\n\n### 2025 CVE evidence: prompt injection at production scale\n\nTwo 2025 CVEs illustrate that this is no longer a theoretical concern: [...] \n### Five controls that reduce prompt injection exposure\n1. OWASP acknowledges that prompt injection cannot be fully eliminated. Enterprises should implement overlapping controls to limit the blast radius of any successful injection\n2. Input/output sandboxing. Isolate the agent\u2019s execution environment so that even a successful injection cannot reach credentials, memory, or network endpoints outside the agent\u2019s designated operational scope. [...] \n3. Semantic filtering on retrieved content. Apply classifiers that flag instruction-like patterns in documents, web pages, and tool outputs before they enter the agent\u2019s context window. This will not catch all injections, but it reduces the volume of successful attempts reaching the model.\n4. Output monitoring for anomalous behavior. Deploy behavioral baselines t",
+      "raw_content": null,
+      "id": "ead9e3-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q11",
+  "run_at": "2026-12-16 19:45",
+  "llm_cost_usd": 0.0012
+}

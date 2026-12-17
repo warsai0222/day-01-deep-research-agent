@@ -1,0 +1,214 @@
+{
+  "report": "# AI for medical image reading: real-world performance versus trial results\n\n## Summary\n\nEvidence from randomized and prospective studies shows benefits for some AI imaging tools, especially in mammography screening. Other evidence points to a gap between controlled results and routine use. Performance can fall on data from other institutions, and some tools fail in realistic scenarios or add no accuracy gain in a prospective real-world comparison. Much regulatory clearance rests on retrospective data. The evidence differs by modality and study design, so no single answer covers all AI imaging tools [4][9][13][15].\n\n## What trials and prospective studies show\n\nThe strongest positive evidence comes from mammography. The MASAI trial randomized 105,934 women 1:1 to AI-supported double reading or standard human double reading [16]. Sensitivity was 80.5 percent with AI and 73.8 percent without, and specificity was 98.5 percent in both groups [1].\n\nOther tools were evaluated prospectively before FDA clearance:\n\n- The IDx-DR clearance study was a prospective trial of 900 patients. It showed 87.2% sensitivity and 90.7% specificity for detecting referable retinopathy [2].\n- S-Detect, the first AI product cleared for thyroid ultrasound, was evaluated prospectively in 312 nodules from 236 patients. It showed 95% sensitivity and 56% specificity [3].\n\nA scoping review of nine randomized controlled trials found that AI tools for imaging-based diagnosis tended to raise sensitivity. Gains were smaller in emergency care, and specificity often remained low [17].\n\n## Real-world implementation studies\n\nThe PRAIM study was an observational, multicenter, real-world noninferiority implementation study. It compared AI-supported double reading with standard double reading among women aged 50-69 in organized mammography screening at 12 sites in Germany [11]. The positive predictive value of recall was 17.9% in the AI group versus 14.9% in controls, and the PPV of biopsy was 64.5% versus 59.2% [12]. Within the evidence provided, mammography is the area where trial and real-world implementation data both appear favorable, though the snippets report different metrics across the two studies [1][12].\n\nOther real-world findings are less encouraging:\n\n- A prospective real-world crossover study of four commercial chest radiograph AI tools found reduced interpretation times and higher reader confidence. Accuracy did not improve, and 71% of AI-prompted revisions converted correct judgements to incorrect ones [15].\n- A single-center retrospective study of an AI-assisted endoscopy system for gastric cancer found very high sensitivity (97.6%) but low specificity (45.8%) when used in practice [5]. This is one retrospective single-center report, so it should not be generalized.\n\n## Evidence of degradation outside the development setting\n\nIn one reported case, models reached an AUC of up to about 0.93 in internal validation. On data from independent institutions, the AUC fell to about 0.81 [4][7]. Further analysis indicated that the models had learned hospital-specific and prevalence-related signals rather than disease-specific features [7].\n\nIn pneumothorax detection, models performed well on aggregate benchmarks but failed on cases without chest drains, a key real-world scenario [4]. The failure occurred because the model relied on treatment-related artifacts rather than underlying pathology [8].\n\nA separate source notes that models often show strong internal and external validation on historical datasets, yet performance may decline after deployment. It attributes this to differences in patient populations, disease prevalence, institutional workflows, documentation practices, and clinician behavior [10].\n\nNot every comparison is a clean before-and-after. For example, Koios DS Thyroid increased AUC from 0.776 to 0.817, but that was in a retrospective study of 172 nodules [3]. Sensitivity and specificity figures also cannot be compared directly across tools with different tasks and designs [2][3].\n\n## Why the gap arises\n\nReview sources point to several contributing factors:\n\n- **Limited generalizability.** Generalizability across diverse populations and imaging protocols is limited, workflow alignment is poor, and uncertainty is underrepresented in model outputs [9].\n- **Controlled evaluation conditions.** Evaluations are typically conducted under controlled conditions with selected populations and standardized imaging protocols. Differences in scanner types, acquisition parameters, disease prevalence, and patient characteristics are frequently underrepresented [9].\n- **Study design weaknesses.** Common limitations include absent external validation, clean curated datasets that do not reflect real-world image quality variability, and selective reporting of performance on the most favorable subgroups [6].\n- **Adoption barriers.** Performance degradation across institutions, workflow disruption, and alert fatigue are persistent barriers to adoption [10].\n\n## Regulatory evidence base\n\nMost FDA clearances for AI in breast imaging were supported by retrospective study data rather than prospective randomized trials [13]. In fracture detection, cleared status has outpaced real-world outcome data, and prospective evidence on whether routine deployment changes clinical outcomes is still limited [13].\n\nAn independent analysis of 950 FDA-cleared AI devices found that 6% were associated with recall events, and nearly half of those occurred within the first year of clearance [14]. One source argues that the 510(k) \"substantial equivalence\" standard falls short of predicting real-world performance, and that most devices are tested on the bench but never in the field [14].\n\n## Bottom line\n\nRandomized and real-world mammography evidence is the most favorable in this set [1][11][12]. Elsewhere, the evidence is more mixed: sensitivity often rises, specificity can stay low, and external validation or realistic testing sometimes reveals weaknesses [3][4][5][17]. The gap is documented but uneven. It is clearest where models rely on site-specific or artifact-driven signals, and where studies were retrospective or curated [6][7][8].\n\n## What we don't know\n\n- How large the real-world gap is across modalities overall. The evidence here consists of selected examples, not a systematic comparison [4][5][15].\n- Whether the favorable MASAI and PRAIM mammography results carry over to other settings or tools. The PRAIM snippets report only predictive values, not sensitivity or specificity [1][12].\n- Whether routine deployment improves patient outcomes. For fracture detection, prospective outcome evidence is still limited [13].\n- How common the internal-to-external performance drop is. The AUC figures come from one reported case [7].\n- Which design features of larger multicenter prospective RCTs, with consistent and clinically meaningful endpoints, will best support clinical translation. Such trials have been called for [17].\n\n## Sources\n\n1. AI in Medical Diagnosis: FDA Clearance and Trial Evidence - <https://aiforsocialgood.ca/blog/artificial-intelligence-revolutionizing-medical-diagnosis>\n2. Clinical Evidence Requirements for AI Diagnostic Tools - <https://intuitionlabs.ai/pdfs/clinical-evidence-requirements-for-ai-diagnostic-tools.pdf>\n3. AI Tools Expand in Thyroid Cancer Diagnosis | Conexiant - <https://conexiant.com/endocrinology/articles/ai-tools-expand-in-thyroid-cancer-diagnosis>\n4. Medium - <https://medium.com/@segmed01/closing-the-ai-validation-gap-with-real-world-imaging-data-13e98a65c275>\n5. AI SaMD Clinical Evidence: Real-World Performance Studies | IntuitionLabs - <https://intuitionlabs.ai/articles/ai-samd-clinical-evidence-real-world-studies>\n6. Artificial Intelligence in Medical Imaging Diagnosis: Clinical Performance, Explainability, Bias, and Implementation Challenges | Yila AI - <https://yila.ai/literature-review/samples/ai-medical-imaging-diagnosis>\n7. How Real-World Imaging Data Can Close the AI Validation Gap | Segmed Experts - <http://www.segmed.ai/resources/blog/closing-the-ai-validation-gap-with-real-world-imaging-data>\n8. Medium - <https://medium.com@medium.com/@segmed01/closing-the-ai-validation-gap-with-real-world-imaging-data-13e98a65c275>\n9. Bridging the validation gap in artificial intelligence in radiology - <https://www.explorationpub.com/Journals/em/Article/1001412>\n10. Artificial intelligence in emergency medicine: from algorithmic performance to real-world clinical integration \u2014 understanding the implementation gap - <https://pmc.ncbi.nlm.nih.gov/articles/PMC13531917>\n11. Real-world application of AI in mammography screening: higher detection rates without increased recalls \u2014 HAIR - <https://healthairegister.com/news/2025/01/09/real-world-application-of-ai-in-mammography-screening-higher-detection-rates-without-increased-recalls>\n12. Nationwide real-world implementation of AI for cancer detection in population-based mammography screening | Nature Medicine - <https://www.cancerbiomed.org/lookup/external-ref?access_num=10.1038%2Fs41591-024-03408-6&link_type=DOI>\n13. FDA-Cleared AI Diagnostic Tools: What's Working in Radiology | OmniPACS - <https://www.omnipacs.com/fda-cleared-ai-diagnostic-tools-radiology-2026>\n14. 1,357 AI medical devices cleared, 3 actually tested on patient outcomes - <https://pmc.ncbi.nlm.nih.gov/articles/PMC13489462>\n15. AI Speeds Up Chest Radiograph Readings but Lowers Accuracy - <https://www.medscape.com/viewarticle/ai-speeds-chest-radiograph-readings-lowers-accuracy-2026a1000wjm?src=>\n16. AI Radiology Accuracy: Prospective Studies and Outcomes | IntuitionLabs PDF guide - <https://intuitionlabs.ai/pdfs/ai-radiology-prospective-evidence-outcomes.pdf>\n17. Efficacy evaluation of artificial intelligence in radiological imaging diagnosis based on randomized controlled trials: a scoping review. - <https://pubmed.ncbi.nlm.nih.gov/42406054>",
+  "seconds": 47.6,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 51164,
+      "output_tokens": 9966,
+      "total_tokens": 61130
+    },
+    "claude-sonnet-5-5": {
+      "input_tokens": 3707,
+      "output_tokens": 2574,
+      "total_tokens": 6281,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_token_details": {
+        "reasoning": 339
+      }
+    }
+  },
+  "searches": 10,
+  "findings": [
+    {
+      "sub_question": "What are the reported diagnostic accuracy results (sensitivity, specificity, AUC) of FDA-cleared AI tools for reading medical images in controlled retrospective and prospective trials?",
+      "claim": "In the MASAI mammography trial, AI-supported screening had sensitivity of 80.5 percent versus 73.8 percent without AI, and specificity was 98.5 percent in both groups.",
+      "url": "https://aiforsocialgood.ca/blog/artificial-intelligence-revolutionizing-medical-diagnosis",
+      "snippet": "Sensitivity was 80.5 percent with AI and 73.8 percent without; specificity was 98.5 percent in both groups."
+    },
+    {
+      "sub_question": "What are the reported diagnostic accuracy results (sensitivity, specificity, AUC) of FDA-cleared AI tools for reading medical images in controlled retrospective and prospective trials?",
+      "claim": "The IDx-DR FDA-clearance study was a prospective trial of 900 patients that showed 87.2% sensitivity and 90.7% specificity for detecting referable retinopathy.",
+      "url": "https://intuitionlabs.ai/pdfs/clinical-evidence-requirements-for-ai-diagnostic-tools.pdf",
+      "snippet": "the landmark FDA-clearance study of IDx-DR (diabetic retinopathy AI) was a prospective trial of 900 patients that showed 87.2% sensitivity and 90.7% specificity for detecting referable retinopathy"
+    },
+    {
+      "sub_question": "What are the reported diagnostic accuracy results (sensitivity, specificity, AUC) of FDA-cleared AI tools for reading medical images in controlled retrospective and prospective trials?",
+      "claim": "S-Detect, the first AI product to receive FDA clearance for thyroid ultrasound, was evaluated prospectively in 312 nodules from 236 patients and demonstrated 95% sensitivity and 56% specificity.",
+      "url": "https://conexiant.com/endocrinology/articles/ai-tools-expand-in-thyroid-cancer-diagnosis",
+      "snippet": "S-Detect\u2014the first AI product to receive FDA clearance \u2014 was evaluated prospectively in 312 nodules from 236 patients and demonstrated 95% sensitivity and 56% specificity"
+    },
+    {
+      "sub_question": "What are the reported diagnostic accuracy results (sensitivity, specificity, AUC) of FDA-cleared AI tools for reading medical images in controlled retrospective and prospective trials?",
+      "claim": "Koios DS Thyroid increased overall area under the curve (AUC) from 0.776 to 0.817 in a retrospective study of 172 nodules.",
+      "url": "https://conexiant.com/endocrinology/articles/ai-tools-expand-in-thyroid-cancer-diagnosis",
+      "snippet": "Koios DS\u2122 Thyroid increased overall area under the curve (AUC) from 0.776 to 0.817 in a retrospective study of 172 nodules."
+    },
+    {
+      "sub_question": "How do real-world clinical deployment studies report the performance of AI medical imaging tools compared with their original trial or validation results?",
+      "claim": "In internal validation, models achieved AUC up to about 0.93, but performance dropped substantially when tested on data from independent institutions (AUC about 0.81).",
+      "url": "https://medium.com/@segmed01/closing-the-ai-validation-gap-with-real-world-imaging-data-13e98a65c275",
+      "snippet": "While the models achieved strong performance during internal validation (AUC up to ~0.93), performance dropped substantially when tested on data from independent institutions (AUC ~0.81)."
+    },
+    {
+      "sub_question": "How do real-world clinical deployment studies report the performance of AI medical imaging tools compared with their original trial or validation results?",
+      "claim": "In pneumothorax detection, models performed well on aggregate benchmarks but failed on cases without chest drains, a key real-world scenario.",
+      "url": "https://medium.com/@segmed01/closing-the-ai-validation-gap-with-real-world-imaging-data-13e98a65c275",
+      "snippet": "In pneumothorax detection, models performed well on aggregate benchmarks but failed on cases without chest drains, a key real-world scenario."
+    },
+    {
+      "sub_question": "How do real-world clinical deployment studies report the performance of AI medical imaging tools compared with their original trial or validation results?",
+      "claim": "A single-center retrospective study of an AI-assisted endoscopy system for gastric cancer found very high sensitivity (97.6%) but low specificity (45.8%) when used in practice.",
+      "url": "https://intuitionlabs.ai/articles/ai-samd-clinical-evidence-real-world-studies",
+      "snippet": "In contrast, a single-center retrospective study of an AI-assisted endoscopy system for gastric cancer found very high sensitivity (97.6%) but low specificity (45.8%) when used in practice"
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations have been documented for AI medical image reading tools in clinical practice, including performance drops, bias, or external validation failures?",
+      "claim": "Common limitations in AI imaging evidence include absence of external validation on data from different institutions or populations, use of clean curated datasets that do not reflect real-world image quality variability, and selective reporting of performance on the most favorable subgroups.",
+      "url": "https://yila.ai/literature-review/samples/ai-medical-imaging-diagnosis",
+      "snippet": "Common limitations include: (i) retrospective design with convenience sampling; (ii) absence of external validation on data from different institutions or populations; (iii) use of clean, curated datasets that do not reflect real-world image quality variability; (iv) inadequate handling of confounding variables; and (v) selective reporting of performance on the most favorable subgroups"
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations have been documented for AI medical image reading tools in clinical practice, including performance drops, bias, or external validation failures?",
+      "claim": "In one reported case, models with strong internal validation performance (AUC up to ~0.93) dropped substantially on data from independent institutions (AUC ~0.81), having learned hospital-specific and prevalence-related signals rather than disease-specific features.",
+      "url": "http://www.segmed.ai/resources/blog/closing-the-ai-validation-gap-with-real-world-imaging-data",
+      "snippet": "While the models achieved strong performance during internal validation (AUC up to ~0.93), performance dropped substantially when tested on data from independent institutions (AUC ~0.81). Further analysis revealed that the models had learned hospital-specific and prevalence-related signals rather than disease-specific features"
+    },
+    {
+      "sub_question": "What criticisms, failures, or limitations have been documented for AI medical image reading tools in clinical practice, including performance drops, bias, or external validation failures?",
+      "claim": "In pneumothorax detection, models performed well on aggregate benchmarks but failed on cases without chest drains, because they relied on treatment-related artifacts rather than underlying pathology.",
+      "url": "https://medium.com@medium.com/@segmed01/closing-the-ai-validation-gap-with-real-world-imaging-data-13e98a65c275",
+      "snippet": "In pneumothorax detection, models performed well on aggregate benchmarks but failed on cases without chest drains, a key real-world scenario. The failure occurred because the model relied on treatment-related artifacts rather than underlying pathology."
+    },
+    {
+      "sub_question": "What factors (dataset shift, scanner or population differences, workflow integration, alert fatigue) explain gaps between AI imaging performance in trials and in real clinical use?",
+      "claim": "Key factors contributing to the gap between AI performance in controlled settings and real clinical use include limited generalizability across diverse populations and imaging protocols, poor alignment with clinical workflows, and underrepresentation of uncertainty in model outputs.",
+      "url": "https://www.explorationpub.com/Journals/em/Article/1001412",
+      "snippet": "Key factors contributing to this gap include limited generalizability across diverse populations and imaging protocols, poor alignment with clinical workflows, and the underrepresentation of uncertainty in model outputs."
+    },
+    {
+      "sub_question": "What factors (dataset shift, scanner or population differences, workflow integration, alert fatigue) explain gaps between AI imaging performance in trials and in real clinical use?",
+      "claim": "Evaluations are typically conducted under controlled conditions with selected populations and standardized imaging protocols, which rarely capture the variability of clinical environments; differences in scanner types, acquisition parameters, disease prevalence, and patient characteristics are frequently underrepresented.",
+      "url": "https://www.explorationpub.com/Journals/em/Article/1001412",
+      "snippet": "Such evaluations are typically conducted under controlled conditions, often with selected populations and standardized imaging protocols \\[10, 11]. However, these settings rarely capture the variability and uncertainty inherent to clinical environments. Differences in scanner types, acquisition parameters, disease prevalence, and patient characteristics are frequently underrepresented."
+    },
+    {
+      "sub_question": "What factors (dataset shift, scanner or population differences, workflow integration, alert fatigue) explain gaps between AI imaging performance in trials and in real clinical use?",
+      "claim": "AI models often show strong internal and external validation on historical datasets, yet their performance may decline after deployment because of differences in patient populations, disease prevalence, institutional workflows, documentation practices, and clinician behavior.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531917",
+      "snippet": "AI models often demonstrate strong internal and external validation using historical datasets, yet their performance may decline after deployment because of differences in patient populations, disease prevalence, institutional workflows, documentation practices, and clinician behavior [5\u20137]."
+    },
+    {
+      "sub_question": "What factors (dataset shift, scanner or population differences, workflow integration, alert fatigue) explain gaps between AI imaging performance in trials and in real clinical use?",
+      "claim": "Performance degradation across institutions, workflow disruption, and alert fatigue are persistent barriers to AI adoption.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531917",
+      "snippet": "Performance degradation across institutions, algorithmic bias, data governance challenges, workflow disruption, alert fatigue, medico-legal ambiguity, and lack of explainability are persistent barriers to adoption."
+    },
+    {
+      "sub_question": "Real-world deployment studies of AI mammography screening (e.g., prospective or post-deployment cohort results on recall and cancer detection rates outside trial settings)",
+      "claim": "In the PRAIM study, AI-supported double reading was an observational, multicenter, real-world noninferiority implementation study compared with standard double reading among women aged 50-69 undergoing organized mammography screening at 12 sites in Germany.",
+      "url": "https://healthairegister.com/news/2025/01/09/real-world-application-of-ai-in-mammography-screening-higher-detection-rates-without-increased-recalls",
+      "snippet": "PRAIM is an observational, multicenter, real-world, noninferiority, implementation study comparing the performance of AI-supported double reading to standard double reading (without AI) among women (50-69 years old) undergoing organized mammography screening at 12 sites in Germany."
+    },
+    {
+      "sub_question": "Real-world deployment studies of AI mammography screening (e.g., prospective or post-deployment cohort results on recall and cancer detection rates outside trial settings)",
+      "claim": "In the PRAIM study, the positive predictive value of recall was 17.9% in the AI group compared to 14.9% in the control group, and the PPV of biopsy was 64.5% versus 59.2%.",
+      "url": "https://www.cancerbiomed.org/lookup/external-ref?access_num=10.1038%2Fs41591-024-03408-6&link_type=DOI",
+      "snippet": "The positive predictive value (PPV) of recall was 17.9% in the AI group compared to 14.9% in the control group. The PPV of biopsy was 64.5% in the AI group versus 59.2% in the control group."
+    },
+    {
+      "sub_question": "Real-world post-market performance of FDA-cleared AI imaging devices compared with their clearance study results (e.g., retinal or thyroid AI in routine clinical practice)",
+      "claim": "Most FDA clearances for AI in breast imaging were supported by retrospective study data rather than prospective randomized trials.",
+      "url": "https://www.omnipacs.com/fda-cleared-ai-diagnostic-tools-radiology-2026",
+      "snippet": "Most FDA clearances in this category were supported by retrospective study data rather than prospective randomized trials."
+    },
+    {
+      "sub_question": "Real-world post-market performance of FDA-cleared AI imaging devices compared with their clearance study results (e.g., retinal or thyroid AI in routine clinical practice)",
+      "claim": "In fracture detection, cleared status has outpaced real-world outcome data, with prospective evidence on whether routine deployment changes clinical outcomes still limited.",
+      "url": "https://www.omnipacs.com/fda-cleared-ai-diagnostic-tools-radiology-2026",
+      "snippet": "Prospective evidence on whether routine deployment changes clinical outcomes, for example, by reducing missed fracture rates at the population level, is still limited. This is a category where cleared status has outpaced real-world outcome data."
+    },
+    {
+      "sub_question": "Real-world post-market performance of FDA-cleared AI imaging devices compared with their clearance study results (e.g., retinal or thyroid AI in routine clinical practice)",
+      "claim": "An independent analysis of 950 FDA-cleared AI devices found that 6% were associated with recall events, and nearly half of those occurred within the first year of clearance.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13489462",
+      "snippet": "An independent analysis of 950 FDA-cleared AI devices found that 6% were associated with recall events, and nearly half of those occurred within the first year of clearance"
+    },
+    {
+      "sub_question": "Real-world post-market performance of FDA-cleared AI imaging devices compared with their clearance study results (e.g., retinal or thyroid AI in routine clinical practice)",
+      "claim": "The 510(k) 'substantial equivalence' standard falls short of predicting real-world performance, and most devices are tested on the bench but never in the field.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13489462",
+      "snippet": "its \u201csubstantial equivalence\u201d standard falls short of predicting real-world performance. Most devices are tested on the bench, but never in the field."
+    },
+    {
+      "sub_question": "Real-world post-deployment performance of AI chest X-ray or radiograph triage tools compared with their clearance study results",
+      "claim": "In a prospective real-world crossover study of four commercial AI tools for chest radiographs, the AI reduced interpretation times and boosted reader confidence but failed to improve accuracy, with 71% of AI-prompted revisions converting correct judgements to incorrect ones.",
+      "url": "https://www.medscape.com/viewarticle/ai-speeds-chest-radiograph-readings-lowers-accuracy-2026a1000wjm?src=",
+      "snippet": "the use of four commercial AI tools reduced interpretation times and boosted reader confidence but failed to improve chest radiograph accuracy, with 71% of AI-prompted revisions converting correct judgements to incorrect ones"
+    },
+    {
+      "sub_question": "Prospective randomized trial evidence for AI in medical image reading compared with real-world deployment outcomes, including clinical outcome endpoints",
+      "claim": "The MASAI randomized trial randomized 105,934 women 1:1 to AI-supported double reading or standard human double reading.",
+      "url": "https://intuitionlabs.ai/pdfs/ai-radiology-prospective-evidence-outcomes.pdf",
+      "snippet": "MASAI randomized 105,934 women 1:1 to AI-supported double reading or standard human double reading"
+    },
+    {
+      "sub_question": "Prospective randomized trial evidence for AI in medical image reading compared with real-world deployment outcomes, including clinical outcome endpoints",
+      "claim": "A scoping review of nine randomized controlled trials found that AI tools for imaging-based diagnosis tended to raise sensitivity, but gains were smaller in emergency care and specificity often remained low.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42406054",
+      "snippet": "Through a review of nine RCTs, AI tools for imaging-based diagnosis tended to raise sensitivity, but gains were smaller in emergency care and specificity often remained low."
+    },
+    {
+      "sub_question": "Prospective randomized trial evidence for AI in medical image reading compared with real-world deployment outcomes, including clinical outcome endpoints",
+      "claim": "The scoping review concluded that larger multicenter prospective RCTs with consistent, clinically meaningful endpoints are needed to support robust clinical translation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42406054",
+      "snippet": "Larger multicenter prospective RCTs with consistent, clinically meaningful endpoints are needed to support robust clinical translation."
+    }
+  ],
+  "sources": {
+    "https://intuitionlabs.ai/pdfs/clinical-evidence-requirements-for-ai-diagnostic-tools.pdf": "Clinical Evidence Requirements for AI Diagnostic Tools",
+    "https://aiforsocialgood.ca/blog/artificial-intelligence-revolutionizing-medical-diagnosis": "AI in Medical Diagnosis: FDA Clearance and Trial Evidence",
+    "https://conexiant.com/endocrinology/articles/ai-tools-expand-in-thyroid-cancer-diagnosis": "AI Tools Expand in Thyroid Cancer Diagnosis | Conexiant",
+    "https://medium.com/@segmed01/closing-the-ai-validation-gap-with-real-world-imaging-data-13e98a65c275": "Medium",
+    "https://intuitionlabs.ai/articles/ai-samd-clinical-evidence-real-world-studies": "AI SaMD Clinical Evidence: Real-World Performance Studies | IntuitionLabs",
+    "https://yila.ai/literature-review/samples/ai-medical-imaging-diagnosis": "Artificial Intelligence in Medical Imaging Diagnosis: Clinical Performance, Explainability, Bias, and Implementation Challenges | Yila AI",
+    "https://medium.com@medium.com/@segmed01/closing-the-ai-validation-gap-with-real-world-imaging-data-13e98a65c275": "Medium",
+    "http://www.segmed.ai/resources/blog/closing-the-ai-validation-gap-with-real-world-imaging-data": "How Real-World Imaging Data Can Close the AI Validation Gap | Segmed Experts",
+    "https://www.explorationpub.com/Journals/em/Article/1001412": "Bridging the validation gap in artificial intelligence in radiology",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531917": "Artificial intelligence in emergency medicine: from algorithmic performance to real-world clinical integration \u2014 understanding the implementation gap",
+    "https://healthairegister.com/news/2025/01/09/real-world-application-of-ai-in-mammography-screening-higher-detection-rates-without-increased-recalls": "Real-world application of AI in mammography screening: higher detection rates without increased recalls \u2014 HAIR",
+    "https://www.cancerbiomed.org/lookup/external-ref?access_num=10.1038%2Fs41591-024-03408-6&link_type=DOI": "Nationwide real-world implementation of AI for cancer detection in population-based mammography screening | Nature Medicine",
+    "https://www.omnipacs.com/fda-cleared-ai-diagnostic-tools-radiology-2026": "FDA-Cleared AI Diagnostic Tools: What's Working in Radiology | OmniPACS",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13489462": "1,357 AI medical devices cleared, 3 actually tested on patient outcomes",
+    "https://www.medscape.com/viewarticle/ai-speeds-chest-radiograph-readings-lowers-accuracy-2026a1000wjm?src=": "AI Speeds Up Chest Radiograph Readings but Lowers Accuracy",
+    "https://intuitionlabs.ai/pdfs/ai-radiology-prospective-evidence-outcomes.pdf": "AI Radiology Accuracy: Prospective Studies and Outcomes | IntuitionLabs PDF guide",
+    "https://pubmed.ncbi.nlm.nih.gov/42406054": "Efficacy evaluation of artificial intelligence in radiological imaging diagnosis based on randomized controlled trials: a scoping review."
+  },
+  "verdict": "pass",
+  "errors": [],
+  "metrics": {
+    "citation_coverage": 0.64,
+    "support_rate": 1.0,
+    "sampled": 5
+  },
+  "repairs": 0,
+  "trimmed": 0,
+  "extra_rounds": 2,
+  "id": "q07",
+  "query": "How well do AI tools for reading medical images perform in real clinical use, compared with trial results?",
+  "run_at": "2026-12-16 19:42",
+  "llm_cost_usd": 0.04325
+}

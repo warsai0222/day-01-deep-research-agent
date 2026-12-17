@@ -1,0 +1,139 @@
+{
+  "report": "# Energy and Water Use of AI Data Centers: What the Estimates Say and How Far to Trust Them\n\n## Summary\n\nUS data centers used roughly 180\u2013190 TWh of electricity in 2024, about 4.7% of US electricity by one national laboratory's count [1]. Projections for 2028 range widely, from about 350 TWh in one model to 580 TWh at the top of another range [3][2]. Water estimates are less consistent still, because studies count different things and rely on incomplete disclosures [9]. Most figures below cover data centers generally, not AI alone.\n\n## Electricity: current use\n\nThe Lawrence Berkeley National Laboratory (LBNL) 2025 Update, published in June 2026, puts 2024 US data center use at 192 TWh, or 4.7% of US electricity [1]. An earlier LBNL report from December 2024 found about 4.4% of US electricity went to data centers in 2023, equal to 176 TWh [2].\n\nThe IEA's modelling gives a somewhat lower US figure for 2024: 182.61 TWh [3]. Its series runs from 108.41 TWh in 2020 to 134.07 TWh in 2022 and 154.07 TWh in 2023 [3]. The IEA also estimates that the United States accounted for 45% of global data center electricity consumption in 2024 [2].\n\nThe two 2024 US estimates differ by roughly 10 TWh (192 TWh from LBNL versus 182.61 TWh from the IEA), which is small beside the projection gaps below [1][3]. The snippets do not say why they differ.\n\n## Electricity: projections\n\nThe IEA projects US data center demand will rise to well over 200 TWh in 2025, more than 250 TWh in 2026, over 300 TWh in 2027, and around 350 TWh in 2028 [3].\n\nThe December 2024 LBNL report projects growth from 176 TWh in 2023 to a range of 325 to 580 TWh by 2028 [2]. That corresponds to 6.7% to 12.0% of US electricity [2].\n\nThe IEA's 2028 figure sits inside the lower part of the LBNL range. The LBNL range itself spans a difference of 255 TWh between its low and high ends, which shows how uncertain the forecasts are [2].\n\n## Water: totals\n\nWater estimates diverge widely because reporters and researchers count different things and rely on incomplete disclosures [9]. They also cover different scopes, years and geographies, so they cannot be compared directly [4][5][6].\n\n- **IEA, 2023:** total data center water consumption of 560 billion liters. The IEA splits this into 373 billion liters indirect, 140 billion liters direct cooling, and 47 billion liters embedded in hardware manufacturing [4].\n- **ITIF, July 2026 (US, 2023):** US data centers used 17.4 billion gallons directly and 211 billion gallons indirectly for power generation [5]. Indirect use is roughly 12 times direct use in that report [5].\n- **Rystad Energy, November 2026:** data centers consumed 222 billion liters directly for cooling in 2025 [6].\n\nThe direct-cooling numbers use different years, 2023 for the IEA and 2025 for Rystad, so they are not a like-for-like comparison [4][6]. Indirect water is the larger share in both the IEA and ITIF accounts [4][5]. Whether a study counts it therefore largely determines the headline total.\n\n## Water intensity per unit of energy\n\nA peer-reviewed 2026 comparison covered seven companies that report both electricity and direct water consumption. Their combined direct water use was 55.8 million cubic meters against 97.8 TWh of electricity, a weighted average of 0.59 L/kWh [7]. This sample is limited to companies that disclose both figures, so it may not represent the wider industry [7].\n\n## Per-query estimates\n\nThree sources give median energy per text query. All are close together:\n\n- Google's August 2025 preprint measured the median Gemini Apps text prompt in May 2025 at 0.24 Wh and 0.26 mL of onsite water [8].\n- OpenAI's December 9 paper puts median energy per ChatGPT or Codex query in July 2026 at 0.33 Wh [8].\n- Microsoft researchers' model of H100 serving, published in Joule in 2026, estimates a median of 0.31 Wh for a single text request in a baseline of models above 200 billion parameters [8].\n\nTwo of these come from companies describing their own services [8]. The Microsoft figure comes from a model, not a measurement [8]. The Google water figure covers onsite water only [8]. These are medians for text queries, so they say little about heavier workloads or about training.\n\n## How reliable are the estimates?\n\n- **Energy estimates agree roughly on the present.** For 2024 US data center use, LBNL's 192 TWh and the IEA's 182.61 TWh are in the same range, though not identical [1][3].\n- **Energy forecasts are wide.** The LBNL 2028 range nearly doubles from low to high [2].\n- **Water estimates are the weakest.** Reporting on AI data center water use finds figures from tens of billions of gallons per year to low hundreds of billions. The spread arises because reporters and researchers count different things and work from incomplete disclosures [9].\n- **Scope matters.** Direct cooling, indirect power-generation water and manufacturing water are counted separately in some studies and combined in others [4][5].\n- **Source type matters.** The per-query numbers rest partly on company self-reporting and partly on a modelling paper [8]. The company-level water intensity of 0.59 L/kWh is a weighted average across seven companies that report both electricity and direct water consumption [7].\n\n## What we don't know\n\n- How much of the data center totals is attributable to AI specifically. The figures above generally cover data centers as a whole.\n- Why LBNL and the IEA differ on 2024 US consumption, since the snippets do not explain the methods [1][3].\n- Which 2028 projection is most likely, given the span from about 350 TWh to 580 TWh [3][2].\n- How the IEA's direct water figure for 2023 and Rystad's for 2025 compare, since the years differ and the snippets do not show whether the scopes match [4][6].\n- Whether the 0.59 L/kWh average from seven companies holds across the industry [7].\n- How per-query figures translate to training, image or video workloads, or to total fleet demand. The snippets report only median text queries [8].\n- The full methods behind the ITIF and Rystad estimates, which are not described in the snippets [5][6].\n\n> **Verification: 2 issue(s) remain.**\n> - Not supported by its source (Snippets give the 192 TWh (LBNL) and 182.61 TWh (IEA) 2024 figures, so the ~10 TWh gap is supported, and the sentence's own admission that the reason isn't given matches the snippets; but the claim that the gap is \"small beside the projection gaps below\" is not verifiable because the snippets contain only the IEA projections and no LBNL projection, so the projection gap cannot be compared.) In: \"The two 2024 US estimates differ by roughly 10 TWh (192 TWh from LBNL versus 182.61 TWh from the IEA), which is small beside the projection gaps below [1][3]. The snippets do not say why they differ.\"\n> - Not supported by its source (Snippet 9 supports the first sentence's claim about differing counts and incomplete disclosures, but snippets 4-6 only give different figures (IEA global, ITIF U.S., Rystad 2025 direct cooling) without stating they differ in scope, years, or geographies or cannot be compared directly, so the second sentence is only partly supported.) In: \"Water estimates diverge widely because reporters and researchers count different things and rely on incomplete disclosures [9]. They also cover different scopes, years and geographies, so they cannot be compared directly [4][5][6].\"\n\n## Sources\n\n1. How Much Electricity Do Data Centers Use? LBNL vs IEA | GPUSmith - <https://gpusmith.com/articles/en/how-much-electricity-do-data-centers-use>\n2. Global energy demands within the AI regulatory landscape | Brookings - <https://www.brookings.edu/articles/global-energy-demands-within-the-ai-regulatory-landscape>\n3. USA Data Center Electricity Demand Projected to Triple - <https://finance.yahoo.com/news/usa-data-center-electricity-demand-161558482.html>\n4. How Much Water Do Data Centers Use? Myth vs Reality (2026) - <https://gpusmith.com/articles/en/pdfs/how-much-water-do-data-centers-use.pdf>\n5. AI and Environmental Impact: Power, Water, and Efficiency | Hakky Handbook - <https://book.st-hakky.com/en/industry/ai-introduction-environmental-issues>\n6. Why Data Centers Use 17.4B Gallons of Water [2026] - <https://shattered.io/why-data-centers-use-so-much-water-17-4-billion-gallons-2026>\n7. How Much Water Do Data Centers Use? Myth vs Reality (2026) | GPUSmith - <https://gpusmith.com/articles/en/how-much-water-do-data-centers-use>\n8. OpenAI Estimates ChatGPT Water Usage and Energy per Query - <https://www.supercomputing.news/ai/openai-chatgpt-water-usage-energy-per-query-data-center>\n9. How Much Water Are AI Data Centers Using? - <https://factually.co/fact-checks/technology/ai-data-center-water-usage-how-much-58e7a6>",
+  "seconds": 35.4,
+  "usage": {
+    "claude-haiku-5-5": {
+      "output_token_details": {
+        "reasoning": 0
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 27366,
+      "output_tokens": 5121,
+      "total_tokens": 32487
+    },
+    "claude-sonnet-5-5": {
+      "output_token_details": {
+        "reasoning": 835
+      },
+      "input_token_details": {
+        "ephemeral_1h_input_tokens": 0,
+        "cache_creation": 0,
+        "cache_read": 0,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "input_tokens": 5200,
+      "output_tokens": 3281,
+      "total_tokens": 8481
+    }
+  },
+  "searches": 4,
+  "findings": [
+    {
+      "sub_question": "What are the recent published estimates of total electricity consumption of AI data centers worldwide and in the United States, including IEA and LBNL figures?",
+      "claim": "The LBNL 2025 Update published in June 2026 puts 2024 US data center use at 192 TWh, or 4.7% of US electricity.",
+      "url": "https://gpusmith.com/articles/en/how-much-electricity-do-data-centers-use",
+      "snippet": "Lawrence Berkeley National Laboratory (LBNL) published a 2025 Update in June 2026 that puts 2024 US use at 192 TWh, or 4.7% of US electricity"
+    },
+    {
+      "sub_question": "What are the recent published estimates of total electricity consumption of AI data centers worldwide and in the United States, including IEA and LBNL figures?",
+      "claim": "The IEA estimates that the United States accounted for 45% of global data center electricity consumption in 2024.",
+      "url": "https://www.brookings.edu/articles/global-energy-demands-within-the-ai-regulatory-landscape",
+      "snippet": "accounting for 45% of global data center electricity consumption in 2024"
+    },
+    {
+      "sub_question": "What are the recent published estimates of total electricity consumption of AI data centers worldwide and in the United States, including IEA and LBNL figures?",
+      "claim": "IEA modelled U.S. data center electricity consumption at 182.61 TWh in 2024 and projected it would rise to well over 200 TWh in 2025 and around 350 TWh in 2028.",
+      "url": "https://finance.yahoo.com/news/usa-data-center-electricity-demand-161558482.html",
+      "snippet": "the IEA modelled that U.S. data center electricity consumption stood at 108.41 TWh in 2020, 134.07 TWh in 2022, 154.07 TWh in 2023, and 182.61 TWh in 2024. The IEA projected in its AI report that this demand will rise to well over 200 TWh in 2025, more than 250 TWh in 2026, over 300 TWh in 2027, around 350 TWh in 2028"
+    },
+    {
+      "sub_question": "What are the recent published estimates of total electricity consumption of AI data centers worldwide and in the United States, including IEA and LBNL figures?",
+      "claim": "The LBNL December 2024 report found data centers consumed about 4.4% of total U.S. electricity in 2023, with 176 TWh in 2023 projected to reach 325 to 580 TWh by 2028.",
+      "url": "https://www.brookings.edu/articles/global-energy-demands-within-the-ai-regulatory-landscape",
+      "snippet": "found that data centers consumed about 4.4% of total U.S. electricity in 2023 and are projected to consume between 6.7% and 12.0% by 2028. In absolute terms, the LBNL report projects an increase from 176 TWh in 2023 to a range of 325 to 580 TWh by 2028."
+    },
+    {
+      "sub_question": "What are the recent estimates of water consumption by AI data centers, including direct cooling water and indirect water use from electricity generation?",
+      "claim": "The IEA estimated total data center water consumption at 560 billion liters in 2023, split between 373 billion liters indirect, 140 billion liters direct cooling, and 47 billion liters embedded in hardware manufacturing.",
+      "url": "https://gpusmith.com/articles/en/pdfs/how-much-water-do-data-centers-use.pdf",
+      "snippet": "the International Energy Agency (IEA) estimated total data center water consumption at 560 billion liters in 2023, split between 373 billion liters indirect, 140 billion liters direct cooling, and 47 billion liters embedded in hardware manufacturing"
+    },
+    {
+      "sub_question": "What are the recent estimates of water consumption by AI data centers, including direct cooling water and indirect water use from electricity generation?",
+      "claim": "A July 2026 ITIF report estimated that in 2023, U.S. data centers used 17.4 billion gallons of water directly and 211 billion gallons indirectly for power generation, with indirect usage roughly 12 times higher than direct usage.",
+      "url": "https://book.st-hakky.com/en/industry/ai-introduction-environmental-issues",
+      "snippet": "A July 2026 report by the Information Technology and Innovation Foundation (ITIF) estimated that in 2023, U.S. data centers used 17.4 billion gallons of water directly and 211 billion gallons indirectly for power generation. While indirect usage is roughly 12 times higher than direct usage"
+    },
+    {
+      "sub_question": "What are the recent estimates of water consumption by AI data centers, including direct cooling water and indirect water use from electricity generation?",
+      "claim": "Rystad Energy reported in November 2026 that data centers consumed 222 billion liters directly for cooling in 2025.",
+      "url": "https://shattered.io/why-data-centers-use-so-much-water-17-4-billion-gallons-2026",
+      "snippet": "Rystad Energy reported in November 2026 that data centers consumed 222B liters directly for cooling in 2025."
+    },
+    {
+      "sub_question": "What are the recent estimates of water consumption by AI data centers, including direct cooling water and indirect water use from electricity generation?",
+      "claim": "Across seven companies that report both electricity and direct water consumption in a peer-reviewed 2026 comparison, total direct water consumption came to 55.8 million cubic meters against 97.8 TWh of electricity, a weighted average of 0.59 L/kWh.",
+      "url": "https://gpusmith.com/articles/en/how-much-water-do-data-centers-use",
+      "snippet": "Across the seven companies that report both electricity consumption and direct water consumption data in a peer-reviewed 2026 comparison, total direct water consumption came to 55.8 million cubic meters (55.8 billion liters) against 97.8 TWh of electricity, a weighted average of 0.59 L/kWh"
+    },
+    {
+      "sub_question": "What is the energy use per AI query or per model training run, as reported by companies like Google, Microsoft, OpenAI, or independent researchers?",
+      "claim": "Google's August 2025 preprint measured the median Gemini Apps text prompt in May 2025 at 0.24 Wh and 0.26 mL of onsite water.",
+      "url": "https://www.supercomputing.news/ai/openai-chatgpt-water-usage-energy-per-query-data-center",
+      "snippet": "Google's August 2025 preprint measured the median Gemini Apps text prompt in May 2025 at 0.24 Wh and 0.26 mL of onsite water"
+    },
+    {
+      "sub_question": "What is the energy use per AI query or per model training run, as reported by companies like Google, Microsoft, OpenAI, or independent researchers?",
+      "claim": "OpenAI's December 9 paper puts median energy per ChatGPT or Codex query in July 2026 at 0.33 watt-hours.",
+      "url": "https://www.supercomputing.news/ai/openai-chatgpt-water-usage-energy-per-query-data-center",
+      "snippet": "OpenAI published Inference Water and Energy Use, a paper that puts median energy per ChatGPT or Codex query in July 2026 at 0.33 watt-hours"
+    },
+    {
+      "sub_question": "What is the energy use per AI query or per model training run, as reported by companies like Google, Microsoft, OpenAI, or independent researchers?",
+      "claim": "Microsoft researchers' model of H100 serving, published in Joule in 2026, estimates a median of 0.31 Wh for a single text request in its baseline of models above 200 billion parameters.",
+      "url": "https://www.supercomputing.news/ai/openai-chatgpt-water-usage-energy-per-query-data-center",
+      "snippet": "Microsoft researchers' model of H100 serving, published in Joule in 2026, estimates a median of 0.31 Wh for a single text request in its baseline of models above 200 billion parameters."
+    },
+    {
+      "sub_question": "What are the criticisms, limitations, and uncertainties of AI data center energy and water estimates, such as undisclosed data, methodology disputes, or counter-evidence showing lower figures?",
+      "claim": "Estimates of AI data center water use vary widely because reporters and researchers count different things and rely on incomplete disclosures.",
+      "url": "https://factually.co/fact-checks/technology/ai-data-center-water-usage-how-much-58e7a6",
+      "snippet": "Estimates of water used by AI data centers vary wildly \u2014 from tens of billions of gallons per year to low hundreds of billions \u2014 because reporters and researchers are counting different things and relying on incomplete disclosures"
+    }
+  ],
+  "sources": {
+    "https://gpusmith.com/articles/en/how-much-electricity-do-data-centers-use": "How Much Electricity Do Data Centers Use? LBNL vs IEA | GPUSmith",
+    "https://finance.yahoo.com/news/usa-data-center-electricity-demand-161558482.html": "USA Data Center Electricity Demand Projected to Triple",
+    "https://www.brookings.edu/articles/global-energy-demands-within-the-ai-regulatory-landscape": "Global energy demands within the AI regulatory landscape | Brookings",
+    "https://gpusmith.com/articles/en/how-much-water-do-data-centers-use": "How Much Water Do Data Centers Use? Myth vs Reality (2026) | GPUSmith",
+    "https://shattered.io/why-data-centers-use-so-much-water-17-4-billion-gallons-2026": "Why Data Centers Use 17.4B Gallons of Water [2026]",
+    "https://book.st-hakky.com/en/industry/ai-introduction-environmental-issues": "AI and Environmental Impact: Power, Water, and Efficiency | Hakky Handbook",
+    "https://gpusmith.com/articles/en/pdfs/how-much-water-do-data-centers-use.pdf": "How Much Water Do Data Centers Use? Myth vs Reality (2026)",
+    "https://www.supercomputing.news/ai/openai-chatgpt-water-usage-energy-per-query-data-center": "OpenAI Estimates ChatGPT Water Usage and Energy per Query",
+    "https://factually.co/fact-checks/technology/ai-data-center-water-usage-how-much-58e7a6": "How Much Water Are AI Data Centers Using?"
+  },
+  "verdict": "fail",
+  "errors": [
+    "Not supported by its source (Snippets give the 192 TWh (LBNL) and 182.61 TWh (IEA) 2024 figures, so the ~10 TWh gap is supported, and the sentence's own admission that the reason isn't given matches the snippets; but the claim that the gap is \"small beside the projection gaps below\" is not verifiable because the snippets contain only the IEA projections and no LBNL projection, so the projection gap cannot be compared.) In: \"The two 2024 US estimates differ by roughly 10 TWh (192 TWh from LBNL versus 182.61 TWh from the IEA), which is small beside the projection gaps below [1][3]. The snippets do not say why they differ.\"",
+    "Not supported by its source (Snippet 9 supports the first sentence's claim about differing counts and incomplete disclosures, but snippets 4-6 only give different figures (IEA global, ITIF U.S., Rystad 2025 direct cooling) without stating they differ in scope, years, or geographies or cannot be compared directly, so the second sentence is only partly supported.) In: \"Water estimates diverge widely because reporters and researchers count different things and rely on incomplete disclosures [9]. They also cover different scopes, years and geographies, so they cannot be compared directly [4][5][6].\""
+  ],
+  "metrics": {
+    "citation_coverage": 0.81,
+    "support_rate": 0.6,
+    "sampled": 5,
+    "repaired_checked": 4,
+    "repaired_support_rate": 0.5
+  },
+  "repairs": 1,
+  "trimmed": 0,
+  "extra_rounds": 0,
+  "id": "q15",
+  "query": "How much energy and water do AI data centers use, and how reliable are the estimates?",
+  "run_at": "2026-12-16 19:48",
+  "llm_cost_usd": 0.04851
+}

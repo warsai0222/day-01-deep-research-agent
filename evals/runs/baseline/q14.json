@@ -1,0 +1,64 @@
+{
+  "query": "How ready are organizations for the move to post-quantum cryptography?",
+  "report": "# Research Report: Organizational Readiness for Post-Quantum Cryptography (PQC)\n\n## Summary\n\nOrganizations are aware of the post-quantum cryptography threat and many say they are acting on it, but actual deployment and foundational preparation lag far behind. Surveys report high levels of planning and concern, yet only a minority have completed risk assessments or transition plans, and very few have deployed quantum-safe cryptography at scale. The most cited barrier is the lack of a complete cryptographic inventory, which is a prerequisite for planning a migration. Timelines are tightening: experts estimate cryptographically relevant quantum computers could arrive within 5 to 15 years, and migration typically takes 5 to 10 years. Most of the statistics come from vendor-affiliated or secondary sources and vary in definition, so they should be treated as directional rather than precise.\n\n## Key Findings\n\n**Awareness and intent are high**\n- 87% of organizations report planning, testing, or implementing PQC initiatives (CyberReviewed/DigiCert; LinkedIn citing similar data).\n- 85% believe current encryption standards could be broken within the next decade (LinkedIn).\n- 84% believe some of their encrypted data is already exposed to \"harvest now, decrypt later\" attacks (CyberReviewed/DigiCert). This makes the threat current rather than hypothetical.\n\n**Foundational preparation is far less common**\n- 50% have completed a quantum risk assessment (CyberReviewed/DigiCert).\n- 44% have a PQC transition plan (CyberReviewed/DigiCert).\n- Only 23% of enterprises have begun post-quantum readiness assessments (Signisys, citing industry surveys).\n- Gartner's 2026 CISO Role-Based Survey found fewer than one in four organizations have made measurable progress toward quantum readiness, and only 8% have a usable cryptographic inventory (Yahoo Tech, citing Gartner). This is the most authoritative figure in the set.\n\n**Deployment is the weakest link**\n- Only 7% have deployed quantum-safe or hybrid cryptography across most of their digital certificates (LinkedIn).\n- Dark Reading reports that most organizations lack a detailed enough cryptographic inventory to build a migration roadmap, so they are not yet ready to begin readiness work in earnest.\n\n**The inventory gap is the core bottleneck**\n- Across sources, the recurring obstacle is not willingness but visibility: organizations do not know where cryptography is used, which systems rely on it, or which data needs protection for how long. Without this, risk assessment and roadmapping stall.\n\n**Timelines are compressing**\n- Estimates place cryptographically relevant quantum computers 5 to 15 years away, while most organizations need 5 to 10 years to migrate (Signisys). Organizations starting now may finish \"just in time,\" and those that wait have little margin.\n- The NSA has directed national security systems to begin moving to quantum-resistant algorithms by 2030 (Signisys).\n\n**Pressure is shifting from strategy to execution**\n- CISOs increasingly see PQC as a priority, but the industry is moving from awareness to implementation (Yahoo Tech, Dark Reading).\n\n## Analysis and Caveats\n\n- **Conflicting figures:** The 87% \"planning or implementing\" figure sits alongside 8% to 23% figures for measurable progress or assessments. These are not necessarily contradictory, since \"planning\" is a low bar, but the gap shows that intent substantially outpaces action.\n- **Possible duplication:** The 87% figure appears in both CyberReviewed and LinkedIn, which may reflect the same underlying survey rather than independent corroboration.\n- **Source quality:** Several sources are vendor-affiliated or secondary (DigiCert data via a statistics aggregator, LinkedIn commentary, a migration vendor's blog). Only the Gartner figure is clearly attributed to a research firm, and even it is cited secondhand here.\n- **Incomplete data:** Some excerpts were truncated (e.g., the LinkedIn \"75% expect quantu...\" statistic), so those figures could not be fully verified.\n- **Definitions vary:** \"Readiness,\" \"assessment,\" and \"transition plan\" are not defined consistently across sources, which limits direct comparison.\n\n## Sources\n\n1. CyberReviewed, \"Post-Quantum Cryptography Statistics 2026.\" https://cyberreviewed.com/research/post-quantum-cryptography-statistics-2026 (citing DigiCert, *Quantum Readiness Outlook 2026*)\n2. Yahoo Tech, \"Preparing for post-quantum cryptography: Building a practical roadmap.\" https://tech.yahoo.com/cybersecurity/articles/preparing-post-quantum-cryptography-building-094415281.html (citing Gartner, *2026 CISO Role-Based Survey: State of the Union*)\n3. Signisys, \"Post-Quantum Cryptography Migration Guide.\" https://www.signisys.com/blog/post-quantum-cryptography\n4. LinkedIn, \"The Quantum Security Countdown Has Begun: Is Your Network Ready for the Next Cybersecurity Revolution?\" https://www.linkedin.com/pulse/quantum-security-countdown-has-begun-your-network-ready-next-rybof\n5. Dark Reading, \"Getting Past the Post-Quantum Cryptography Discovery Phase.\" https://www.darkreading.com/cybersecurity-operations/getting-past-post-quantum-cryptography-discovery",
+  "usage": {
+    "claude-haiku-5-5": {
+      "input_tokens": 1350,
+      "output_tokens": 2433,
+      "total_tokens": 3783,
+      "input_token_details": {
+        "cache_read": 0,
+        "cache_creation": 0,
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      }
+    }
+  },
+  "seconds": 11.0,
+  "search_results": [
+    {
+      "url": "https://cyberreviewed.com/research/post-quantum-cryptography-statistics-2026",
+      "title": "Post-Quantum Cryptography Statistics 2026 | CyberReviewed",
+      "score": 0.8183016,
+      "content": "# Post-Quantum Cryptography Statistics 2026\n## Post-Quantum Readiness in Organizations\n| Measure | Share |\n|---|---|\n| Planning, testing, or implementing PQC | 87% |\n| Believe some encrypted data is already exposed to harvest now, decrypt later attacks | 84% |\n| Have completed a quantum risk assessment | 50% |\n| Have a PQC transition plan | 44% | [...] \nPost-quantum readiness in organizations, 2026\n\nSource: DigiCert, Quantum Readiness Outlook 2026.2\n\nBar chart of post-quantum readiness in 2026: 87% of organizations planning, testing, or implementing PQC, 84% believe some data is exposed to harvest now, decrypt later attacks, 50% completed a quantum risk assessment, 44% have a transition plan, and 7% deployed PQC across most certificates\n\nPost-quantum readiness measures, share of organizations, 2026.\n\nSource: DigiCert.2 Chart: CyberReviewed. [...] \n\n### Key Findings\n- More than half of organizations expect today's encryption standards to be broken within five years.2\n- Financial transaction and banking records are seen as the data most likely to be targeted first once it can be decrypted, followed by cryptocurrency private keys and wallets.2\n- The United Kingdom had the highest share of organizations calling themselves leading edge on quantum readiness, at 18%, followed by the United States at 17% and Australia at 10%.2",
+      "raw_content": null,
+      "id": "0d09b0-00"
+    },
+    {
+      "url": "https://tech.yahoo.com/cybersecurity/articles/preparing-post-quantum-cryptography-building-094415281.html",
+      "title": "Preparing for post-quantum cryptography: Building a practical roadmap",
+      "score": 0.8010035,
+      "content": "# Preparing for post-quantum cryptography: Building a practical roadmap\nTogether, these developments are shortening the planning horizon and increasing the pressure on CISOs to move from strategy to execution.\n\nThat shift from awareness to execution is reflected across the industry. Gartner's 2026 CISO Role-Based Survey: State of the Union found that fewer than one in four organizations have made measurable progress towards quantum readiness and only 8% have a usable cryptographic inventory.",
+      "raw_content": null,
+      "id": "3cc4ee-01"
+    },
+    {
+      "url": "https://www.signisys.com/blog/post-quantum-cryptography",
+      "title": "Post-Quantum Cryptography Migration Guide | Signisys",
+      "score": 0.79975533,
+      "content": "Experts estimate that cryptographically relevant quantum computers could arrive within 5-15 years, and most organizations need 5-10 years to move to quantum-resistant encryption, so those starting now may finish just in time. Industry surveys say only 23% of enterprises have begun post-quantum readiness assessments, and the NSA has told national security systems to start moving to quantum-resistant algorithms by 2030. This guide explains why the work should start now and how to begin. [...] \n# Five Post-Quantum Cryptography Priorities for 2026\nKey Takeaway Start post-quantum cryptography migration now. Harvest now, decrypt later attacks put today\u2019s data at risk, and the NIST standards are final. Quantum computers may arrive in 5-15 years and migration takes 5-10, so the two timelines overlap. Only 23% of organizations have started, and the NSA wants national security systems moving by 2030.",
+      "raw_content": null,
+      "id": "fea85b-02"
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/quantum-security-countdown-has-begun-your-network-ready-next-rybof",
+      "title": "The Quantum Security Countdown Has Begun: Is Your Network Ready for the Next Cybersecurity Revolution?",
+      "score": 0.7826625,
+      "content": "# The Quantum Security Countdown Has Begun: Is Your Network Ready for the Next Cybersecurity Revolution?\n## 2. The Industry Reality: Awareness Is Rising, but Deployment Is Falling Behind\n- 87% of organizations are planning, testing, or implementing post-quantum cryptography initiatives.\n- Only 7% have deployed quantum-safe or hybrid cryptography across most of their digital certificates.\n- 85% believe current encryption standards could be broken within the next decade. [...] \n- 75% expect quantum computers capable of breaking traditional public-key cryptography within the next 10 years.\n- Only 38% report that their organizations are actively preparing for the post-quantum threat.\n- 41% identify inadequate visibility into cryptographic assets as a major challenge.\n- 39% cite insufficient budgets as an obstacle.\n- 38% identify a lack of internal expertise as a significant concern.",
+      "raw_content": null,
+      "id": "d28a72-03"
+    },
+    {
+      "url": "https://www.darkreading.com/cybersecurity-operations/getting-past-post-quantum-cryptography-discovery",
+      "title": "Getting Past the Post-Quantum Cryptography Discovery Phase",
+      "score": 0.77304506,
+      "content": "# Getting Past the Post-Quantum Cryptography Discovery Phase\nThe pressure is mounting for security leaders to get serious about their post-quantum cryptography (PQC) transition plans, but most organizations aren't even ready to get ready for PQC.\n\nStudies show that, yes, CISOs today do see PQC as a priority they need to plan for. However, the bulk of organizations don't have a detailed enough cryptographic inventory to help them sketch out a road map of where to start. [...] \"When it comes to post-quantum cryptography, every company, no matter which ones you talk to, are kind of stuck in the discovery phase,\" says Anurag Swarnim Yadav, Ph.D., founder and CTO of startup QubitAC.\n\nRecent numbers back his observations. According to a July study by DigiCert, while 87% of organizations say they're planning, testing, or implementing PQC, only 44% have developed transition plans or created inventories. [...] \n## The Ticking PQC Clock\nThe UK's National Cyber Security Centre recommends that large organizations complete discovery and assessment and build an initial migration plan by 2028, then finish migrating by 2035.",
+      "raw_content": null,
+      "id": "919ec8-04"
+    }
+  ],
+  "searches": 1,
+  "id": "q14",
+  "run_at": "2026-12-16 19:47",
+  "llm_cost_usd": 0.00135
+}
