@@ -1,6 +1,6 @@
 # Day 1 metrics
 
-Generated 2026-12-16 20:59. Agent code: commit 28ad13b. One run per question per agent.
+Generated 2026-12-16 21:03. Agent code: commit 28ad13b. One run per question per agent.
 
 ## All 15 questions
 
@@ -46,7 +46,7 @@ Generated 2026-12-16 20:59. Agent code: commit 28ad13b. One run per question per
 ## Quality and time (need a person)
 
 - Blind rating: pending
-- Time to brief: agent 0.6 min (measured median) vs 30 min by hand. The 30 minutes is the author's assumption, not a measurement.
+- Time to brief: agent 0.6 min (measured median over 15 questions)
 
 ## How to read these
 
