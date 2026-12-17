@@ -75,6 +75,9 @@ things (all before the final 15-question run, and the code was frozen after that
 - **sentence repair** instead of rewriting the whole report, to keep its flow,
 - a **length trim**.
 
+After the final run, the only code added was the hosting guard (`src/deep_research/guard.py` and `ui/app.py`:
+an optional access code and run limits). The agent graph itself did not change.
+
 ## Limitations
 
 - **One run per question.** The numbers are not averages over repeats, and a single run can hit slow searches
