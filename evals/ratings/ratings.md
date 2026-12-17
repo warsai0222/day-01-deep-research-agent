@@ -42,7 +42,7 @@ Banks are adopting AI agents in fraud operations mainly to investigate alerts, n
 - No sources report measured outcomes such as false-positive reduction, loss prevention, or analyst productivity from live deployments.
 - Regulatory, model-risk, and explainability requirements are not covered in these results.
 
-Rating A: 
+Rating A: 3
 
 ## Answer B
 
@@ -95,7 +95,7 @@ Gartner estimates that banks deploying agentic AI for fraud detection reduce fal
 - **Supervisory expectations.** It is unclear how US examiners will treat agentic fraud systems now that they fall outside SR 26-2.
 - **Oversight quality.** The evidence does not show how often human review of agent recommendations is substantive rather than rubber-stamping.
 
-Rating B: 
+Rating B: 4
 
 # Question q02
 
@@ -157,7 +157,7 @@ These requirements bear most directly on opaque models. An accuracy gain has to 
 - How much alternative data improves accuracy, and how large its fairness costs are.
 - Whether the performance and fairness results hold in real lending, over time and across different markets.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -189,7 +189,7 @@ AI-based credit scoring generally shows higher predictive power than traditional
 - No source provides a direct, rigorous head-to-head audit of fairness outcomes between AI and traditional models on the same portfolio.
 - Accuracy and fairness should be evaluated together. A model can improve on average while worsening outcomes for specific groups.
 
-Rating B: 
+Rating B: 3
 
 # Question q03
 
@@ -221,7 +221,7 @@ The search results offer suggestive but limited evidence that robo-advisors can 
 4. **Mechanism over outcome.** Several sources describe why robo-advisors might help (cost, bias reduction, personalization) without measuring whether these mechanisms improve investor results.
 5. **Source quality varies.** Some items are abstracts or secondary summaries (e.g., a Scribd document), and the excerpts do not show full methods or statistics.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -277,7 +277,7 @@ Three points stand out:
 - Whether the FCA's disclosure and suitability findings reflect the whole sector or only the small sample reviewed.
 - How robo-advice performs for investors in the withdrawal phase.
 
-Rating B: 
+Rating B: 4
 
 # Question q04
 
@@ -337,7 +337,7 @@ One author argues that institutions are deploying fraud controls designed for AC
 - Whether payee verification schemes, liability proposals, and data-sharing measures will reduce losses. The sources describe their rollout or proposal, not their results.
 - Whether the proposed liability regime will be adopted in its current form.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -368,7 +368,7 @@ Real-time payments (RTP) have compressed the window for fraud detection from day
 - The sources do not provide measured fraud loss figures before and after RTP adoption, so the overall impact on fraud rates remains unquantified here.
 - Regional regulatory details (e.g., specific APP reimbursement rules) are not covered in these excerpts.
 
-Rating B: 
+Rating B: 4
 
 # Question q05
 
@@ -434,7 +434,7 @@ One source argues that dual-rail orchestration is the pragmatic adoption path. I
 - **Impact of de-pegging.** The evidence does not say how severe the six hundred events were, or whether they affected business payments.
 - **Whether regulation will converge.** The evidence describes divergent regimes but gives no outlook for harmonization.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -478,7 +478,7 @@ Adoption is held back less by the technology than by the operational layer aroun
 - Most sources are vendor or industry marketing content with commercial interests in the outcome.
 - Several snippets are truncated, so some arguments (such as the full discussion of off-ramp availability) are incomplete.
 
-Rating B: 
+Rating B: 3
 
 # Question q06
 
@@ -539,7 +539,7 @@ Physicians remain ultimately responsible for the accuracy of all medical records
 - The sources do not say whether the Australian safeguard concerns have led to any policy response.
 - Whether time savings translate into lower burnout is uncertain, since one summary says scribes do not reliably reduce it.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -584,7 +584,7 @@ Current evidence suggests AI scribes modestly reduce clinician documentation tim
 - The "9–30%" and "10–28%" ranges are not drawn from a single pooled analysis.
 - Long-term effects on documentation quality, billing, and patient outcomes are not addressed in these sources.
 
-Rating B: 
+Rating B: 4
 
 # Question q07
 
@@ -613,7 +613,7 @@ Evidence suggests AI tools for reading medical images can match human readers in
 - The DeepHealth excerpt is incomplete, and the sources do not quantify how far real-world performance falls short of trial results across modalities.
 - No source provided here directly measures trial-versus-deployment performance across multiple tools, so conclusions about the size of the gap are tentative.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -680,7 +680,7 @@ Randomized and real-world mammography evidence is the most favorable in this set
 - How common the internal-to-external performance drop is. The AUC figures come from one reported case.
 - Which design features of larger multicenter prospective RCTs, with consistent and clinically meaningful endpoints, will best support clinical translation. Such trials have been called for.
 
-Rating B: 
+Rating B: 5
 
 # Question q08
 
@@ -738,7 +738,7 @@ For many common conditions, particularly depression, anxiety, and the primary ca
 - How well results from telemonitoring and internet-delivered CBT carry over to ordinary video visits.
 - How telephone visits compare with in-person care on clinical outcomes, since the evidence here compares only telephone with video.
 
-Rating A: 
+Rating A: 5
 
 ## Answer B
 
@@ -762,7 +762,7 @@ The evidence suggests that telehealth often produces outcomes comparable to in-p
 - Two of the four sources are commercial telehealth vendors (SecureVideo, Tenovi). Their claims may be promotional and are not backed by the cited data in the excerpts.
 - Much of the systematic review evidence comes from the COVID-19 period, when patient populations and care models differed from routine practice.
 
-Rating B: 
+Rating B: 3
 
 # Question q09
 
@@ -820,7 +820,7 @@ No GLP-1 medication is approved to treat any eating disorder. Researchers are st
 - **Effects in eating disorders.** Early results are mixed.
 - **Long-term safety of newer agents.** The retatrutide data included here show the discontinuation rate in one trial and nothing on long-term outcomes.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -864,7 +864,7 @@ GLP-1 receptor agonists such as semaglutide (Ozempic, Wegovy) and tirzepatide (M
 - **Unverified 2026 claims:** The GLP-1 Daily refers to newer 2026 data on kidney protection and Type 1 diabetes. These could not be confirmed from the excerpts provided.
 - **Background knowledge not in the sources:** Regulators have added labeling for rare adverse events such as NAION (non-arteritic anterior ischemic optic neuropathy) for semaglutide. Investigations of suicidal ideation found no established causal link. Readers should check current regulatory labels.
 
-Rating B: 
+Rating B: 3
 
 # Question q10
 
@@ -909,7 +909,7 @@ Detection is not the same as health benefit. A review notes that randomised tria
 - Whether anticoagulating AF found by consumer wearables has the same stroke-versus-bleeding trade-off seen in implanted-device populations.
 - Whether the device alone, or the feedback and engagement around it, drives the benefits; the evidence points toward feedback and sustained engagement mattering.
 
-Rating A: 
+Rating A: 5
 
 ## Answer B
 
@@ -943,7 +943,7 @@ The evidence supports a qualified yes. Wearables reliably produce measurable sho
 3. Verify the CGM and HbA1c data against trials such as those in type 1 and insulin-treated type 2 diabetes.
 4. Obtain the full 2023 posture-device RCT to confirm the subjective-versus-objective finding.
 
-Rating B: 
+Rating B: 3
 
 # Question q11
 
@@ -1004,7 +1004,7 @@ The evidence points to a consistent pattern: assistants with access to organizat
 - Which technical defenses actually work. The evidence reports that twelve tested defenses were bypassed, but it does not name a reliable alternative.
 - Whether governance frameworks such as the NIST AI RMF measurably reduce prompt injection or agent hijacking incidents.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -1045,7 +1045,7 @@ Security risks from AI systems, especially autonomous AI agents, have grown quic
 - The sources don't provide independent data on how widely these controls are deployed or how effective they are.
 - CVE details should be verified against the National Vulnerability Database before being relied on.
 
-Rating B: 
+Rating B: 4
 
 # Question q12
 
@@ -1091,7 +1091,7 @@ The evidence is mixed and depends on how productivity is measured. Vendor-linked
 - **Conflicting results:** The 20% to 50% gains and the 19% slowdown come from different methods, populations, and tasks, so they are not directly comparable. The METR trial involved experienced developers on real tasks, which may differ from the routine tasks behind the higher gain figures.
 - **Self-report bias:** Satisfaction and perceived productivity figures may overstate actual gains, as the perception gap illustrates.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -1141,7 +1141,7 @@ If productivity means how fast a developer finishes a task, the Microsoft/Accent
 - Whether the broad claim of slower deliveries for experienced developers on mature codebases rests on rigorous data. The snippet cites no study design or figures.
 - How adoption relates to benefit. The 92.6% usage figure does not tell us whether developers who use the tools more are more productive.
 
-Rating B: 
+Rating B: 4
 
 # Question q13
 
@@ -1172,7 +1172,7 @@ Several companies have moved workloads from public cloud platforms back to their
 - Some sources cite the same examples (Dropbox, 37signals), so the evidence base is narrower than the number of sources suggests.
 - The results do not cover failed or reversed migrations, so the picture may be incomplete.
 
-Rating A: 
+Rating A: 3
 
 ## Answer B
 
@@ -1235,7 +1235,7 @@ Read together, Barclays found that around 83% of CIOs plan to repatriate at leas
 - **Scale of repatriation.** The Barclays figure measures intent among CIOs, not the volume of workloads moved. The Flexera figure uses a narrow definition. Neither tells us how much total cloud spend is actually moving back.
 - **Long-term outcomes.** The evidence does not show how reliability, performance, or costs hold up over time after repatriation. GEICO's reported reliability decline concerned the cloud phase, not the return.
 
-Rating B: 
+Rating B: 4
 
 # Question q14
 
@@ -1293,7 +1293,7 @@ On the available evidence, readiness looks mixed:
 - How the cost estimates apply outside tier-1 financial services, and what they are based on.
 - How large the expertise shortage is, and how it varies by region or sector.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -1338,7 +1338,7 @@ Organizations are aware of the post-quantum cryptography threat and many say the
 - **Incomplete data:** Some excerpts were truncated (e.g., the LinkedIn "75% expect quantu..." statistic), so those figures could not be fully verified.
 - **Definitions vary:** "Readiness," "assessment," and "transition plan" are not defined consistently across sources, which limits direct comparison.
 
-Rating B: 
+Rating B: 4
 
 # Question q15
 
@@ -1410,7 +1410,7 @@ Two of these come from companies describing their own services. The Microsoft fi
 - How per-query figures translate to training, image or video workloads, or to total fleet demand. The snippets report only median text queries.
 - The full methods behind the ITIF and Rystad estimates, which are not described in the snippets.
 
-Rating A: 
+Rating A: 4
 
 ## Answer B
 
@@ -1441,4 +1441,4 @@ AI data centers are a growing share of global electricity demand, but the number
 - **Secondary sourcing:** Several figures reach the public through blogs and explainers. Where possible, verify against primary sources (IEA reports, LBNL reports, peer-reviewed papers).
 - **Forecast uncertainty:** Projections for 2030 depend on chip efficiency gains, adoption rates, and policy, and they have been revised in past reports.
 
-Rating B: 
+Rating B: 4
