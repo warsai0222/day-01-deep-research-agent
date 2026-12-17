@@ -94,6 +94,9 @@ an optional access code and run limits). The agent graph itself did not change.
   accuracy against a gold answer. Open-ended questions have no gold answer.
 - **2 of 15 reports exceeded the 1,000-word cap**, because repair runs after the length check.
 - **Extra search rounds** ran on 4 questions and all went to the 2-round limit. I never saw exactly one.
+- **The judge is noisy.** In one live run it flagged a sentence as unsupported while its own explanation concluded the
+  sentence was supported. Some of the "unsupported" count is probably false alarms, so 79% may be too low as well as
+  too high.
 - **Checkpoints live in memory** and are lost when the process exits.
 
 ## Baseline
@@ -107,6 +110,10 @@ Haiku, the pins became ranges, and it saves its output as JSON. The exact diff a
 
 Needs Python 3.12 and [uv](https://docs.astral.sh/uv/).
 
+The screen shows the agent's path live: the question, the sub-questions the planner made, each parallel search with how
+many claims it kept, any extra rounds, the writer, the length check, the verifier and any repair. A second tab shows
+the 15 saved reports from the evaluation without calling any model.
+
 ```bash
 uv sync
 cp .env.example .env        # then add ANTHROPIC_API_KEY and TAVILY_API_KEY
@@ -115,6 +122,9 @@ uv run streamlit run ui/app.py
 ```
 
 Models: `LLM_MODEL=claude-sonnet-5-5` (writer, repair, trim) and `FAST_MODEL=claude-haiku-5-5` (everything else).
+Hosting settings (environment variables or Streamlit secrets): `PUBLIC_DEMO=1` lets anyone run it with limits
+(`MAX_RUNS_PER_SESSION`, default 1, and `MAX_RUNS_PER_DAY`, default 10). `ACCESS_CODE` lifts the limits for whoever
+enters it, or, without `PUBLIC_DEMO`, makes the whole page need the code. With neither set, nothing is limited.
 Set `LANGSMITH_TRACING=true` and a LangSmith key to see every run as a trace.
 
 ```bash

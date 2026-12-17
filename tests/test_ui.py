@@ -25,7 +25,7 @@ def test_question_to_report(monkeypatch):
 
     assert not app.exception and not app.error
     shown = " ".join(m.value for m in app.markdown)
-    assert "Researching 1 sub-questions" in shown and "# Title" in shown
+    assert "Finished in" in shown and "a?" in shown and "# Title" in shown
     assert "evil.example" not in shown and "\\$5" in shown
     assert app.expander[-1].label == "Sources"
     assert "spot-checked" in app.success[0].value
@@ -39,3 +39,15 @@ def test_access_code_gates_the_form(monkeypatch):
     assert app.error and not app.button
     app.text_input[0].input("open-sesame").run()
     assert app.text_input[0].label == "Research question" and app.button
+
+
+def test_public_demo_limits_and_examples(monkeypatch):
+    monkeypatch.setenv("PUBLIC_DEMO", "1")
+    monkeypatch.setenv("MAX_RUNS_PER_SESSION", "0")
+    app = AppTest.from_file(APP, default_timeout=30).run()
+    assert app.text_input[0].label == "Research question"          # open: no code needed
+    app.text_input[0].input("q")
+    app.button[0].click()
+    app.run()
+    assert "Example reports" in app.warning[0].value                # limit reached, nothing was run
+    assert app.selectbox and len(app.selectbox[0].options) == 15    # all saved reports are listed

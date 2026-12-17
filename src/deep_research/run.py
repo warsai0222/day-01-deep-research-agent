@@ -50,13 +50,19 @@ def describe(node: str, update: dict) -> str:
     return node
 
 
-def stream_research(graph, question: str | None, thread_id: str, tracker=None) -> Iterator[str]:
-    """Yield progress as each node finishes. question=None resumes the thread where it stopped."""
+def stream_updates(graph, question: str | None, thread_id: str, tracker=None) -> Iterator[tuple[str, dict]]:
+    """Yield (node, what it returned) as each node finishes. question=None resumes the thread where it stopped."""
     inputs = None if question is None else {"question": question}
     for chunk in graph.stream(inputs, run_config(thread_id, tracker), stream_mode="updates"):
-        for node, update in chunk.items():
-            if message := describe(node, update):
-                yield message
+        yield from chunk.items()
 
 
-__all__ = ["build_graph", "describe", "new_checkpointer", "new_thread_id", "run_config", "stream_research"]
+def stream_research(graph, question: str | None, thread_id: str, tracker=None) -> Iterator[str]:
+    """Yield progress lines as each node finishes."""
+    for node, update in stream_updates(graph, question, thread_id, tracker):
+        if message := describe(node, update):
+            yield message
+
+
+__all__ = ["build_graph", "describe", "new_checkpointer", "new_thread_id", "run_config", "stream_research",
+           "stream_updates"]

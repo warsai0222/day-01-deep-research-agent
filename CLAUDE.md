@@ -18,7 +18,9 @@ Status
 - [x] After first q02 run: claim check per branch, sentence repair (editor.py, replaces rewrite), 1000-word trim. Flow: docs/updated-flow.pdf. q02 is now seen in development
 - [x] Block E machine metrics: all 15 run on both agents, evals/results/metrics.md (code frozen at 28ad13b)
 - [ ] Block E: user does manual timing (q03/q08/q12) then blind ratings in evals/ratings/; rerun evals/metrics.py
-- [ ] Blocks F-G: README, LinkedIn post
+- [x] Blocks F-G drafts: README, docs/linkedin-post.md. Ratings done (ours 4.2, baseline 3.5)
+- [x] Public GitHub repo (warsai0222/day-01-deep-research-agent). UI: live flow view (flow.py), example reports tab, PUBLIC_DEMO limits (guard.py)
+- [ ] Streamlit Cloud app: user sets secrets (PUBLIC_DEMO=1, keys); then add the link to README and the post
 
 Checks: `uv run pytest`; `uv run python evals/{planner,research,report}_check.py` (real API calls, saved to evals/results/).
 Baseline venv: ../_baseline/web-research-agent/.venv (needed again in Block E).
