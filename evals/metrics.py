@@ -1,4 +1,4 @@
-"""Block E: turn the saved runs into the project metrics (docs/day-01-plan.md, section 4).
+"""Block E: turn the saved runs into the project metrics (the plan's section 4).
 
 Usage: uv run python evals/metrics.py
 Both agents go through the same splitter and the same factual-sentence labeller. Model answers are

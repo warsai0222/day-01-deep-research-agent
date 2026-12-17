@@ -12,3 +12,7 @@ wheels/
 
 # macOS
 .DS_Store
+
+# Not for the public repo
+docs/day-01-plan.md
+baseline/agent_patched.py

@@ -34,11 +34,11 @@ Whether each claim is supported by those sources has not been measured yet (Bloc
 7. **Its own run time** is saved (added 2026-12-16), so timings leave out Python start-up.
 
 Prompt, search settings (`max_results=5`, 500 characters of each result) and graph are unchanged.
-`agent.patch.diff` is the exact diff; `agent_patched.py` is the current code: the code that produced these outputs, plus changes 6 and 7.
+`agent.patch.diff` is the exact diff against the original `agent.py`, including changes 6 and 7. The patched file itself is not in this repo: clone the original repository and apply the diff.
 
 ## Rerunning
 
 The baseline venv lives outside this repo at `../../_baseline/web-research-agent/.venv` (about 137 MB). To rebuild it:
 `uv venv --python 3.12 && uv pip install -r requirements.used.txt langchain-anthropic`, then
-`python agent_patched.py --query "..." --out out.json`. Run it from `_baseline/web-research-agent/` (copy it there
-as `agent.py`): it finds the `.env` through a relative path that only works from that folder.
+`git apply` the diff to the original `agent.py`, then `python agent.py --query "..." --out out.json`. Run it from
+`_baseline/web-research-agent/`: it finds the `.env` through a relative path that only works from that folder.

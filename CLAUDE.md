@@ -1,5 +1,5 @@
 # Day 1: Deep Research Agent with Verified Citations
-Read ../CLAUDE.md first (program rules). Full Day 1 spec: docs/day-01-plan.md (13 steps, metrics, interview Q&A, LinkedIn post).
+Read ../CLAUDE.md first (program rules). Full Day 1 spec: ../day-01-plan.md, kept out of this public repo (13 steps, metrics, interview Q&A, LinkedIn post).
 
 Architecture: Question -> Planner (3-5 sub-questions, one hunts counter-evidence) -> Send() fan-out ->
 Researcher xN (Tavily -> {claim,url,snippet}) -> Reflector (gaps and round<2 -> loop) -> Writer ([n] citations,
