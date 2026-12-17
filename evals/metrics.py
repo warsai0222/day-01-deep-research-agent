@@ -25,6 +25,7 @@ from deep_research.state import Finding  # noqa: E402
 from deep_research.verifier import CITATION, check_support, sentences  # noqa: E402
 
 AGENTS = ("baseline", "ours")
+ASSUMED_MANUAL_MINUTES = 30  # decided by the author on 2026-12-16; nobody timed a manual run
 DETAIL = HERE / "results" / "metrics-detail.json"
 OUTPUT = HERE / "results" / "metrics.md"
 SOURCES_HEADING = re.compile(
@@ -218,7 +219,9 @@ def main() -> None:
         for qid, minutes in sorted(timings.items()):
             lines.append(f"- {qid}: by hand {minutes:g} min, agent {runs['ours'][qid]['seconds'] / 60:.1f} min")
     else:
-        lines.append("- Time to brief compared with manual work: pending")
+        median = statistics.median(r["seconds"] for r in ours) / 60
+        lines.append(f"- Time to brief: agent {median:.1f} min (measured median) vs {ASSUMED_MANUAL_MINUTES} min by hand."
+                     " The 30 minutes is the author's assumption, not a measurement.")
     lines += ["", "## How to read these", "",
               "- The baseline writes no inline citations, so its coverage reflects its format. It has no markers"
               " to break and no cited sentences to judge.",
