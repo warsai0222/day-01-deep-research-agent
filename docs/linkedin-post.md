@@ -27,7 +27,7 @@ What I did not expect: about 1 in 5 cited sentences was still judged unsupported
 
 I also checked my judge against 20 pairs I labelled by hand: it agreed on 19.
 
-Limits: one run per question, one rater (me), and "supported" means a snippet says it, not that the source is right.
+Limits: one run per question, one rater (me), a judge that is itself noisy (asked twice, about 1 in 12 flagged sentences flips), and "supported" means a snippet says it, not that the source is right.
 
 Code, results and the write-up: [GitHub link]
 Try it: [Live demo link]

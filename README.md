@@ -94,9 +94,12 @@ an optional access code and run limits). The agent graph itself did not change.
   accuracy against a gold answer. Open-ended questions have no gold answer.
 - **2 of 15 reports exceeded the 1,000-word cap**, because repair runs after the length check.
 - **Extra search rounds** ran on 4 questions and all went to the 2-round limit. I never saw exactly one.
-- **The judge is noisy.** In one live run it flagged a sentence as unsupported while its own explanation concluded the
-  sentence was supported. Some of the "unsupported" count is probably false alarms, so 79% may be too low as well as
-  too high.
+- **The support judge is noisy and strict, so treat 79% as approximate.** I re-judged the 75 sentences it flagged
+  (`evals/judge_audit.py`). Asked again, 6 of them came back supported, and 1 of 40 accepted sentences came back
+  unsupported. In 4 of the 75, the judge's own explanation ends by calling the sentence supported. 9 are about what
+  the sources lack, which a snippet cannot show. And the judge sees only the snippet, not the page title, so naming a
+  source can count against a sentence. I left the judge unchanged; a version that writes its reason first changed
+  results by a similar amount in both directions.
 - **Checkpoints live in memory** and are lost when the process exits.
 
 ## Baseline
