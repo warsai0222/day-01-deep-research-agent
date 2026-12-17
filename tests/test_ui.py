@@ -29,3 +29,13 @@ def test_question_to_report(monkeypatch):
     assert "evil.example" not in shown and "\\$5" in shown
     assert app.expander[-1].label == "Sources"
     assert "spot-checked" in app.success[0].value
+
+
+def test_access_code_gates_the_form(monkeypatch):
+    monkeypatch.setenv("ACCESS_CODE", "open-sesame")
+    app = AppTest.from_file(APP, default_timeout=30).run()
+    assert app.text_input[0].label == "Access code" and not app.button
+    app.text_input[0].input("wrong").run()
+    assert app.error and not app.button
+    app.text_input[0].input("open-sesame").run()
+    assert app.text_input[0].label == "Research question" and app.button

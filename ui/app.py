@@ -1,4 +1,5 @@
 """Step 10: the screen. Run from the project folder: uv run streamlit run ui/app.py"""
+import os
 import re
 import sys
 from pathlib import Path
@@ -8,6 +9,7 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from deep_research.cost import cost_line, new_tracker  # noqa: E402
+from deep_research.guard import DailyBudget, code_ok  # noqa: E402
 from deep_research.run import build_graph, new_checkpointer, new_thread_id, run_config, stream_research  # noqa: E402
 
 
@@ -17,15 +19,41 @@ def safe_markdown(text: str) -> str:
     return text.replace("$", "\\$")
 
 
+@st.cache_resource
+def budget() -> DailyBudget:
+    return DailyBudget(int(os.environ.get("MAX_RUNS_PER_DAY", "30")))
+
+
 st.set_page_config(page_title="Deep Research Agent")
 st.title("Deep Research Agent")
 st.caption("Cites only pages it fetched. A second model spot-checks a sample of the citations.")
 
+# Hosted mode: setting ACCESS_CODE turns on the code box and the run limits. Locally it is off.
+access_code = os.environ.get("ACCESS_CODE", "")
+if access_code and not st.session_state.get("unlocked"):
+    entered = st.text_input("Access code", type="password")
+    if entered and code_ok(entered, access_code):
+        st.session_state.unlocked = True
+        st.rerun()
+    if entered:
+        st.error("Wrong access code.")
+    st.stop()
+
 with st.form("ask"):
-    question = st.text_input("Research question")
+    question = st.text_input("Research question", max_chars=500)
     asked = st.form_submit_button("Research")
 
-if asked and question.strip():
+blocked = None
+if asked and question.strip() and access_code:
+    if st.session_state.get("runs", 0) >= int(os.environ.get("MAX_RUNS_PER_SESSION", "3")):
+        blocked = "Session limit reached. Reload the page later to continue."
+    elif not budget().take():
+        blocked = "The daily limit of runs for this demo has been reached. Try again tomorrow."
+    else:
+        st.session_state.runs = st.session_state.get("runs", 0) + 1
+if blocked:
+    st.warning(blocked)
+elif asked and question.strip():
     st.session_state.pop("result", None)
     tracker = new_tracker()
     graph, thread_id = build_graph(new_checkpointer()), new_thread_id()
