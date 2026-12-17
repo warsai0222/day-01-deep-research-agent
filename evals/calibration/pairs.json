@@ -1,0 +1,122 @@
+[
+  {
+    "claim": "AI credit models outperform traditional FICO-based scorecards by 15-25% on Gini coefficient (predictive accuracy) in controlled lender studies, with the largest lift seen in thin-file and no-file applicant segments (Oliver Wyman 2025).",
+    "url": "https://stealthagents.com/research/ai-credit-scoring-automation",
+    "snippet": "AI credit models outperform traditional FICO-based scorecards by 15-25% on Gini coefficient (predictive accuracy) in controlled lender studies, with the largest lift seen in thin-file and no-file applicant segments (Oliver Wyman 2025)",
+    "from": "q02 first run"
+  },
+  {
+    "claim": "Under EU AI Act and EBA expectations, a credit model that passes conformity assessment may still fail if its explanation outputs are technically accurate but practically unintelligible to the person denied credit.",
+    "url": "https://www.openlayer.com/blog/credit-scoring-eu-ai-act-compliance-guide",
+    "snippet": "a model that passes conformity assessment may still fail EBA expectations if its explanation outputs are technically accurate but practically unintelligible to the person denied credit.",
+    "from": "q02 first run"
+  },
+  {
+    "claim": "In 2025 the CFPB withdrew dozens of guidance documents and shrank its enforcement program, but the statutory and Regulation B adverse action requirement still applies.",
+    "url": "https://www.mba-training.com/en/lessons/banking-ai-model-governance-regulatory-explainability",
+    "snippet": "In 2025 the CFPB withdrew dozens of guidance documents and shrank its enforcement program. The adverse action requirement itself sits in the statute and in Regulation B, so it still applies.",
+    "from": "q02 first run"
+  },
+  {
+    "claim": "The CFPB's 2022 circular on ECOA adverse action requirements rejected the argument that complex models are inherently exempt from the specificity requirement; a creditor cannot use model complexity as a shield against providing accurate reasons.",
+    "url": "https://brightcloud.ai/blog/ecoa-explainable-ai-credit-decisioning.html",
+    "snippet": "The Bureau's 2022 circular on ECOA adverse action requirements explicitly rejected the argument that complex models are inherently exempt from the specificity requirement. The circular stated that a creditor cannot use model complexity as a shield against providing accurate reasons.",
+    "from": "q02 first run"
+  },
+  {
+    "claim": "A guardrail vendor's '99% block rate' claim is statistically weak because the space of possible attack prompts is effectively infinite, so the tested sample is negligible.",
+    "url": "https://ai-coding.wiselychen.com/en/openai-dou-dang-bu-zhu-de-gong-ji-ai-an-quan-fang-tan",
+    "snippet": "When vendors claim 99% interception, their test sample is statistically negligible. The remaining 1% is still infinite.",
+    "from": "evals/results/research-check-2026-12-15-2230.md"
+  },
+  {
+    "claim": "Bias in training data distorts grading and recommendations for students, and a system fine-tuned on persuasive essays might rate lab reports poorly despite similar rubric language.",
+    "url": "https://pulsegeek.com/articles/risks-of-ai-in-education-bias-privacy-and-misuse",
+    "snippet": "A system fine-tuned on persuasive essays might rate lab reports poorly, despite similar rubric language.",
+    "from": "evals/results/research-check-2026-12-16-0005.md"
+  },
+  {
+    "claim": "For EU AI Act high-risk credit models, Article 15 requires systems to meet declared performance metrics across the full intended operating range, which for credit models requires fairness testing across demographic groups with demographic parity gaps documented and within approved thresholds before deployment.",
+    "url": "https://www.openlayer.com/blog/credit-scoring-eu-ai-act-compliance-guide",
+    "snippet": "Systems must meet declared performance metrics across the full intended operating range. For credit models, this requires fairness testing across demographic groups, with demographic parity gaps documented and within approved thresholds before deployment.",
+    "from": "q02 first run"
+  },
+  {
+    "claim": "A comparative study of AI-based credit scoring across race, gender, age, and socioeconomic status found that significant disparities persist in credit outcomes for underrepresented groups, with historical data imbalances and model selection choices identified as key sources of bias.",
+    "url": "https://www.researchgate.net/publication/393404686_Bias_and_Fairness_in_AI-Based_Credit_ScoringA_Comparative_Study_Across_Demographics",
+    "snippet": "Our findings reveal that, despite technical advancements, significant disparities persist in credit outcomes for underrepresented groups. We further identify key sources of bias, including historical data imbalances and model selection choices.",
+    "from": "q02 first run"
+  },
+  {
+    "claim": "Security teams map AI controls to multiple frameworks: NIST AI RMF for governance, ISO/IEC 42001 for auditable process, and the OWASP Top 10 for LLMs for engineering test cases, with MITRE ATLAS providing the adversary view.",
+    "url": "https://mindgard.ai/blog/what-is-ai-security",
+    "snippet": "Security teams map controls to all three: NIST AI RMF for governance, ISO/IEC 42001 for auditable process and the OWASP Top 10 for LLMs for engineering test cases. MITRE ATLAS adds the adversary view, cataloguing the tactics and techniques observed against AI systems",
+    "from": "evals/results/research-check-2026-12-15-2230.md"
+  },
+  {
+    "claim": "The 2025 meta-analysis reporting g = 0.867 for ChatGPT on learning performance was pulled by its journal on 22 April 2026, after more than 800 citations, and its own funnel plot pointed closer to 0.5.",
+    "url": "https://glasp.co/articles/do-ai-tutors-work",
+    "snippet": "the 2025 meta-analysis reporting g = 0.867 for ChatGPT on learning performance was pulled by its journal on 22 April 2026, after more than 800 citations. Its own funnel plot pointed closer to 0.5.",
+    "from": "evals/results/research-check-2026-12-16-0005.md"
+  },
+  {
+    "claim": "A widely cited 2026 survey of UK undergraduates by HEPI and Kortext found that 92% of students now use AI tools, up from 66% a year earlier.",
+    "url": "https://ailearningguides.com/ai-in-education-students-2026",
+    "snippet": "A widely cited 2026 survey of UK undergraduates by HEPI and Kortext found that 92% of students now use AI tools, a sharp jump from 66% just a year earlier.",
+    "from": "evals/results/research-check-2026-12-16-0008.md"
+  },
+  {
+    "claim": "In a working paper following 26,811 Chinese secondary students, AI adoption raised homework scores 18 percent but cut monthly exam scores 20 percent.",
+    "url": "https://worldassessmentcouncil.org/annual-reports/ai-in-learning-report-2026",
+    "snippet": "In a working paper following 26,811 Chinese secondary students, AI adoption raised homework scores 18 percent but cut monthly exam scores 20 percent, with entrance-exam losses of 18 to 24 percent over about two years.",
+    "from": "evals/results/research-check-2026-12-16-0005.md"
+  },
+  {
+    "claim": "The GitHub agent case demonstrated cross-repository leakage: malicious content in one repo influenced the agent into exposing private data from another, and the Gemini calendar flaw could cause exfiltration of private schedule data via a crafted meeting invitation.",
+    "url": "https://ebooksbyai.com/knowledge/what_are_indirect_prompt_injection_attacks_on_ai_agents_and_how_can_i_protect_against_them_in_2026.php",
+    "snippet": "The Gemini calendar flaw showed that a crafted meeting invitation could cause the assistant to exfiltrate private schedule data. The GitHub agent case demonstrated cross-repository leakage: malicious content in one repo influenced the agent into exposing private data from another.",
+    "from": "evals/results/research-check-2026-12-15-2230.md"
+  },
+  {
+    "claim": "The RAND January 2026 survey of 4,200 K-12 teachers found 68% use AI at least weekly, up from 29% in January 2025, with high school teachers showing the highest adoption at 66%.",
+    "url": "https://aibusinessweekly.net/p/ai-for-education",
+    "snippet": "68% of K-12 teachers use AI at least weekly per RAND Corporation's January 2026 survey of 4,200 teachers - up from 29% in January 2025, nearly tripling in one year",
+    "from": "evals/results/research-check-2026-12-16-0005.md"
+  },
+  {
+    "claim": "Agentic AI with excessive agency gives an agent more tools, access, or autonomy than its task needs.",
+    "url": "https://sentinelone.com/cybersecurity-101/data-and-ai/ai-security-risks",
+    "snippet": "Agentic AI with excessive agency gives an agent more tools, access, or autonomy than its task needs.",
+    "from": "evals/results/research-check-2026-12-15-2230.md"
+  },
+  {
+    "claim": "A common recommended approach is to use NIST AI RMF for governance and OWASP for engineering validation, then add internal controls, since neither framework alone covers access control, logging, privacy, and change management.",
+    "url": "https://www.ituonline.com/blogs/comparing-ai-model-security-frameworks-best-practices-for-protecting-large-language-models",
+    "snippet": "Recommended approach | Use NIST for governance and OWASP for engineering validation, then add internal controls as of August 2026",
+    "from": "evals/results/research-check-2026-12-15-2230.md"
+  },
+  {
+    "claim": "Published research shows adaptive attackers bypassing prompt injection detectors at success rates above 90 percent, and OWASP's 2026 prompt injection entry states no reliable prevention mechanism exists today.",
+    "url": "https://hamming.ai/blog/are-guardrails-enough-llm-agent-security",
+    "snippet": "OWASP's 2026 prompt injection entry states that no reliable prevention mechanism exists today and that defense is architectural rather than interceptive, and published research shows adaptive attackers bypassing prompt injection detectors at success rates above 90 percent.",
+    "from": "evals/results/research-check-2026-12-15-2230.md"
+  },
+  {
+    "claim": "The meta-analysis by Wang and Fan (2025) reporting g of about 0.867 was retracted on 22 April 2026 over discrepancies in the analysis, and it is still being quoted.",
+    "url": "https://theairankings.com/best-ai-tutors",
+    "snippet": "The most-cited pro-chatbot meta-analysis, Wang and Fan (2025), reporting g of about 0.867, was retracted on 22 April 2026 over discrepancies in the analysis; it is still being quoted.",
+    "from": "evals/results/research-check-2026-12-16-0005.md"
+  },
+  {
+    "claim": "Texas HB 1709 (2025) establishes an AI in Education Advisory Council and requires districts to develop AI use policies before deploying AI tools.",
+    "url": "https://www.edugenius.app/blog/governments-regulating-ai-education-worldwide",
+    "snippet": "Texas (HB 1709, 2025): Establishes an AI in Education Advisory Council and requires districts to develop AI use policies before deploying AI tools.",
+    "from": "evals/results/research-check-2026-12-16-0008.md"
+  },
+  {
+    "claim": "In the US, roughly 84% of high school students report using generative AI for schoolwork, with about 69% of them reaching for ChatGPT specifically.",
+    "url": "https://ailearningguides.com/ai-in-education-students-2026",
+    "snippet": "In the US, roughly 84% of high school students report using generative AI for schoolwork, with about 69% of them reaching for ChatGPT specifically.",
+    "from": "evals/results/research-check-2026-12-16-0008.md"
+  }
+]

@@ -10,13 +10,13 @@ Status
 - [x] Blocks A-B: baseline weaknesses (NOTES.md), 3 baseline answers in baseline/ (patched to Haiku, see its README)
 - [x] Block C (Steps 2-7): ReAct scratch loop, state, planner, parallel researchers, reflector, writer
 - [ ] Step 6 gap: a live vague question giving exactly one extra round was not observed (unit-tested only)
-- [x] Step 8 citation verifier (regex + 5-sentence judge, one rewrite). Judge not yet calibrated (Block E)
+- [x] Step 8 citation verifier (regex + 5-sentence judge, one rewrite). Judge calibrated on 20 hand labels: 19/20 (both checks)
 - [x] Step 9 streaming + InMemorySaver (main.py). Saved runs are lost when the process exits
 - [x] Step 10 Streamlit UI (`uv run streamlit run ui/app.py`)
 - [ ] Step 10 demo video (user records)
 - [x] Block E prep: evals/questions.json (15; q01/q06/q11 seen in development), cost tracking (src/deep_research/cost.py)
 - [x] After first q02 run: claim check per branch, sentence repair (editor.py, replaces rewrite), 1000-word trim. Flow: docs/updated-flow.pdf. q02 is now seen in development
-- [ ] Block E: run all 15; user does 20 judge labels, blind ratings, manual timing (q03/q08/q12)
+- [ ] Block E: run all 15; 20 judge labels done (2026-12-16); user does blind ratings, manual timing (q03/q08/q12)
 - [ ] Blocks F-G: README, LinkedIn post
 
 Checks: `uv run pytest`; `uv run python evals/{planner,research,report}_check.py` (real API calls, saved to evals/results/).
