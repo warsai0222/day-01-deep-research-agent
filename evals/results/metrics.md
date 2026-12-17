@@ -1,6 +1,6 @@
 # Day 1 metrics
 
-Generated 2026-12-16 21:39. Agent code: commit 28ad13b. One run per question per agent.
+Generated 2026-12-16 21:53. Agent code: commit b067e0b. One run per question per agent.
 
 ## All 15 questions
 
